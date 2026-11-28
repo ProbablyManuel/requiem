@@ -1,0 +1,20 @@
+FormKey: AE3B85:Requiem.esp
+EditorID: REQ_Message_Lockpick_NoLockpicksFollowerCanPick
+Description:
+  TargetLanguage: English
+  Value: >-
+    I have no lockpicks.
+
+
+    <Alias.ShortName=LockpickMinion> could pick this lock with %.0f lockpicks.
+INAM: 0x00000000
+Quest: 82F3AF:Requiem.esp
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Do nothing
+- Text:
+    TargetLanguage: English
+    Value: Let follower pick the lock

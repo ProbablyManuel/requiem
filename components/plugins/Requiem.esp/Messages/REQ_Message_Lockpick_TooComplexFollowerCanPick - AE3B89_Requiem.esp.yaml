@@ -1,0 +1,20 @@
+FormKey: AE3B89:Requiem.esp
+EditorID: REQ_Message_Lockpick_TooComplexFollowerCanPick
+Description:
+  TargetLanguage: English
+  Value: >-
+    This lock is too complex for me. Expertise required: %.0f, mine: %.0f.
+
+
+    <Alias.ShortName=LockpickMinion> could pick this lock with %.0f lockpicks.
+INAM: 0x00000000
+Quest: 82F3AF:Requiem.esp
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Do nothing
+- Text:
+    TargetLanguage: English
+    Value: Let follower pick the lock
