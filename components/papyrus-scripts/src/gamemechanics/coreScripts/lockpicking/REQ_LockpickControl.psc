@@ -117,10 +117,8 @@ Function PickLock(Bool externalTrigger)
     followerControl.lockpickCrimeGold = GetCrimeGold(player.GetActorBase())
 
     Int choice = 0
-    If (expertisePlayer >= optimal)
-        choice = ShowOptionsEasyForPlayer(expertisePlayer, expertiseBestMinion, bestMinion, required, optimal)
-    ElseIf (expertisePlayer >= required)
-        choice = ShowOptionsChallengingForPlayer(expertisePlayer, expertiseBestMinion, bestMinion, required, optimal)
+    If (expertisePlayer >= required)
+        choice = ShowOptionsPossibleForPlayer(expertisePlayer, expertiseBestMinion, bestMinion, required, optimal)
     Else
         choice = ShowOptionsImpossibleForPlayer(expertisePlayer, expertiseBestMinion, bestMinion, required, optimal)
     EndIf
@@ -313,82 +311,37 @@ Bool Function PlayerHasLockpicks()
     Return player.GetItemCount(dataStorage.lockpick) > 0 || player.GetItemCount(dataStorage.skeletonKey) > 0
 EndFunction
 
-; the lock is easy for the player, present him the available options
-Int Function ShowOptionsEasyForPlayer(Int expertisePlayer, Int expertiseBestMinion, Actor bestMinion, Int required, Int optimal)
+; the player can pick the lock, present him the available options
+Int Function ShowOptionsPossibleForPlayer(Int expertisePlayer, Int expertiseBestMinion, Actor bestMinion, Int required, Int optimal)
 
-    Int choice = 0
-    Int nLockpicks = 0
-    Bool playerHasLockpicks = PlayerHasLockpicks()
-
-    If (playerHasLockpicks)
-        choice = 0
+    If (PlayerHasLockpicks())
+        Return 0
     ElseIf (bestMinion == None)
         dataStorage.noLockpicks.Show()
-        choice = 0
-    ElseIf (expertiseBestMinion >= optimal)
-        nLockpicks = GetFollowerLockpickUsage(True)
-        Int nMinionLockpicks = bestMinion.GetItemCount(dataStorage.lockpick)
-        If (nMinionLockpicks >= nLockpicks)
-            choice = dataStorage.easyLock_FollowerCanPickOptimal.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        Else
-            choice = dataStorage.noLockpicksFollowerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        EndIf
-    ElseIf (expertiseBestMinion >= required)
-        nLockpicks = GetFollowerLockpickUsage(False)
-        Int nMinionLockpicks = bestMinion.GetItemCount(dataStorage.lockpick)
-        If (nMinionLockpicks >= nLockpicks)
-            choice = dataStorage.easyLock_FollowerCanPickRequired.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        Else
-            choice = dataStorage.noLockpicksFollowerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        EndIf
+        Return 0
     ElseIf (expertiseBestMinion < required)
-        choice = dataStorage.noLockpicksTooComplexForFollower.Show(optimal, expertisePlayer, expertiseBestMinion)
+        dataStorage.noLockpicksTooComplexForFollower.Show()
+        Return 0
     EndIf
 
-    return choice
+    Bool optimalForMinion = expertiseBestMinion >= optimal
+    Int nLockpicks = GetFollowerLockpickUsage(optimalForMinion)
+    If (bestMinion.GetItemCount(dataStorage.lockpick) < nLockpicks)
+        dataStorage.noLockpicksFollowerLacksLockpicks.Show(nLockpicks)
+        Return 0
+    EndIf
 
-EndFunction
-
-; the lock is challenging for the player, present him the available options
-Int Function ShowOptionsChallengingForPlayer(Int expertisePlayer, Int expertiseBestMinion, Actor bestMinion, Int required, Int optimal)
-
-    Int choice = 0
-    Int nLockpicks = 0
-    Bool playerHasLockpicks = PlayerHasLockpicks()
-
-    If (bestMinion == None)
-        If (!playerHasLockpicks)
-            dataStorage.noLockpicks.Show()
-        EndIf
-        choice = 0
-    ElseIf (expertiseBestMinion >= optimal)
-        nLockpicks = GetFollowerLockpickUsage(True)
-        Int nMinionLockpicks = bestMinion.GetItemCount(dataStorage.lockpick)
-        If (nMinionLockpicks >= nLockpicks)
-            choice = dataStorage.challengingLock_FollowerCanPickOptimal.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        ElseIf (playerHasLockpicks)
-            choice = dataStorage.followerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        Else
-            choice = dataStorage.noLockpicksFollowerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        EndIf
-    ElseIf (expertiseBestMinion >= required)
-        nLockpicks = GetFollowerLockpickUsage(False)
-        Int nMinionLockpicks = bestMinion.GetItemCount(dataStorage.lockpick)
-        If (nMinionLockpicks >= nLockpicks)
-            choice = dataStorage.challengingLock_FollowerCanPickRequired.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        ElseIf (playerHasLockpicks)
-            choice = dataStorage.followerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        Else
-            choice = dataStorage.noLockpicksFollowerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
-        EndIf
-    ElseIf (!playerHasLockpicks)
-        choice = dataStorage.noLockpicksTooComplexForFollower.Show(optimal, expertisePlayer, expertiseBestMinion)
+    Message confirmation = None
+    If (expertisePlayer >= optimal && optimalForMinion)
+        confirmation = dataStorage.easyLock_FollowerCanPickOptimal
+    ElseIf (expertisePlayer >= optimal)
+        confirmation = dataStorage.easyLock_FollowerCanPickRequired
+    ElseIf (optimalForMinion)
+        confirmation = dataStorage.challengingLock_FollowerCanPickOptimal
     Else
-        ; nothing to report, the player can pick the lock on their own
-        choice = 0
+        confirmation = dataStorage.challengingLock_FollowerCanPickRequired
     EndIf
-
-    return choice
+    Return confirmation.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
 
 EndFunction
 
@@ -399,14 +352,14 @@ Int Function ShowOptionsImpossibleForPlayer(Int expertisePlayer, Int expertiseBe
     Int nLockpicks = 0
 
     If (bestMinion == None)
-        choice = dataStorage.tooComplex.Show(required, expertisePlayer, expertiseBestMinion)
+        dataStorage.tooComplex.Show(required, expertisePlayer)
     ElseIf (expertiseBestMinion >= optimal)
         nLockpicks = GetFollowerLockpickUsage(True)
         Int nMinionLockpicks = bestMinion.GetItemCount(dataStorage.lockpick)
         If (nMinionLockpicks >= nLockpicks)
             choice = dataStorage.followerHasOptimalSkill_Confirmation.Show(nLockpicks, required, expertisePlayer, expertiseBestMinion)
         Else
-            choice = dataStorage.tooComplexFollowerLacksLockpicks.Show(nLockpicks, required, expertisePlayer, expertiseBestMinion)
+            dataStorage.tooComplexFollowerLacksLockpicks.Show(nLockpicks)
         EndIf
     ElseIf (expertiseBestMinion >= required)
         nLockpicks = GetFollowerLockpickUsage(False)
@@ -414,10 +367,10 @@ Int Function ShowOptionsImpossibleForPlayer(Int expertisePlayer, Int expertiseBe
         If (nMinionLockpicks >= nLockpicks)
             choice = dataStorage.followerHasRequiredSkill_Confirmation.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
         Else
-            choice = dataStorage.tooComplexFollowerLacksLockpicks.Show(nLockpicks, optimal, expertisePlayer, expertiseBestMinion)
+            dataStorage.tooComplexFollowerLacksLockpicks.Show(nLockpicks)
         EndIf
     Else
-        choice = dataStorage.tooComplexWithFollower.Show(required, expertisePlayer, expertiseBestMinion)
+        dataStorage.tooComplexWithFollower.Show(required)
     EndIf
 
     return choice

@@ -34,7 +34,7 @@ Tweaks
 * Paralyis effects are consistently named "Paralyis".
 * Magnitude of Arcane Power is doubled.
 * Annihilation doesn't deal random damage.
-* Lockpicking messages that don't require a decision, such as a lock being too complex for your expertise, are shown as brief notifications instead of message boxes.
+* Lockpicking messages that don't require a decision, such as a lock being too complex for your expertise, are shown as brief notifications instead of message boxes. You are only asked whether your follower should pick a lock if you can't pick it yourself or have no lockpicks.
 
 Bug Fixes
 ---------

@@ -56,7 +56,6 @@ Message Property tooComplexFollowerLacksLockpicks Auto
 Message Property noLockpicks Auto
 Message Property noLockpicksFollowerLacksLockpicks Auto
 Message Property noLockpicksTooComplexForFollower Auto
-Message Property followerLacksLockpicks Auto
 
 Sound Property unlocking Auto
 EffectShader Property unlockShader Auto
