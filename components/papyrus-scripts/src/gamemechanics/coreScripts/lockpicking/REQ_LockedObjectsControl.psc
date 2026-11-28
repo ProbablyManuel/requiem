@@ -42,20 +42,15 @@ GlobalVariable Property REQ_GV_Lockpick_NumLockPicks_MinScale Auto
 GlobalVariable Property REQ_GV_Lockpick_NumLockPicks_OptBase Auto
 GlobalVariable Property REQ_GV_Lockpick_NumLockPicks_OptScale Auto
 
-Message Property followerHasRequiredSkill_Confirmation Auto
-Message Property followerHasOptimalSkill_Confirmation Auto
-Message Property challengingLock_FollowerCanPickOptimal Auto
-Message Property challengingLock_FollowerCanPickRequired Auto
-Message Property easyLock_FollowerCanPickOptimal Auto
-Message Property easyLock_FollowerCanPickRequired Auto
-
 Message Property tooComplex Auto
 Message Property tooComplexWithFollower Auto
 Message Property tooComplexFollowerLacksLockpicks Auto
+Message Property tooComplexFollowerCanPick Auto
 
 Message Property noLockpicks Auto
 Message Property noLockpicksFollowerLacksLockpicks Auto
 Message Property noLockpicksTooComplexForFollower Auto
+Message Property noLockpicksFollowerCanPick Auto
 
 Sound Property unlocking Auto
 EffectShader Property unlockShader Auto
