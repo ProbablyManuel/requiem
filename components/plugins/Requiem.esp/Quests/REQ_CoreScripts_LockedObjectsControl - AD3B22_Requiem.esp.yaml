@@ -11,66 +11,27 @@ VirtualMachineAdapter:
     - Name: REQ_LockedObjectsControl
       Properties:
       - MutagenObjectType: ScriptObjectProperty
-        Name: challengingLock_FollowerCanPickOptimal
-        Object: AD392E:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: challengingLock_FollowerCanPickRequired
-        Object: AD392D:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: challengingLock_FollowerNoLockpicksOptimal
-        Object: AD392C:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: challengingLock_FollowerNoLockpicksRequired
-        Object: AD392B:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: challengingLock_FollowerTooDumb
-        Object: AD3929:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: challengingLock_Solo
-        Object: AD392A:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
         Name: crimeTrigger
         Object: 82F3AF:Requiem.esp
         Alias: 10
-      - MutagenObjectType: ScriptObjectProperty
-        Name: easyLock_FollowerCanPickOptimal
-        Object: AD393F:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: easyLock_FollowerCanPickRequired
-        Object: AD393E:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: easyLock_FollowerNoLockpicksOptimal
-        Object: AD393D:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: easyLock_FollowerNoLockpicksRequired
-        Object: AD393C:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: easyLock_FollowerTooDumb
-        Object: AD393B:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: followerHasOptimalSkill_Confirmation
-        Object: AD389C:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: followerHasOptimalSkill_NoLockpicks
-        Object: AD389B:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: followerHasRequiredSkill_Confirmation
-        Object: AD389E:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: followerHasRequiredSkill_NoLockpicks
-        Object: AD389D:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: insufficientExpertise_Solo
-        Object: AD38A1:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: insufficientExpertise_WithFollower
-        Object: AD38A0:Requiem.esp
       - MutagenObjectType: ScriptObjectProperty
         Name: Lockpick
         Object: 00000A:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: LockpickUnperked
         Object: AD3A3E:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: noLockpicks
+        Object: AE3B84:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: noLockpicksFollowerCanPick
+        Object: AE3B85:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: noLockpicksFollowerLacksLockpicks
+        Object: AE3B86:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: noLockpicksTooComplexForFollower
+        Object: AE3B87:Requiem.esp
       - MutagenObjectType: ScriptObjectProperty
         Name: REQ_GV_Lockpick_Expertise_Level1Min
         Object: AD38A7:Requiem.esp
@@ -117,6 +78,18 @@ VirtualMachineAdapter:
         Name: SkeletonKey
         Object: 03A070:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
+        Name: tooComplex
+        Object: AE3B88:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: tooComplexFollowerCanPick
+        Object: AE3B89:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: tooComplexFollowerLacksLockpicks
+        Object: AE3B8A:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: tooComplexWithFollower
+        Object: AE3B8B:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
         Name: unlocking
         Object: AD388D:Requiem.esp
       - MutagenObjectType: ScriptObjectProperty
@@ -140,6 +113,7 @@ VirtualMachineAdapter:
 Name:
   TargetLanguage: English
   Value: '[INTERNAL] Requiem Core Scripts: Locked Objects Control'
+QuestFormVersion: 65
 Type: SideQuest
 NextAliasID: 24
 Aliases:

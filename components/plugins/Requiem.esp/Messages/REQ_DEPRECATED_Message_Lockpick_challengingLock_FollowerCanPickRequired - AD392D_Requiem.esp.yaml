@@ -1,9 +1,9 @@
-FormKey: AD393E:Requiem.esp
-EditorID: REQ_Message_Lockpick_easyLock_FollowerCanPickRequired
+FormKey: AD392D:Requiem.esp
+EditorID: REQ_DEPRECATED_Message_Lockpick_challengingLock_FollowerCanPickRequired
 Description:
   TargetLanguage: English
   Value: >-
-    This lock seems easy to you, but unfortunately you do not have any lockpicks at hand. Your follower <Alias.ShortName=LockpickMinion> thinks <Alias.Pronoun=LockpickMinion> could pick this lock with some effort and  %.0f lockpicks.
+    This lock seems complex to you, but with some time and enough lockpicks you should be able to open it. Your follower <Alias.ShortName=LockpickMinion> also thinks <Alias.Pronoun=LockpickMinion> could pick this lock with some effort and  %.0f lockpicks.
 
 
     A lockpicking expertise of at least %.0f is needed to handle locks of this complexity with less effort.
@@ -11,7 +11,7 @@ Description:
     Your current lockpicking expertise is %.0f and <Alias.ShortName=LockpickMinion> has an expertise of %.0f.
 Name:
   TargetLanguage: English
-  Value: A simple lock! (at least for you)
+  Value: Awful lock complexity! (for both of you)
 INAM: 0x00000000
 Quest: 82F3AF:Requiem.esp
 Flags:
