@@ -1,8 +1,8 @@
 FormKey: 0AA1DB:Skyrim.esm
 EditorID: REQ_Ench_Weapon_Orcish_WarAxe_Magicka2
 ObjectBounds:
-  First: -11, -10, -2
-  Second: 7, 33, 2
+  First: -13, -12, -3
+  Second: 8, 38, 3
 Name:
   TargetLanguage: English
   Value: Orcish War Axe of Draining
@@ -47,6 +47,9 @@ Data:
 Critical:
   Damage: 6
   PercentMult: 1
-  Unused2: 0x000000
+  Flags:
+  - OnDeath
+  Unused2: 0x606F41
+  Unused3: 1
 DetectionSoundLevel: Normal
 Template: 01398B:Skyrim.esm
