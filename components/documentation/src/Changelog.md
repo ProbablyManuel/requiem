@@ -42,7 +42,7 @@ Tweaks
 Bug Fixes
 ---------
 
-* Synchronize with Unofficial Skyrim Special Edition Patch v4.3.9c.
+* Synchronize with Unofficial Skyrim Special Edition Patch v4.4.0.
 * Miraak always drops his mask upon death.
 * Miraak's Fire Storm deals damage instantly instead of continuously over 26 seconds (not including 4 seconds of tapering). This significantly reduces the damage dealt by Miraak.
 * Miraak's fire wyrm lasts for 60 seconds instead of 10.
