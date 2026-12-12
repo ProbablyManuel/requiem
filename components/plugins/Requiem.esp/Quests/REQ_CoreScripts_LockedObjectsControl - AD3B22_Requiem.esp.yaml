@@ -15,6 +15,9 @@ VirtualMachineAdapter:
         Object: 82F3AF:Requiem.esp
         Alias: 10
       - MutagenObjectType: ScriptObjectProperty
+        Name: followerControl
+        Object: 82F3AF:Requiem.esp
+      - MutagenObjectType: ScriptObjectProperty
         Name: Lockpick
         Object: 00000A:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
@@ -33,36 +36,6 @@ VirtualMachineAdapter:
         Name: noLockpicksTooComplexForFollower
         Object: AE3B87:Requiem.esp
       - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level1Min
-        Object: AD38A7:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level1Opt
-        Object: AD38B1:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level2Min
-        Object: AD38A6:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level2Opt
-        Object: AD38A4:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level3Min
-        Object: AD38A5:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level3Opt
-        Object: AD38AF:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level4Min
-        Object: AD38A8:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level4Opt
-        Object: AD38AC:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level5Min
-        Object: AD38B0:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: REQ_GV_Lockpick_Expertise_Level5Opt
-        Object: AD38A9:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
         Name: REQ_GV_Lockpick_NumLockPicks_MinBase
         Object: AD38AD:Requiem.esp
       - MutagenObjectType: ScriptObjectProperty
@@ -74,9 +47,6 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: REQ_GV_Lockpick_NumLockPicks_OptScale
         Object: AD38AB:Requiem.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: SkeletonKey
-        Object: 03A070:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: tooComplex
         Object: AE3B88:Requiem.esp

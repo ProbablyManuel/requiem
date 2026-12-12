@@ -11,6 +11,10 @@ VirtualMachineAdapter:
     - Name: REQ_MCM_DataStorage
       Properties:
       - MutagenObjectType: ScriptObjectProperty
+        Name: lockedObjectsControl
+        Object: AD3B22:Requiem.esp
+        Alias: 18
+      - MutagenObjectType: ScriptObjectProperty
         Name: mcm
         Object: 6E5FE6:Requiem.esp
       - MutagenObjectType: ScriptObjectProperty
