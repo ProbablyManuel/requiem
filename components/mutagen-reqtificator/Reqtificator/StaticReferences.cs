@@ -82,9 +82,6 @@ namespace Reqtificator.StaticReferences
     {
         public static readonly IFormLinkGetter<IQuestGetter> LockpickingControl =
             new FormLink<IQuestGetter>(FormKey.Factory("AD3B22:Requiem.esp"));
-
-        public static readonly IFormLinkGetter<IQuestGetter> FollowerControl =
-            new FormLink<IQuestGetter>(FormKey.Factory("82F3AF:Requiem.esp"));
     }
 
     internal static class Npcs
