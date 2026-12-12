@@ -12,6 +12,7 @@ using Noggog;
 using Reqtificator.Configuration;
 using Reqtificator.Events;
 using Reqtificator.Events.Outcomes;
+using Reqtificator.Utils;
 using Serilog;
 using Serilog.Events;
 
@@ -170,6 +171,9 @@ namespace Reqtificator
 
         public static void WritePatchToDisk(SkyrimMod generatedPatch, string outputDirectory, ILoadOrder<IModListing<ISkyrimModGetter>> loadOrder)
         {
+            //TODO: remove when https://github.com/Mutagen-Modding/Mutagen/issues/706 is fixed
+            StaleSplitFileCleanup.DeleteSplitFiles(generatedPatch.ModKey, outputDirectory);
+
             generatedPatch.BeginWrite
                 .ToPath(Path.Combine(outputDirectory, generatedPatch.ModKey.FileName))
                 .WithLoadOrder(loadOrder)
