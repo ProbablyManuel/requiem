@@ -35,6 +35,9 @@ Tweaks
 * Magnitude of Arcane Power is doubled.
 * Annihilation doesn't deal random damage.
 * Lockpicking messages that don't require a decision, such as a lock being too complex for your expertise, are shown as brief notifications instead of message boxes. You are only asked whether your follower should pick a lock if you can't pick it yourself or have no lockpicks.
+* Lockpicking messages appear faster after activating a lock.
+* The lockpicking expertise of your current followers is shown in the MCM skills menu.
+* The lockpicking menu stays open if a lock is too complex for your expertise. It is only closed if you let your follower pick the lock. You still can't pick such locks because their sweet spot is too small.
 
 Bug Fixes
 ---------
@@ -93,6 +96,7 @@ Bug Fixes
 * Enchanted iron arrows aren't supersonic.
 * Necromancy doesn't increase the duration of spells that are supposed to be excluded from it.
 * A number of typos in descriptions, names, and editor ids are fixed.
+* Followers refuse to pick locks in cells owned by an NPC if they are law-abiding, and picking such locks is considered a crime.
 
 
 Internal Quality Improvements (only relevant for modders)
@@ -102,6 +106,7 @@ Internal Quality Improvements (only relevant for modders)
 * The damage of werewolves is defined in the race record.
 * Arrows and bolts have consistent impact force.
 * Bolts have no muzzle flash data.
+* The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
 
 
 Requiem 6.0.2 - "Unbroken Road"  Bugfix Pack #2

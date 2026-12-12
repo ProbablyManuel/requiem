@@ -2,6 +2,7 @@ scriptname REQ_MCM_Skills extends SKI_ConfigBase
 
 REQ_AttributeSystem Property data Auto
 Actor Property Player Auto
+REQ_LockedObjectsControl Property lockedObjectsControl Auto
 
 String Function format_float(Float value, int after_decimal)
 	String text = value as String
@@ -155,7 +156,15 @@ Event OnPageReset(String page)
         SetCursorPosition(6)
         AddHeaderOption("$REQ_expertise_header_rogue")
         AddHeaderOption("")
-        AddTextOptionST("Expertise_Lockpicking", "$REQ_expertise_lockpicking", player.getAV("LockpickingMod") as Int)
+        AddTextOptionST("Expertise_Lockpicking", "$REQ_expertise_lockpicking", lockedObjectsControl.GetExpertise(player))
+        Actor[] followers = lockedObjectsControl.followerControl.GetCurrentFollowers()
+        index = 0
+        While index < followers.Length
+            If followers[index] != None
+                AddTextOption("$REQ_expertise_lockpicking_follower{" + followers[index].GetDisplayName() + "}", lockedObjectsControl.GetExpertise(followers[index]))
+            EndIf
+            index += 1
+        EndWhile
     EndIf
 EndEvent
 

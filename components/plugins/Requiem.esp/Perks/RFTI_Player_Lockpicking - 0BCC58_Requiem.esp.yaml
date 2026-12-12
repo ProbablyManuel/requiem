@@ -1,17 +1,71 @@
 FormKey: 0BCC58:Requiem.esp
 EditorID: RFTI_Player_Lockpicking
+VirtualMachineAdapter:
+  Scripts:
+  - Name: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: lockedObjectsControl
+      Object: AD3B22:Requiem.esp
+      Alias: 18
+  ScriptFragments:
+    FileName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+    Fragments:
+    - Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_0
+    - FragmentIndex: 1
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_1
+    - FragmentIndex: 2
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_2
+    - FragmentIndex: 3
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_3
+    - FragmentIndex: 4
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_4
+    - FragmentIndex: 5
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_5
+    - FragmentIndex: 6
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_6
+    - FragmentIndex: 7
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_7
+    - FragmentIndex: 8
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_8
+    - FragmentIndex: 9
+      Unknown2: 1
+      ScriptName: PRKF_RFTI_Player_Lockpicking_0B0BCC58
+      FragmentName: Fragment_9
 Name:
   TargetLanguage: English
   Value: 'REQ GM: Control Center for lock picking'
 Description:
   TargetLanguage: English
   Value: >-
-    The "expertise" is stored in the "lockpickingmod" actor value. This perk is complemented by a Reqtificator-distributed script which blocks default activation for the player and his followers on all chests and doors. If the object is locked, the script checks the expertise of the player and his buddies and then offers the appropriate options.
+    The "expertise" is stored in the "lockpickingmod" actor value. If the player activates a locked door or container without having lockpicks or the required expertise, this perk runs a script in addition to the normal activation. The script checks the expertise of the player and their followers and then shows the appropriate message or options.
 
 
     functionality of this perk:
 
     255 - set sweetspot width to 0 for all locks
+
+    5x - run script if player has lockpicks but lacks required expertise
+
+    4x - run script if player has no lockpicks
 
     3x - set basic sweetspot width if expertise exceeds minimum threshold
 
@@ -24,14 +78,14 @@ Effects:
   Priority: 21
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Flags:
       - OR
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38B1:Requiem.esp
+      ComparisonValue: 2
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -47,14 +101,14 @@ Effects:
   Priority: 22
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Flags:
       - OR
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38A4:Requiem.esp
+      ComparisonValue: 4
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -70,14 +124,14 @@ Effects:
   Priority: 23
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Flags:
       - OR
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38AF:Requiem.esp
+      ComparisonValue: 6
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -93,14 +147,14 @@ Effects:
   Priority: 24
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Flags:
       - OR
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38AC:Requiem.esp
+      ComparisonValue: 8
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -116,14 +170,14 @@ Effects:
   Priority: 25
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Flags:
       - OR
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38A9:Requiem.esp
+      ComparisonValue: 10
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -146,12 +200,12 @@ Effects:
         MutagenObjectType: HasKeywordConditionData
         Keyword: AD3A3E:Requiem.esp
       ComparisonValue: 1
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38A7:Requiem.esp
+      ComparisonValue: 1
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -167,12 +221,12 @@ Effects:
   Priority: 32
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38A6:Requiem.esp
+      ComparisonValue: 3
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -193,12 +247,12 @@ Effects:
   Priority: 33
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38A5:Requiem.esp
+      ComparisonValue: 5
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -219,12 +273,12 @@ Effects:
   Priority: 34
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38A8:Requiem.esp
+      ComparisonValue: 7
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -245,12 +299,12 @@ Effects:
   Priority: 35
   Conditions:
   - Conditions:
-    - MutagenObjectType: ConditionGlobal
+    - MutagenObjectType: ConditionFloat
       CompareOperator: GreaterThanOrEqualTo
       Data:
         MutagenObjectType: GetActorValueConditionData
         ActorValue: LockpickingModifier
-      ComparisonValue: AD38B0:Requiem.esp
+      ComparisonValue: 9
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -267,6 +321,389 @@ Effects:
   PerkConditionTabCount: 2
   Modification: Add
   Value: 1
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 41
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 1
+  Flags:
+    Flags:
+    - RunImmediately
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 42
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 25
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 2
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 43
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 25
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 50
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 4
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 44
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 50
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 75
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 6
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 45
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 75
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 100
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 8
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 51
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetActorValueConditionData
+        ActorValue: LockpickingModifier
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: HasKeywordConditionData
+        Keyword: AD3A3E:Requiem.esp
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 1
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 1
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 52
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetActorValueConditionData
+        ActorValue: LockpickingModifier
+      ComparisonValue: 3
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 25
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 3
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 53
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetActorValueConditionData
+        ActorValue: LockpickingModifier
+      ComparisonValue: 5
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 25
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 50
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 5
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 54
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetActorValueConditionData
+        ActorValue: LockpickingModifier
+      ComparisonValue: 7
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 50
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 75
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 7
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
+- MutagenObjectType: PerkEntryPointAddActivateChoice
+  Priority: 55
+  Conditions:
+  - Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 00000A:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetItemCountConditionData
+        ItemOrList: 03A070:Skyrim.esm
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetActorValueConditionData
+        ActorValue: LockpickingModifier
+      ComparisonValue: 9
+  - RunOnTabIndex: 1
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetLockedConditionData
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThan
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 75
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThanOrEqualTo
+      Data:
+        MutagenObjectType: GetLockLevelConditionData
+      ComparisonValue: 100
+  Flags:
+    Flags:
+    - RunImmediately
+    FragmentIndex: 9
+  EntryPoint: Activate
+  PerkConditionTabCount: 2
 - MutagenObjectType: PerkEntryPointModifyValue
   Priority: 255
   EntryPoint: ModLockpickSweetSpot

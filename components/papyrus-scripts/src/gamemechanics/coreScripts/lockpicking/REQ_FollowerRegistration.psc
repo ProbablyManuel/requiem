@@ -7,6 +7,15 @@ ReferenceAlias Property vanillaFollower Auto
 Faction Property playerFollowerFaction Auto
 {to be considered a current follower, the alias must be in this faction}
 
+ReferenceAlias Property lockpickMinion Auto
+{the follower mentioned in the lockpicking messages}
+ReferenceAlias Property lockpickTarget Auto
+{the object to be unlocked by the follower}
+ReferenceAlias Property lockpickWorker Auto
+{the follower executing the lockpicking packages}
+ReferenceAlias Property crimeTrigger Auto
+{the marker used to trigger theft alarms}
+
 ReferenceAlias[] checkForFollowers
 Int nAliasesToCheck = 0
 Actor[] minions
@@ -66,7 +75,6 @@ Actor[] Function GetCurrentFollowers()
       Actor minion = checkForFollowers[iAlias].GetReference() As Actor
       If (minion)
          If (minion.IsPlayerTeammate())
-            (GetAlias(iMinion) as ReferenceAlias).ForceRefTo(minion)
             minions[iMinion] = minion
             iMinion += 1
          EndIf
@@ -83,34 +91,34 @@ EndFunction
 ; set the follower to be used in lockpicking messages
 Function SetLockpickMinion(Actor minion)
    If (minion == none)
-      (GetAlias(4) as ReferenceAlias).Clear()
+      lockpickMinion.Clear()
    Else
-      (GetAlias(4) as ReferenceAlias).ForceRefTo(minion)
+      lockpickMinion.ForceRefTo(minion)
    EndIf
 EndFunction
 
 ; set the to be unlocked object
 Function SetLockpickTarget(ObjectReference target)
-   (GetAlias(6) as ReferenceAlias).ForceRefTo(target)
+   lockpickTarget.ForceRefTo(target)
 EndFunction
 
 ; set temporary ownership on the crime marker to trigger theft alarms
 Function SetTargetOwner(ActorBase owner, Faction ownerFaction)
-   ObjectReference alarm = (GetAlias(10) as ReferenceAlias).GetReference()
-   alarm.SetActorOwner(owner)
-   alarm.SetFactionOwner(ownerFaction)
+   ObjectReference crimeAlarm = crimeTrigger.GetReference()
+   crimeAlarm.SetActorOwner(owner)
+   crimeAlarm.SetFactionOwner(ownerFaction)
 EndFunction
 
 ; give the follower the command to pick the lock
 Function StartLockpicking()
-   ObjectReference minion = (GetAlias(4) as ReferenceAlias).GetReference()
-   (GetAlias(7) as ReferenceAlias).ForceRefTo(minion)
+   ObjectReference minion = lockpickMinion.GetReference()
+   lockpickWorker.ForceRefTo(minion)
 EndFunction
 
 ; clear aliases once the lockpicking operation ended
 Function ClearAliases()
-   (GetAlias(7) as ReferenceAlias).Clear()
-   (GetAlias(4) as ReferenceAlias).Clear()
-   (GetAlias(6) as ReferenceAlias).Clear()
+   lockpickWorker.Clear()
+   lockpickMinion.Clear()
+   lockpickTarget.Clear()
 EndFunction
 

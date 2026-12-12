@@ -3,6 +3,7 @@ Scriptname REQ_MCM_DataStorage extends REQ_CoreScript
 
 REQ_MCM Property mcm Auto
 REQ_MCM_Skills Property mcm_skills Auto
+REQ_LockedObjectsControl Property lockedObjectsControl Auto
 
 int Property iHoursToRespawnCell Auto
 int Property iHoursToRespawnCellCleared Auto
@@ -47,6 +48,7 @@ Function initScript(Int currentVersion, Int nevVersion)
 	mcm_skills.pages[1] = "$REQ_cat_skill_expertise"
 	mcm_skills.pages[2] = "$REQ_cat_skill1"
 	mcm_skills.player = Player
+	mcm_skills.lockedObjectsControl = lockedObjectsControl
     LoadInitValues()
     initdone = true
 EndFunction

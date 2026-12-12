@@ -101,12 +101,6 @@ namespace ReqtificatorTest.Transformers
                 Object = Quests.LockpickingControl.AsSetter(),
                 Flags = ScriptProperty.Flag.Edited
             });
-            lockPickingControScript.Properties.Add(new ScriptObjectProperty()
-            {
-                Name = "FollowerControl",
-                Object = Quests.FollowerControl.AsSetter(),
-                Flags = ScriptProperty.Flag.Edited
-            });
             return lockPickingControScript;
         }
     }
