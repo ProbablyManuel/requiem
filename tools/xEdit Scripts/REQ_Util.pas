@@ -230,7 +230,7 @@ var
   kwda: IwbElement;
   i: Integer;
 begin
-  kwda := ElementByPath(aeElement, 'KWDA');
+  kwda := ElementByPath(aeElement, 'Keywords\KWDA');
   for i := 0 to Pred(ElementCount(kwda)) do
     if EditorID(LinksTo(ElementByIndex(kwda, i))) = asKeyword then begin
       Result := True;
@@ -246,7 +246,7 @@ var
   i: Integer;
 begin
   keyword := KeywordToLoadOrderFormID(asKeyword);
-  kwda := ElementByPath(aeElement, 'KWDA');
+  kwda := ElementByPath(aeElement, 'Keywords\KWDA');
   if Assigned(kwda) then begin
     for i := 0 to Pred(ElementCount(kwda)) do
       if GetLoadOrderFormID(LinksTo(ElementByIndex(kwda, i))) = keyword then
@@ -254,7 +254,10 @@ begin
     SetEditValue(ElementAssign(kwda, HighInteger, nil, False), IntToHex(keyword, 8));
   end
   else begin
-    kwda := Add(aeElement, 'KWDA', True);
+    Add(aeElement, 'Keywords', True);
+    kwda := ElementByPath(aeElement, 'Keywords\KWDA');
+    if ElementCount(kwda) = 0 then
+      ElementAssign(kwda, HighInteger, nil, False);
     SetEditValue(ElementByIndex(kwda, 0), IntToHex(keyword, 8));
   end;
 end;
@@ -266,10 +269,10 @@ var
   kwda: IwbElement;
 begin
   keyword := KeywordToLoadOrderFormID(asKeyword);
-  kwda := ElementByPath(aeElement, 'KWDA');
+  kwda := ElementByPath(aeElement, 'Keywords\KWDA');
   if ElementCount(kwda) = 1 then begin
     if GetLoadOrderFormID(LinksTo(ElementByIndex(kwda, 0))) = keyword then
-      RemoveElement(aeElement, kwda);
+      RemoveElement(aeElement, 'Keywords');
   end
   else
     for i := 0 to Pred(ElementCount(kwda)) do

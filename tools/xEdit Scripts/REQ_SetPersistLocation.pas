@@ -1,4 +1,4 @@
-unit SetPersistentLocation;
+unit SetPersistLocation;
 
 
 function Process(e: IInterface): Integer;
@@ -16,7 +16,7 @@ begin
   end;
   locationNativeFormId := LoadOrderFormIDtoFileFormID(GetFile(e), GetLoadOrderFormID(location));
 
-  persistentLocation := ElementByPath(e, 'XLCN - Persistent Location');
+  persistentLocation := ElementByPath(e, 'XLCN - Persist Location');
   if not Assigned(persistentLocation) then
     persistentLocation := Add(e, 'XLCN', False);
   if GetNativeValue(persistentLocation) <> locationNativeFormId then

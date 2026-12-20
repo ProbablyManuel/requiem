@@ -16,19 +16,19 @@ begin
       template := LinksTo(ElementByPath(e, 'TPLT'));
       if SameText(Signature(template), 'NPC_') then begin
         if ElementExists(e, 'VMAD') then begin
-          if GetElementNativeValues(e, 'ACBS\Template Flags\Use Script') then begin
-            SetElementNativeValues(e, 'ACBS\Template Flags\Use Script', False);
+          if GetElementNativeValues(e, 'ACBS\Template Flags\Script') then begin
+            SetElementNativeValues(e, 'ACBS\Template Flags\Script', False);
           end
         end
         else begin
-          if not GetElementNativeValues(e, 'ACBS\Template Flags\Use Script') then begin
-            SetElementNativeValues(e, 'ACBS\Template Flags\Use Script', True);
+          if not GetElementNativeValues(e, 'ACBS\Template Flags\Script') then begin
+            SetElementNativeValues(e, 'ACBS\Template Flags\Script', True);
           end;
         end;
       end
       else if SameText(Signature(template), 'LVLN') then begin
-        if GetElementNativeValues(e, 'ACBS\Template Flags\Use Script') then begin
-          SetElementNativeValues(e, 'ACBS\Template Flags\Use Script', False);
+        if GetElementNativeValues(e, 'ACBS\Template Flags\Script') then begin
+          SetElementNativeValues(e, 'ACBS\Template Flags\Script', False);
         end;
       end;
     end;

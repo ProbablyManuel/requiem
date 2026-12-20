@@ -54,7 +54,7 @@ var
   keywords: IInterface;
   i: integer;
 begin
-  keywords := ElementByPath(e, 'KWDA');
+  keywords := ElementByPath(e, 'Keywords\KWDA');
   for i := 0 to Pred(ElementCount(keywords)) do
     if EditorID(LinksTo(ElementByIndex(keywords, i))) = s then 
       Result := True;

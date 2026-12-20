@@ -55,7 +55,7 @@ begin
   while i <= maxItemCondition do begin
     entry := ElementAssign(entryArray, HighInteger, nil, False);
     SetElementEditValues(entry, 'LVLO - Base Data\Level', '1');
-    SetElementEditValues(entry, 'LVLO - Base Data\Reference', IntToHex(GetLoadOrderFormID(e), 8));
+    SetElementEditValues(entry, 'LVLO - Base Data\Item', IntToHex(GetLoadOrderFormID(e), 8));
     SetElementEditValues(entry, 'LVLO - Base Data\Count', '1');
     extra := Add(entry, 'COED', True);
     SetElementNativeValues(extra, 'Item Condition', i / 100);

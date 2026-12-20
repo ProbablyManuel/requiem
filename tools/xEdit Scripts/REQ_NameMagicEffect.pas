@@ -35,7 +35,7 @@ begin
   if re_ignore.Match then
     Exit;
 
-  skill := GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Magic Skill');
+  skill := GetElementEditValues(e, 'DATA - Data\Magic Skill');
   if (skill <> 'Alteration') and (skill <> 'Conjuration') and (skill <> 'Destruction') and (skill <> 'Illusion') and (skill <> 'Restoration') then
     Exit;
 

@@ -13,10 +13,10 @@ begin
   // if Signature(e) = 'BPTD' then begin
   //   'Body Parts\Body Part\BPND - BPND\Actor Value'
   if Signature(e) = 'MGEF' then begin
-    Result := Result or SameText(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Actor Value'), av);
-    Result := Result or SameText(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Second Actor Value'), av);
-    Result := Result or SameText(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Magic Skill'), av);
-    Result := Result or SameText(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Resist Value'), av);
+    Result := Result or SameText(GetElementEditValues(e, 'DATA - Data\Actor Value'), av);
+    Result := Result or SameText(GetElementEditValues(e, 'DATA - Data\Second Actor Value'), av);
+    Result := Result or SameText(GetElementEditValues(e, 'DATA - Data\Magic Skill'), av);
+    Result := Result or SameText(GetElementEditValues(e, 'DATA - Data\Resist Value'), av);
   end
   else if Signature(e) = 'PERK' then begin
     effects := ElementByPath(e, 'Effects');
@@ -37,27 +37,33 @@ end;
 function EvaluateCondition(e: IInterface): Boolean;
 var
   i: Integer;
-  c: IInterface;
-  parameter: String;
+  c, child: IInterface;
+  t: Integer;
 begin
   if SameText(Name(e), 'Conditions') then
     for i := 0 to Pred(ElementCount(e)) do begin
       c := ElementByIndex(e, i);
-      if SameText(GetElementEditValues(c, 'CTDA - CTDA\Parameter #1'), av) then begin
+      if SameText(GetElementEditValues(c, 'CTDA\Parameter #1'), av) then begin
         Result := True;
         Exit;
       end;
-      if SameText(GetElementEditValues(c, 'CTDA - CTDA\Parameter #2'), av) then begin
+      if SameText(GetElementEditValues(c, 'CTDA\Parameter #2'), av) then begin
         Result := True;
         Exit;
       end;
     end
   else
-    for i := 0 to Pred(ElementCount(e)) do
-      if EvaluateCondition(ElementByIndex(e, i)) then begin
+    for i := 0 to Pred(ElementCount(e)) do begin
+      child := ElementByIndex(e, i);
+      // Conditions are only found in subrecord structs, arrays, and unions.
+      t := ElementType(child);
+      if (t <> etSubRecordStruct) and (t <> etSubRecordArray) and (t <> etSubRecordUnion) then
+        Continue;
+      if EvaluateCondition(child) then begin
         Result := True;
         Exit;
       end;
+    end;
   Result := False;
 end;
 
@@ -94,8 +100,9 @@ begin
   FilterVWD := False;
   FilterByHasVWDMesh := False;
   FilterHasVWDMesh := False;
-  FilterBySignature := False;
-  FilterSignatures := '';
+  // Only record types that can hold conditions, plus MGEF, PERK and WEAP for their actor value fields
+  FilterBySignature := True;
+  FilterSignatures := 'ALCH,COBJ,CPTH,ENCH,FACT,IDLE,INFO,INGR,LSCR,MESG,MGEF,MUST,PACK,PERK,QUST,SCEN,SCRL,SMBN,SMEN,SMQN,SNDR,SPEL,WEAP';
   FilterByBaseSignature := False;
   FilterBaseSignatures := '';
   FlattenBlocks := False;

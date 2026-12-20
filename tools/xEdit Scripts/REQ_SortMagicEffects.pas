@@ -43,13 +43,13 @@ var
   archtype: String;
 begin
   baseEffect := WinningOverride(LinksTo(ElementByPath(e, 'EFID - Base Effect')));
-  archtype := GetElementEditValues(baseEffect, 'Magic Effect Data\DATA - Data\Archtype');
+  archtype := GetElementEditValues(baseEffect, 'DATA - Data\Archetype');
   if SameText(archtype, 'Peak Value Modifier') or SameText(archtype, 'Value Modifier') then
-    Result := GetElementNativeValues(baseEffect, 'Magic Effect Data\DATA - Data\Actor Value')
+    Result := GetElementNativeValues(baseEffect, 'DATA - Data\Actor Value')
   else if SameText(archtype, 'Dual Value Modifier') then begin
-    Result := GetElementNativeValues(baseEffect, 'Magic Effect Data\DATA - Data\Actor Value');
+    Result := GetElementNativeValues(baseEffect, 'DATA - Data\Actor Value');
     if Result = 60 then  // Fame
-      Result := GetElementNativeValues(baseEffect, 'Magic Effect Data\DATA - Data\Second Actor Value');
+      Result := GetElementNativeValues(baseEffect, 'DATA - Data\Second Actor Value');
   end;
   if not Assigned(Result)
     then Result := 164;

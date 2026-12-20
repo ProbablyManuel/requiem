@@ -107,6 +107,7 @@ Internal Quality Improvements (only relevant for modders)
 * Arrows and bolts have consistent impact force.
 * Bolts have no muzzle flash data.
 * The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
+* The xEdit scripts are updated to SSEEdit 4.1.5t. Due to changes in the record definitions, some scripts no longer work with older versions.
 
 
 Requiem 6.0.2 - "Unbroken Road"  Bugfix Pack #2

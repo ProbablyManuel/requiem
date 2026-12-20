@@ -124,7 +124,10 @@ function GetItemDescription(e: IInterface): String;
 var
   ench: IInterface;
 begin
-  ench := WinningOverride(LinksTo(ElementByPath(e, 'EITM - Object Effect')));
+  if Signature(e) = 'WEAP' then
+    ench := WinningOverride(LinksTo(ElementByPath(e, 'Enchantment\EITM - Effect')))
+  else
+    ench := WinningOverride(LinksTo(ElementByPath(e, 'EITM - Enchantment')));
   if not Assigned(ench) then begin
     Result := GetElementNativeValues(e, 'DESC - Description');
     Exit;
@@ -160,7 +163,7 @@ begin
       description := GetApplyDescription(magicEffect, re_ench_apply.Groups[1])
     else if re_ench_equip_ability.Match then
       description := GetEquipAbilityDescription(magicEffect)
-    else if GetElementNativeValues(magicEffect, 'Magic Effect Data\DATA - Data\Flags\Hide in UI') = 0 then begin
+    else if GetElementNativeValues(magicEffect, 'DATA - Data\Flags\Hide in UI') = 0 then begin
       description := GetElementNativeValues(magicEffect, 'DNAM - Magic Item Description');
       mag := GetElementNativeValues(effect, 'EFIT - EFIT\Magnitude');
       dur := GetElementNativeValues(effect, 'EFIT - EFIT\Duration');
@@ -220,7 +223,7 @@ function GetEquipAbilityDescription(e: IInterface): String;
 var
   equipAbility: IInterface;
 begin
-  equipAbility := WinningOverride(LinksTo(ElementByPath(e, 'Magic Effect Data\DATA - Data\Equip Ability')));
+  equipAbility := WinningOverride(LinksTo(ElementByPath(e, 'DATA - Data\Equip Ability')));
   Result := GetEffectsDescription(equipAbility);
 end;
 

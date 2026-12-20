@@ -10,7 +10,7 @@ begin
     Exit;
   if SameText(Copy(EditorID(e), 1, 9), 'REQ_NULL_') then
     Exit;
-  skill := GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Magic Skill');
+  skill := GetElementEditValues(e, 'DATA - Data\Magic Skill');
   school := SchoolFromEditorID(EditorID(e));
   if school <> '' then
     Result := not SameText(skill, school)
