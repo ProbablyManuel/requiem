@@ -52,7 +52,7 @@ begin
   skill := GetSkillBoosts(e);
   fullName := GetElementNativeValues(e, 'FULL - Name');
 
-  output.Add(Format('%s,%.0f,%.0f,%.0f,%.0f,%g,%g,%g,"%s","%s","%s","%s",%s,%s', [fullName, health, magicka, stamina, carryWeight, unarmedDamage, magickaRate, staminaRate, blood, physique, heritage, cuisine, unperked, skill]));
+  output.Add(Format('%s,%.0f,%.0f,%.0f,%.0f,%.7g,%.7g,%.7g,"%s","%s","%s","%s",%s,%s', [fullName, health, magicka, stamina, carryWeight, unarmedDamage, magickaRate, staminaRate, blood, physique, heritage, cuisine, unperked, skill]));
 end;
 
 function Finalize: Integer;
@@ -101,7 +101,7 @@ begin
   for i := 0 to Pred(ElementCount(effects)) do begin
     effect := ElementByIndex(effects, i);
     magicEffect := WinningOverride(LinksTo(ElementByPath(effect, 'EFID - Base Effect')));
-    if GetElementNativeValues(magicEffect, 'Magic Effect Data\DATA - Data\Flags\Hide in UI') = -1 then
+    if GetElementNativeValues(magicEffect, 'DATA - Data\Flags\Hide in UI') = -1 then
       Continue;
     description := GetElementNativeValues(magicEffect, 'DNAM - Magic Item Description');
     mag := GetElementNativeValues(effect, 'EFIT - EFIT\Magnitude');
@@ -120,7 +120,7 @@ var
   keywords, keyword: IInterface;
 begin
   Result := nil;
-  keywords := ElementByPath(e, 'KWDA - Keywords');
+  keywords := ElementByPath(e, 'Keywords\KWDA');
   if not Assigned(keywords) then
     Exit;
   for i := 0 to Pred(ElementCount(keywords)) do begin

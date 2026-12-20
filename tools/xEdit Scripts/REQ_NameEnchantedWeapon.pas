@@ -24,7 +24,7 @@ var
 begin
   if Signature(e) <> 'WEAP' then Exit;
 
-  enchantment := WinningOverride(LinksTo(ElementByPath(e, 'EITM - Object Effect')));
+  enchantment := WinningOverride(LinksTo(ElementByPath(e, 'Enchantment\EITM - Effect')));
   if not Assigned(enchantment) then begin
     AddMessage(Name(e) + ' has no enchantment');
     Exit;

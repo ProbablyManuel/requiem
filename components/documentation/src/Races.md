@@ -190,7 +190,7 @@ Khajiit
     * Attacking, blocking, running, and jumping consumes 20% less stamina.
     * Attacks deal up to 20% more damage when your freedom of movement is unrestricted (0.5% per point of worn armor weight below 40).
     * Detrimental effects of skooma are greatly reduced.
-* **Khajiit Cuisine**: Elswyr Fondue is twice as nourishing.
+* **Khajiit Cuisine**: Elsweyr Fondue is twice as nourishing.
 * **Unperked Skills**:
     * You can sneak without perks.
     * You can pick pockets without perks.

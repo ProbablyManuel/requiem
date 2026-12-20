@@ -54,21 +54,21 @@ begin
     AddMessage(Name(e) + ' is not recognized');
     Exit;
   end;
-  if GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Archtype') = 'Paralysis' then begin
+  if GetElementEditValues(e, 'DATA - Data\Archetype') = 'Paralysis' then begin
     flags[0] := '0';
     flags[1] := '1';
     flags[2] := '1';
     flags[3] := '0';
   end;
 
-  if GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\Power Affects Magnitude') <> flags[0] then
-    SetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\Power Affects Magnitude', flags[0]);
-  if GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\Power Affects Duration') <> flags[1] then
-    SetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\Power Affects Duration', flags[1]);
-  if GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\No Magnitude') <> flags[2] then
-    SetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\No Magnitude', flags[2]);
-  if GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\No Duration') <> flags[3] then
-    SetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\No Duration', flags[3]);
+  if GetElementEditValues(e, 'DATA - Data\Flags\Power Affects Magnitude') <> flags[0] then
+    SetElementEditValues(e, 'DATA - Data\Flags\Power Affects Magnitude', flags[0]);
+  if GetElementEditValues(e, 'DATA - Data\Flags\Power Affects Duration') <> flags[1] then
+    SetElementEditValues(e, 'DATA - Data\Flags\Power Affects Duration', flags[1]);
+  if GetElementEditValues(e, 'DATA - Data\Flags\No Magnitude') <> flags[2] then
+    SetElementEditValues(e, 'DATA - Data\Flags\No Magnitude', flags[2]);
+  if GetElementEditValues(e, 'DATA - Data\Flags\No Duration') <> flags[3] then
+    SetElementEditValues(e, 'DATA - Data\Flags\No Duration', flags[3]);
   if flags[4] = '1' then
     AddKeyword(e, 'REQ_NoMagnitudeScaling')
   else

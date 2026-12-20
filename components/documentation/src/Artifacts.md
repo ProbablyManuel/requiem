@@ -157,7 +157,7 @@ Head
 * **Vokun**: Sneak attacks deal double damage to all targets.
 * **Volsung**: Ranged weapons deal 30% more damage.
 * **Wooden Mask**: The mask hums with an unfamiliar energy.
-* **Zahkriisos**: Bloodskale Blade deals 50% more damage. The energy blast deals 70 additional damage.
+* **Zahkriisos**: Bloodskal Blade deals 50% more damage. The energy blast deals 70 additional damage.
 
 Body
 ====
@@ -318,7 +318,7 @@ Battleaxe
 
 * **Axe of Eastmarch**: Deals 25 frost damage and twice as much stamina damage.
 * **Axe of Hjaalmarch**: The weapon is infused with a magical poison, dealing 10 damage to health and stamina for 5 seconds.
-* **Rueful Axe**: Armor penetration is increased by 20.
+* **Rueful Axe**: Armor penetration with two-handed weapons is increased by 20.
 * **Spectral Battleaxe**: Absorbs 50 health if wielded by a spectral draugr, but doesn't affect constructs.
 * **Steel Battleaxe of Fiery Souls**: Makes the target vulnerable to soul gems for 5 seconds. Deals 10 fire damage.
 * **Woodsman's Friend**: Deals 20 magic damage to animals.
@@ -329,7 +329,7 @@ Warhammer
 
 * **Aegisbane**: Deals 20 frost damage and twice as much stamina damage.
 * **Ancient Dawnguard Warhammer**: This sanctified warhammer is enchanted to devastate the undead and bypasses their resistance to blunt damage. Striking the ground creates a magical rune that explodes for 120 sun damage when undead enemies come near.
-* **Champion's Cudgel**: 50% chance for each element of Fire, Frost and Shock to do 25 points of damage.
+* **Champion's Cudgel**: 50% chance for each element of fire, frost, and shock to deal 25 damage.
 * **Longhammer**: The Longhammer swings 33% faster.
 * **The Warhammer of Inebriation**: No one knows what inspired the enchanter to create a weapon fueled by drunkenness. While you're tipsy, it absorbs 15 stamina per hit. As you strive to become dead drunk, this effect increases to up to 60 points.
 * **Trollsbane**: Burns trolls for 5 fire damage per second for 5 seconds. Slaying trolls recharges the enchantment.
@@ -365,8 +365,8 @@ Staff
 * **Halldir's Staff**: Commands a weak-minded target to commit suicide by slicing their wrist. Makes the target vulnerable to soul gems for 10 seconds.
 * **Hevnoraak's Staff**: Deals 50 poison damage for 2 seconds. Deals 2 poison damage for 300 seconds.
 * **Jyrik Gauldurson's Staff**: The caster evokes a bolt of lightning that deals 60 shock damage and half that magicka damage.
-* **Miraak's Staff**: Sprays writhing tentacles on the ground that stagger foes and deal 300 irresistible damage per second.
-* **Rahgot's Staff**: The caster tries to paralyze the target for 2 seconds.
+* **Miraak's Staff**: Deals 300 poison damage per second. Sprays writhing tentacles on the ground that stagger foes and reduce poison resistance by 100% for 10 seconds. Additionally deals 30 irresistible damage per second.
+* **Rahgot's Staff**: The caster tries to telekinetically imprison the target for 2 seconds.
 * **Sanguine Rose**: The Sanguine Rose summons a progressively more powerful dremora as your alcohol level increases. The summoned dremora is an archer at 25, a warrior at 50, and a mage at 100 additional health from alcohol.
 * **Sild's Staff**: Summons a Frost Atronach for 10 seconds wherever the caster is pointing.
 * **Skull of Corruption**: The Skull of Corruption causes creatures and people to flee from combat for 30 seconds. Additionally, it decreases armor rating by 500 and magic resistance by 50% when empowered. The staff can be empowered by casting it on sleeping people and stealing their dreams for Vaermima.
@@ -397,22 +397,22 @@ Staff
 Black Book
 ==========
 
-* **Epistolary Acumen**: When your Fire Breath shout kills an enemy, a fire wyrm emerges from their corpse to fight for you for 60 seconds.
 * **Epistolary Acumen**: Your Unrelenting Force shout does more damage and using all three words may disintegrate enemies.
+* **Epistolary Acumen**: When your Fire Breath shout kills an enemy, a fire wyrm emerges from their corpse to fight for you for 60 seconds.
 * **Epistolary Acumen**: Your Frost Breath shout encases foes in ice for 15 seconds.
+* **Filament and Filigree**: Health increases by 30.
 * **Filament and Filigree**: Magicka increases by 30.
 * **Filament and Filigree**: Stamina increases by 30.
-* **Filament and Filigree**: Health increases by 30.
-* **The Hidden Twilight**: Stamina recovers by 2 per second.
 * **The Hidden Twilight**: Health recovers by 2 per second.
+* **The Hidden Twilight**: Stamina recovers by 2 per second.
 * **The Hidden Twilight**: Magicka recovers by 2 per second.
-* **The Sallow Regent**: Lockpicks are 20% more durable. Pickpocketing is 10% more likely to succeed. You are 10% harder to detect. Sneak attacks deal 50% more damage to all targets.
-* **The Sallow Regent**: Spells are 10% stronger and last 10% longer.
 * **The Sallow Regent**: One-handed, two-handed, and ranged weapons deal 10% more damage. Blocking absorbs 10% more damage. Armor rating increases by 50.
+* **The Sallow Regent**: Spells are 10% stronger and last 10% longer.
+* **The Sallow Regent**: Lockpicks are 20% more durable. Pickpocketing is 10% more likely to succeed. You are 10% harder to detect. Sneak attacks deal 50% more damage to all targets.
 * **The Winds of Change**: Benefits of food are 50% stronger.
 * **The Winds of Change**: Attacks deal 10% more damage to people of the opposite sex. Spells are 10% stronger and last 10% longer when cast on people of the opposite sex.
 * **The Winds of Change**: Followers deal 20% more damage and their spells are 20% stronger and last 20% longer.
 * **Untold Legends**: Summons a Dremora merchant for 15 seconds.
-* **Untold Legends**: Summons a drum-shaped daedra to play for you, increasing your speech skill by 20 for 15 seconds.
 * **Untold Legends**: Summons a Dremora butler for 15 seconds to carry your excess items.
+* **Untold Legends**: Summons a drum-shaped daedra to play for you, increasing your speech skill by 20 for 15 seconds.
 

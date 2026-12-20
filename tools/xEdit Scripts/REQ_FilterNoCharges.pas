@@ -3,7 +3,7 @@ unit FilterNoCharges;
 
 function Filter(e: IInterface): Boolean;
 begin
-  Result := ElementExists(e, 'EITM - Object Effect') and not ElementExists(e, 'EAMT - Enchantment Amount');
+  Result := ElementExists(e, 'Enchantment\EITM - Effect') and not ElementExists(e, 'Enchantment\EAMT - Capacity');
 end;
 
 

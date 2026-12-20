@@ -81,7 +81,7 @@ begin
     for i := 0 to Pred(items.Count div 3) do begin
       entry := ElementAssign(entries, HighInteger, nil, False);
       SetElementEditValues(entry, 'LVLO - Base Data\Level', items[3 * i]);
-      SetElementEditValues(entry, 'LVLO - Base Data\Reference', items[3 * i + 1]);
+      SetElementEditValues(entry, 'LVLO - Base Data\Item', items[3 * i + 1]);
       SetElementEditValues(entry, 'LVLO - Base Data\Count', items[3 * i + 2]);
     end;
   end;
@@ -96,7 +96,7 @@ begin
   for i := 0 to Pred(ElementCount(items)) do begin
     entry := ElementByIndex(items, i);
     Result := Result + ',' + GetElementEditValues(entry, 'LVLO - Base Data\Level');
-    Result := Result + ',' + IntToHex(FileFormIDtoLoadOrderFormID(GetFile(items), GetElementNativeValues(entry, 'LVLO - Base Data\Reference')), 8);
+    Result := Result + ',' + IntToHex(FileFormIDtoLoadOrderFormID(GetFile(items), GetElementNativeValues(entry, 'LVLO - Base Data\Item')), 8);
     Result := Result + ',' + GetElementEditValues(entry, 'LVLO - Base Data\Count');
     if ElementExists(entry, 'COED - Extra Data') then
       Result := 'COED';

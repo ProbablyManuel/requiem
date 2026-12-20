@@ -33,10 +33,10 @@ begin
   values := TStringList.Create;
   values.Delimiter := ',';
   values.Add(re_effect.Groups[2] + re_effect.Groups[3] + '_' + re_effect.Groups[4]);
-  values.Add(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\Power Affects Magnitude'));
-  values.Add(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\Power Affects Duration'));
-  values.Add(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\No Magnitude'));
-  values.Add(GetElementEditValues(e, 'Magic Effect Data\DATA - Data\Flags\No Duration'));
+  values.Add(GetElementEditValues(e, 'DATA - Data\Flags\Power Affects Magnitude'));
+  values.Add(GetElementEditValues(e, 'DATA - Data\Flags\Power Affects Duration'));
+  values.Add(GetElementEditValues(e, 'DATA - Data\Flags\No Magnitude'));
+  values.Add(GetElementEditValues(e, 'DATA - Data\Flags\No Duration'));
   values.Add(IntToStr(BoolToInt(HasKeyword(e, 'REQ_NoMagnitudeScaling'))));
   values.Add(IntToStr(BoolToInt(HasKeyword(e, 'REQ_NoDurationScaling'))));
 

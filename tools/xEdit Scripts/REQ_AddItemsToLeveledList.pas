@@ -37,7 +37,7 @@ begin
     entry := ElementAssign(entryArray, HighInteger, nil, False);
   end;
   SetElementEditValues(entry, 'LVLO - Base Data\Level', '1');
-  SetElementEditValues(entry, 'LVLO - Base Data\Reference', IntToHex(GetLoadOrderFormID(e), 8));
+  SetElementEditValues(entry, 'LVLO - Base Data\Item', IntToHex(GetLoadOrderFormID(e), 8));
   SetElementEditValues(entry, 'LVLO - Base Data\Count', '1');
 end;
 

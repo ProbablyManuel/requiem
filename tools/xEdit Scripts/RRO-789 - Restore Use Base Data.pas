@@ -31,10 +31,10 @@ var
 begin
   if not SameText(Signature(e), 'NPC_') or not IsWinningOverride(e) then
     Exit;
-  if not GetElementNativeValues(e, 'ACBS\Template Flags\Use Base Data') then begin
-    if GetElementNativeValues(MasterOrSelf(e), 'ACBS\Template Flags\Use Base Data') then begin
+  if not GetElementNativeValues(e, 'ACBS\Template Flags\Base Data') then begin
+    if GetElementNativeValues(MasterOrSelf(e), 'ACBS\Template Flags\Base Data') then begin
       copy := wbCopyElementToFile(e, newPlugin, False, True);
-      SetElementNativeValues(copy, 'ACBS\Template Flags\Use Base Data', True);
+      SetElementNativeValues(copy, 'ACBS\Template Flags\Base Data', True);
     end;
   end;
 end;

@@ -53,6 +53,18 @@ ignore = [
     "REQ_Weapon_Dawnguard_Quarterstaff",
     "REQ_Weapon_Dawnguard_WarAxe",
     "REQ_Weapon_Dawnguard_Warhammer",
+    "REQ_Weapon_Dremora_Battleaxe",
+    "REQ_Weapon_Dremora_Bow",
+    "REQ_Weapon_Dremora_Greatsword",
+    "REQ_Weapon_Dremora_Mace",
+    "REQ_Weapon_Dremora_Sword",
+    "REQ_Weapon_Dremora_WarAxe",
+    "REQ_Weapon_Dremora_Warhammer",
+    "REQ_Weapon_Soulreaping_Battleaxe",
+    "REQ_Weapon_Soulreaping_Bow",
+    "REQ_Weapon_Soulreaping_Greatsword",
+    "REQ_Weapon_Soulreaping_Sword",
+    "REQ_Weapon_Soulreaping_WarAxe",
 ]
 add = {
     "Ring of Hircine": "Provides unlimited transformations for werewolves.",
@@ -158,7 +170,8 @@ df = df.dropna()
 df = df[~df["editor_id"].isin(ignore)]
 df = df.drop_duplicates(["name", "description"])
 df["key"] = df.apply(lambda x: get_key(x["editor_id"], x["name"]), axis=1)
-df = df.sort_values("key")
+# Stable sort so entries with the same key (e.g. the choices of a black book) keep their EditorID order
+df = df.sort_values("key", kind="stable")
 df = df.replace(r'<(\d+)>', r'\1', regex=True)
 with open("../../components/documentation/src/Artifacts.md", "w") as fh:
     for category in categories:
