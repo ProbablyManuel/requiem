@@ -15,7 +15,7 @@ Heavy Armor
 * **Ancient Nord Cuirass of the Tongue**: The Voice can be used 10% more often.
 * **Ancient Nord Gauntlets of the Tongue**: The Voice can be used 10% more often.
 * **Ancient Nord Helmet of the Tongue**: The Voice can be used 10% more often.
-* **Dwarven Boots of Bthar-zel**: Stamina increases by 75. Most slowing effects don't adversely affect you. Carry weight increases by 35. Magic deals 5% less damage to you.
+* **Dwarven Boots of Bthar-Zel**: Stamina increases by 75. Most slowing effects don't adversely affect you. Carry weight increases by 35. Magic deals 5% less damage to you.
 * **Dwarven Cuirass of Mzulft**: Health increases by 75. Most paralysis effects don't adversely affect you. Poison deals 75% less damage to you. Magic deals 15% less damage to you.
 * **Dwarven Gauntlets of Raldbthar**: One-handed weapons deal 25% more damage. Two-handed weapons deal 25% more damage. Blocking absorbs 25% more damage.
 * **Dwarven Helmet of Arkngthamz**: Magicka increases by 75. Absorb spells deal 35% less damage to you. Ranged weapons deal 25% more damage. Magic deals 5% less damage to you.
@@ -61,10 +61,10 @@ Light Armor
 * **Blackguard Cuirass**: Magic deals 16% less damage to you.
 * **Blackguard Gloves**: One-handed weapons deal 20% more damage.
 * **Blackguard Hood**: Ranged weapons deal 20% more damage.
-* **Deathbrand Boots**: You can feel how the life is sucked out of your body with terrifying pace, making your flesh wither within seconds! Stamina increases by 75. Most slowing effects don't adversely affect you. Fire deals 50% less damage to you.
-* **Deathbrand Cuirass**: You can feel how the life is sucked out of your body with terrifying pace, making your flesh wither within seconds! Magic deals 20% less damage to you. Health increases by 75. Most paralysis effects don't adversely affect you.
-* **Deathbrand Gauntlets**: You can feel how the life is sucked out of your body with terrifying pace, making your flesh wither within seconds! One-handed weapons deal 30% more damage. Armor rating increases by 150.
-* **Deathbrand Helmet**: You can feel how the life is sucked out of your body with terrifying pace, making your flesh wither within seconds! You can breathe underwater. Stamina recovers by 2 per second.
+* **Deathbrand Boots**: You can feel how the life is sucked out of your body at a terrifying pace, making your flesh wither within seconds! Stamina increases by 75. Most slowing effects don't adversely affect you. Fire deals 50% less damage to you.
+* **Deathbrand Cuirass**: You can feel how the life is sucked out of your body at a terrifying pace, making your flesh wither within seconds! Magic deals 20% less damage to you. Health increases by 75. Most paralysis effects don't adversely affect you.
+* **Deathbrand Gauntlets**: You can feel how the life is sucked out of your body at a terrifying pace, making your flesh wither within seconds! One-handed weapons deal 30% more damage. Armor rating increases by 150.
+* **Deathbrand Helmet**: You can feel how the life is sucked out of your body at a terrifying pace, making your flesh wither within seconds! You can breathe underwater. Stamina recovers by 2 per second.
 * **General Tullius' Boots**: Frost deals 50% less damage to you.
 * **General Tullius' Bracers**: One-handed weapons deal 30% more damage.
 * **General Tullius' Cuirass**: Magic deals 20% less damage to you.
@@ -83,7 +83,7 @@ Light Armor
 * **Nightingale Boots**: Movement noise is 100% quieter. Stamina regenerates 50% faster. Magic deals 5% less damage to you.
 * **Nightingale Cuirass**: Stamina increases by 125. Poison deals 100% less damage to you. Magic deals 15% less damage to you.
 * **Nightingale Gloves**: One-handed weapons deal 25% more damage. Ranged weapons deal 25% more damage. You are 25% harder to detect.
-* **Nightingale Hood**: Illusions spells cost 15% less. Magicka regenerates 150% faster. Magic deals 5% less damage to you.
+* **Nightingale Hood**: Illusion spells cost 15% less. Magicka regenerates 150% faster. Magic deals 5% less damage to you.
 * **Boots of the Old Gods**: You are 20% harder to detect.
 * **Cuirass of the Old Gods**: Destruction spells cost 12% less.
 * **Gauntlets of the Old Gods**: Ranged weapons deal 10% more damage.
@@ -100,7 +100,7 @@ Light Armor
 * **Ulen Ancestral Cuirass**: Poison deals 75% less damage to you. Health increases by 75. Most paralysis effects don't adversely affect you.
 * **Ulen Ancestral Gauntlets**: One-handed weapons deal 30% more damage. Armor penetration with one-handed weapons is increased by 10.
 * **Ulen Ancestral Helmet**: Ranged weapons deal 30% more damage. Armor penetration with ranged weapons is increased by 5.
-* **Ulfric's Boots**: Mass increases by the equivalent of worn equipment weighting 200.
+* **Ulfric's Boots**: Mass increases by the equivalent of worn equipment weighing 200.
 * **Ulfric's Cuirass**: Magic deals 20% less damage to you.
 * **Ulfric's Gauntlets**: One-handed weapons deal 30% more damage.
 * **Ulfric's Shield**: Magic deals 18% less damage to you.
@@ -202,13 +202,13 @@ Amulet
 ======
 
 * **Amulet of Articulation**: Speech skill is 35 higher. Persuasion checks in dialogue will almost always succeed.
-* **Amulet of Bats**: While wearing this amulet, Bats will drain life from any nearby enemies.
+* **Amulet of Bats**: While wearing this amulet, bats will drain life from any nearby enemies.
 * **Amulet of the Gargoyle**: While wearing this amulet, your Summon Gargoyle spell summons an additional Gargoyle for 30 seconds.
-* **Charmed Necklace**: You have a straight vision even while being inebriated, regardless of wether you're just tipsy or dead drunk. All other side-effects of alcohol apply normally.
+* **Charmed Necklace**: You have straight vision even while being inebriated, regardless of whether you're just tipsy or dead drunk. All other side-effects of alcohol apply normally.
 * **Gauldur Amulet**: You do not lose magicka when hit. Magicka increases by 0 (80% of your base magicka). Spells are 0% stronger and last 0% longer (5% of your base magicka).
 * **Gauldur Amulet Fragment**: Magicka increases by 30.
 * **Locket of Saint Jiub**: Carry weight increases by 150.
-* **Necromancer's Amulet**: Conjuration spells cost 25% less. Health increases by 50. Most paralysis effects don't adversely affect you. Magicka increases by 50. Absorb spells deal 35% less damage to you. Stamina increases by 50. Most slowing effects don't adversely affect you. Health regenerates 75% slower. At least 130 base health is required to curb the dark powers of the Necromancer's Amulet. Magicka regenerates 75% slower. At least 130 base magicka is required to curb the dark powers of the Necromancer's Amulet. Stamina regenerates 75% slower. At least 130 base stamina is required to curb the dark powers of the Necromancer's Amulet. Black soul gems can crafted with the perk Soul Gem Mastery.
+* **Necromancer's Amulet**: Conjuration spells cost 25% less. Health increases by 50. Most paralysis effects don't adversely affect you. Magicka increases by 50. Absorb spells deal 35% less damage to you. Stamina increases by 50. Most slowing effects don't adversely affect you. Health regenerates 75% slower. At least 130 base health is required to curb the dark powers of the Necromancer's Amulet. Magicka regenerates 75% slower. At least 130 base magicka is required to curb the dark powers of the Necromancer's Amulet. Stamina regenerates 75% slower. At least 130 base stamina is required to curb the dark powers of the Necromancer's Amulet. Black soul gems can be crafted with the perk Soul Gem Mastery.
 * **Saarthal Amulet**: Spells cost 10% less to cast.
 * **Savos Aren's Amulet**: Magic deals 20% less damage to you.
 
@@ -261,12 +261,12 @@ Sword
 * **Dawnbreaker**: Dawnbreaker deals 0 sun damage to undead (20 plus another 0.25 per undead killed) and turns undead up to level 0 (8 plus another 0.1 per undead killed). Killing an undead causes an explosion that turns nearby undead up to level 50 and deals 300 sun damage.
 * **Dragonbane**: The katana is enchanted to tear the dragons' flesh apart and deals 200 magic damage to them.
 * **Ebony Warrior's Sword**: Deals 75 fire damage. Undead up to level 100 flee for 5 seconds. Additionally, deals 100 magic damage to undead.
-* **Eduj**: Deals 30 frost damage and twice as much stamina damage. You feel Okin and Eduj almost swinging on their own will, swinging 15% faster as long as they are wielded together.
+* **Eduj**: Deals 30 frost damage and twice as much stamina damage. Okin and Eduj seem to swing of their own accord, striking 15% faster when wielded together.
 * **Gauldur Blackblade**: Absorbs 25 health, but doesn't affect constructs.
-* **General Tullius' Sword**: General Tulllius must have spent a fortune on this piece - it's perfectly balanced and emanates an overwhelming elemental power. This sword combines fire, frost, and shock into an elemental strike that deals 90 total damage.
+* **General Tullius' Sword**: General Tullius must have spent a fortune on this piece - it's perfectly balanced and emanates an overwhelming elemental power. This sword combines fire, frost, and shock into an elemental strike that deals 90 total damage.
 * **Ghostblade**: The blade consists of raw magic and ignores mundane armor completely.
 * **Gorak's Troll Gutting Knife**: Deals 30 fire damage.
-* **Harkon's Katana**: Lord Harkon's katana emnates a vile and dark power that absorbs 50 health, magicka, and stamina from warm-blooded creatures, and makes them vulnerable to soul gems for 5 seconds.
+* **Harkon's Katana**: Lord Harkon's katana emanates a vile and dark power that absorbs 50 health, magicka, and stamina from warm-blooded creatures, and makes them vulnerable to soul gems for 5 seconds.
 * **Herebane's Courage**: Deals 25 fire damage.
 * **Lunar Iron Sword**: Absorbs 20 health while the moons are out, but doesn't affect constructs.
 * **Lunar Steel Sword**: Absorbs 20 health while the moons are out, but doesn't affect constructs.
@@ -275,7 +275,7 @@ Sword
 * **Ragnok's Toothpick**: Deals 30 frost damage and twice as much stamina damage.
 * **Red Eagle's Bane**: Deals 25 fire damage. Absorbs 10 health, but doesn't affect constructs. Absorbs 10 stamina, but doesn't affect constructs.
 * **Red Eagle's Fury**: Deals 25 fire damage.
-* **Soulrender**: Soulrender feds upon the souls of its victims and makes them vulnerable to soul gems for 3 seconds. When attacking with two weapons, damage taken is halved.
+* **Soulrender**: Soulrender feeds upon the souls of its victims and makes them vulnerable to soul gems for 3 seconds. When attacking with two weapons, damage taken is halved.
 * **Spectral Sword**: Absorbs 50 stamina if wielded by a spectral draugr, but doesn't affect constructs.
 * **The Pale Blade**: Causes fear in creatures and people up to level 30 for 30 seconds. Deals 30 frost damage and twice as much stamina damage.
 * **Windshear**: Bash attacks made with this weapon have a chance of knocking enemies down.
@@ -289,7 +289,7 @@ War Axe
 * **Briarheart Geis**: 25% chance to paralyze Nords for 3 seconds.
 * **Lunar Iron War Axe**: Absorbs 20 health while the moons are out, but doesn't affect constructs.
 * **Lunar Steel War Axe**: Absorbs 20 health while the moons are out, but doesn't affect constructs.
-* **Okin**: Deals 30 frost damage and twice as much stamina damage. You feel Okin and Eduj almost swinging on their own will, swinging 15% faster as long as they are wielded together.
+* **Okin**: Okin and Eduj seem to swing of their own accord, striking 15% faster when wielded together.
 * **Stormbringer**: Stormbringer deals 10 shock damage for each of Kyne's blessings.
 
 Mace
@@ -309,7 +309,7 @@ Greatsword
 * **Bloodskal Blade**: Power attacks release an energy blast that deals 30 magic damage.
 * **Ebony Blade**: The Ebony Blade absorbs 0 health (4 per confidant, ally, or lover murdered with the blade). Attacks are silent and victims do not become hostile.
 * **Grimsever**: Deals 30 frost damage and twice as much stamina damage.
-* **Jon's Twohander**: Best sever the limbs of others, before they will sever your own!
+* **Jon's Twohander**: Best sever the limbs of others, before they sever your own!
 * **Stormfang**: Deals 30 shock damage and half as much magicka damage. Does triple damage to constructs.
 * **Tyranus' Greatsword**: Summoned daedra up to level 30 are sent back to Oblivion. If the target is not banished, it will be dealt 120 magic damage.
 
@@ -322,7 +322,7 @@ Battleaxe
 * **Spectral Battleaxe**: Absorbs 50 health if wielded by a spectral draugr, but doesn't affect constructs.
 * **Steel Battleaxe of Fiery Souls**: Makes the target vulnerable to soul gems for 5 seconds. Deals 10 fire damage.
 * **Woodsman's Friend**: Deals 20 magic damage to animals.
-* **Wuuthrad**: Forged from Ysgramor's bitter tears after the Elves' attack on Saarthal, Wuuthrad slew legions of mighty foes. The axe deals 80 shock damage and is fueled by the blood of Elves.                    
+* **Wuuthrad**: Forged from Ysgramor's bitter tears after the Elves' attack on Saarthal, Wuuthrad slew legions of mighty foes. The axe deals 80 shock damage and is fueled by the blood of Elves.
 
 Warhammer
 =========
@@ -369,7 +369,7 @@ Staff
 * **Rahgot's Staff**: The caster tries to telekinetically imprison the target for 2 seconds.
 * **Sanguine Rose**: The Sanguine Rose summons a progressively more powerful dremora as your alcohol level increases. The summoned dremora is an archer at 25, a warrior at 50, and a mage at 100 additional health from alcohol.
 * **Sild's Staff**: Summons a Frost Atronach for 10 seconds wherever the caster is pointing.
-* **Skull of Corruption**: The Skull of Corruption causes creatures and people to flee from combat for 30 seconds. Additionally, it decreases armor rating by 500 and magic resistance by 50% when empowered. The staff can be empowered by casting it on sleeping people and stealing their dreams for Vaermima.
+* **Skull of Corruption**: The Skull of Corruption causes creatures and people to flee from combat for 30 seconds. Additionally, it decreases armor rating by 500 and magic resistance by 50% when empowered. The staff can be empowered by casting it on sleeping people and stealing their dreams for Vaermina.
 * **Staff of Arcane Authority**: Targets up to level 15 won't fight for 5 seconds, as they will believe that they are hunted by overwhelming hordes of their worst nightmares. Thus, they are unable to do anything but run for the duration of the spell.
 * **Staff of Hag's Wrath**: Sprayed on the ground, it creates a wall of fire that deals 50 fire damage per second.
 * **Staff of Magnus**: The Eye of Magnus has charged the staff with almost god-like power. It absorbs 100 points of health and 500 points of magicka per second. When the target has no magicka left, health is absorbed instead.
