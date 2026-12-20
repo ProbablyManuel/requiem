@@ -59,9 +59,9 @@ Function RescaleEnchantment()
 		GreatBeastsSlain += 1
 	EndIf
 	Float MagicResist = 10.0 + GreatBeastsSlain * 3.0
-	Float PosionResist = 30.0 + GreatBeastsSlain * 9.0
+	Float PoisonResist = 30.0 + GreatBeastsSlain * 9.0
 	Float DiseaseResist = 30.0 + GreatBeastsSlain * 9.0
 	EnchAbility.SetNthEffectMagnitude(0, MagicResist)
-	EnchAbility.SetNthEffectMagnitude(1, PosionResist)
+	EnchAbility.SetNthEffectMagnitude(1, PoisonResist)
 	EnchAbility.SetNthEffectMagnitude(2, DiseaseResist)
 EndFunction

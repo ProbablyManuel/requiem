@@ -3,7 +3,7 @@ Scriptname REQ_PersistentSpellRescaling extends ActiveMagicEffect
 use all scaling factors from perks. Spells in the list are skipped if the NPC doesn't have them.}
 
 FormList Property SpellsToReapply Auto
-{reapply each of these persistent spells when the player closes the perk menu and has the spell}
+{reapply each of these persistent spells when the NPC is loaded and has the spell}
 GlobalVariable Property Version_Installed Auto
 {the global containing the version stamp of the esp}
 GlobalVariable Property Version_Active Auto

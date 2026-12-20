@@ -82,10 +82,10 @@ Event OnPlayerLoadGame()
 	RegisterKeys(True)
 EndEvent
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 	RegisterKeys(False)
 EndFunction
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	RegisterKeys(True)
 EndFunction

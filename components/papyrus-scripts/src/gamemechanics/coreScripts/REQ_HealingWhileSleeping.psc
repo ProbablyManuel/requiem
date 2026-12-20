@@ -32,10 +32,10 @@ Event OnSleepStop(bool abInterrupted)
     missingHealth = 0.0
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	registerForSleep()
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     unregisterForSleep()
 EndFunction

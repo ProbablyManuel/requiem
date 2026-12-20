@@ -14,7 +14,7 @@ Cuirass
 Boots
 -----
 
-* Belly of a Giant Slaugtherfish in the icy waters next to the ice floe with the serpent stone
+* Belly of a Giant Slaughterfish in the icy waters next to the ice floe with the serpent stone
 
 Gauntlets
 ---------
@@ -29,7 +29,7 @@ Shield
 Dagger
 ------
 
-* Shriekwind Bastion, hidden in a safe next to vampire boss chest in the room before the hall with the word wall
+* Shriekwind Bastion, hidden in a safe next to the vampire boss chest in the room before the hall with the word wall
 
 Tanto
 -----
@@ -120,7 +120,7 @@ Cuirass
 -------
 
 * Katariah, in the Emperor's Quarters
-* Shriekwind Bastion, hidden in a safe next to vampire boss chest in the room before the hall with the word wall
+* Shriekwind Bastion, hidden in a safe next to the vampire boss chest in the room before the hall with the word wall
 * War Quarters, behind the big stone bed
 
 Boots
@@ -249,7 +249,7 @@ Glass
 Helmet
 ------
 
-* Mzulft Aedrome, on a dead adventurer besides a pile of dead falmer
+* Mzulft Aedrome, on a dead adventurer beside a pile of dead falmer
 * Winterhold, in the Jarl's chest
 * Wreck of The Pride of Tel Vos, under water
     * Waterbreathing
@@ -258,7 +258,7 @@ Cuirass
 -------
 
 * Falkreath, in the Jarl's chest
-* Mzulft Aedrome, on a dead adventurer besides a pile of dead falmer
+* Mzulft Aedrome, on a dead adventurer beside a pile of dead falmer
 * North Watch Keep, in a prison cell
     * Extreme Health
 
@@ -266,7 +266,7 @@ Boots
 -----
 
 * Morthal, in the Jarl's chest
-* Mzulft Aedrome, on a dead adventurer besides a pile of dead falmer
+* Mzulft Aedrome, on a dead adventurer beside a pile of dead falmer
 * Twilight Sepulcher, on a shelf
     * Extreme Sneaking
 
@@ -276,7 +276,7 @@ Gauntlets
 * Darkwater Pass, under a waterfall in the upper level
     * Extreme Wielding
 * Morthal, in the Jarl's chest
-* Mzulft Aedrome, on a dead adventurer besides a pile of dead falmer
+* Mzulft Aedrome, on a dead adventurer beside a pile of dead falmer
 
 Shield
 ------
@@ -286,7 +286,7 @@ Shield
 Dagger
 ------
 
-* Mzulft Aedrome, on a dead adventurer besides a pile of dead falmer
+* Mzulft Aedrome, on a dead adventurer beside a pile of dead falmer
 * Solitude Catacombs, next to a skeleton
 * Stillborn Cave, under water
 * White Ridge Barrow, carried by Merilar Rendas
@@ -304,7 +304,7 @@ Shortsword
 Wakizashi
 ---------
 
-* Twilight Sepulcher, on table inside a side chamber
+* Twilight Sepulcher, on a table inside a side chamber
 
 Sword
 -----
@@ -367,7 +367,7 @@ Bow
 ---
 
 * Bloodlet Throne, somewhere on a dresser
-* Mzulft Aedrome, on a dead adventurer besides a pile of dead falmer
+* Mzulft Aedrome, on a dead adventurer beside a pile of dead falmer
 
 Crossbow
 --------

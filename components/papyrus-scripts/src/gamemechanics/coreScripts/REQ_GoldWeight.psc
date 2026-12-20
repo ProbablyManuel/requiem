@@ -27,11 +27,11 @@ Event OnPlayerLoadGame()
 	updateGoldWeightDisplay()
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	updateGoldWeightDisplay()
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     ; a new one will be spawned by restarting the parent quest
     player.removeItem(displayPurse, player.getItemCount(displayPurse), true)
     hidePursePlace.removeItem(displayPurse, hidePursePlace.getItemCount(displayPurse), true)

@@ -69,7 +69,7 @@ ignore = [
 add = {
     "Ring of Hircine": "Provides unlimited transformations for werewolves.",
     "Ring of Namira": "Feeding on corpses grants Namira's blessing: Health increases by 50 for 7200 seconds. Health regenerates 50% faster for 7200 seconds.",
-    "Necromancer's Amulet": "Black soul gems can crafted with the perk Soul Gem Mastery.",
+    "Necromancer's Amulet": "Black soul gems can be crafted with the perk Soul Gem Mastery.",
     "Bloodscythe": "Attacks deal 50% less damage to you while attacking with two weapons.",
     "Soulrender": "Attacks deal 50% less damage to you while attacking with two weapons.",
     "Miraak's Sword": "Attacks reach 20% further.",

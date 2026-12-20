@@ -5,7 +5,7 @@
 1. Load the old USSEP, the delta patch, and Requiem in xEdit.
 1. Make sure mod groups are disabled.
 1. Apply the script "REQ_UssepDiff" to Requiem.
-1. Now you have a nice view over the relevant records from the old and new USSEP.
+1. Now you have a nice view of the relevant records from the old and new USSEP.
 
 # How to forward changes in the scripts
 

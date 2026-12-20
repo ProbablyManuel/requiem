@@ -32,7 +32,7 @@ EndFunction
 
 Event OnEffectStart(Actor akTarget, Actor akCaster)
 	If akTarget.IsDead() || !akTarget.GetDisplayName()
-		Return ; Don't examine corpses or hidden mechanisms (eg. invisible goat)
+		Return ; Don't examine corpses or hidden mechanisms (e.g. invisible goat)
 	EndIf
 	If akCaster.GetDistance(akTarget) < 230
 		If !akTarget.IsHostileToActor(Game.GetPlayer()) \

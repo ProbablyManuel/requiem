@@ -1,5 +1,5 @@
 ScriptName REQ_ConditionalSubEffect extends ActiveMagicEffect
-{This script can be applied to a magic effect which is conditionalized at the spell level (and thus temporarily dispelled when the conditions are not satisfied) to apply another spell (ability type) only when the condition is currecntly fulfilled. Use this to deliver spells that require rescaling at runtime, like mass-dependent blocking costs.}
+{This script can be applied to a magic effect which is conditionalized at the spell level (and thus temporarily dispelled when the conditions are not satisfied) to apply another spell (ability type) only when the condition is currently fulfilled. Use this to deliver spells that require rescaling at runtime, like mass-dependent blocking costs.}
 
 Spell[] Property SubSpells Auto
 Actor target

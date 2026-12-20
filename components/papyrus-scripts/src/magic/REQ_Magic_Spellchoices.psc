@@ -1,5 +1,5 @@
 Scriptname REQ_Magic_Spellchoices Extends Quest
-{generic function for spell choices after magic perk acquiring}
+{generic function for spell choices after acquiring a magic perk}
 
 ReferenceAlias[] Property Toggles Auto
 ReferenceAlias[] Property Names Auto

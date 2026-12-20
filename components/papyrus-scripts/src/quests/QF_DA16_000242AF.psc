@@ -357,7 +357,7 @@ Alias_DA16VerenAmbushAlias.GetActorRef().AddToFaction(pDA16FoeFaction)
 Alias_DA16ThorekAmbushAlias.GetActorRef().RemoveFromFaction(pDA16Friend)
 Alias_DA16ThorekAmbushAlias.GetActorRef().AddToFaction(pDA16FoeFaction)
 ; Modified by Requiem:
-; Moved aggresion changes after faction changes to prevent Veren from attacking Thorek
+; Moved aggression changes after faction changes to prevent Veren from attacking Thorek
 Alias_DA16VerenAmbushAlias.GetActorRef().SetAv("Aggression", 2)
 Alias_DA16ThorekAmbushAlias.GetActorRef().SetAv("Aggression", 2)
 Alias_DA16VerenAmbushAlias.GetActorRef().StartCombat(Game.GetPlayer())

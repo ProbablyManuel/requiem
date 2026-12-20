@@ -6,9 +6,9 @@ Bool Property Restore Auto
 GlobalVariable Property UpdateInterval Auto
 {How often the message is displayed in seconds}
 GlobalVariable Property EnableAI Auto
-{How often the message is displayed in seconds}
+{Whether the AI of the actor is enabled when it is reset}
 GlobalVariable Property EnableMovement Auto
-{How often the message is displayed in seconds}
+{Whether the actor is allowed to move when it is reset}
 
 Float Health
 

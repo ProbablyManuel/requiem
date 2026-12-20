@@ -43,10 +43,10 @@ Float[] Property tier2_N_rise Auto
 Float[] Property tier2_D_rise Auto
 {tempering health distribution for quality tier 2 for large items with higher probability for good values}
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Float[] Function GetRange(String tiername)

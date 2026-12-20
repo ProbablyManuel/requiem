@@ -16,7 +16,7 @@ Event OnMenuOpen(String MenuName)
 	EndIf
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     Utility.Wait(0.5)
 	If (!FastTravelAllowed.GetValue())
 		Game.EnableFastTravel(False)
@@ -26,7 +26,7 @@ Function initScript(Int currentVersion, Int nevVersion)
 	RegisterForMenu("MapMenu")
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 	Game.EnableFastTravel(True)
 	UnregisterForAllMenus()
 EndFunction

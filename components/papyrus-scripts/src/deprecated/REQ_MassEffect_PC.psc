@@ -4,7 +4,7 @@ Scriptname REQ_MassEffect_PC extends REQ_Corescript
 Spell Property MassEffect Auto
 Perk Property MassPerk Auto
 Formlist Property worn Auto
-{an empty formlist, used to sort out multiple occurences of multi-slot equipment}
+{an empty formlist, used to sort out multiple occurrences of multi-slot equipment}
 
 ;extended mass effect variables
 Perk[] Property Perks_light Auto
@@ -39,10 +39,10 @@ endProperty
 ;note that the stack is cyclic instead of shifting its entries around
 Form[] stack_object ;array with all forms to be processed
 Bool[] stack_equipped ;denotes if stack_object with same index was unequipped or equipped
-int stack_current = -1; current index of stack evalution process
+int stack_current = -1; current index of stack evaluation process
 int stack_last = -1; last occupied stack index
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	stack_object = new Form[68]
 	stack_equipped = new Bool[68]
 	ratios_armor = new Float[3]
@@ -58,7 +58,7 @@ Function initScript(Int currentVersion, Int nevVersion)
 	Evaluate_Stack()
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 	UnregisterForAllMenus()
 	While GetState() == "working"
 		Utility.Wait(0.5)

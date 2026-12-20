@@ -125,7 +125,7 @@ val format by tasks.registering(FormatCSharpTask::class) {
 }
 
 val restoreTools by tasks.registering(RestoreDotnetToolsTask::class) {
-    description = "Loads the desired version of Dotnet build tool extensions requried by other tasks"
+    description = "Loads the desired version of Dotnet build tool extensions required by other tasks"
     group = "build"
 
     solutionFolder = file(".")

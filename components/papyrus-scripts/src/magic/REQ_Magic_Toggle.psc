@@ -1,5 +1,5 @@
 ScriptName REQ_Magic_Toggle extends ActiveMagicEffect
-{toggles the given spells of by dispelling them}
+{toggles the given spells off by dispelling them}
 
 Spell[] Property ToDispel Auto
 

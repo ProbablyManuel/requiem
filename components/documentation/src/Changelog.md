@@ -20,7 +20,7 @@ Tweaks
 * Storm of Steel is renamed to Duelist and increases power attack damage if both hands are equipped with a one-handed weapon or fist.
 * Staff of Miraak deals 30 irresistible damage and 300 poison damage per second (was 300 irresistible damage). The tentacles on the ground reduce poison resistance by 100%.
 * Werebears deal less extreme damage.
-* Dual wield power attacks cannot be executed when sneaking. This replaces a previous feature that allowed such sneak attacks but artifically nerfed their damage to match a single-handed sneak attack.
+* Dual wield power attacks cannot be executed when sneaking. This replaces a previous feature that allowed such sneak attacks but artificially nerfed their damage to match a single-handed sneak attack.
 * Alcohol ceases to apply beneficial effects when your alcohol level exceeds your base health.
 * Herebane's sword and shield are moved from the Soul Cairn to a more accessible location.
 * Each word of Dragon Aspect increases armor rating by 250.
@@ -28,10 +28,10 @@ Tweaks
 * Ulfric's armor has the vanilla appearance if not using the Creation Club patch.
 * The Notched Pickaxe is restored to improve interactions with other mods such as Legacy of the Dragonborn. It is wielded by a unique miner.
 * Sun damage to vampire NPCs stops earlier than for the player because unlike the player they cannot appropriately react to the sun.
-* Feeding on corpses via the Ring of Namira and the Green Pact use the same mechanism and rules. Notably, they properly stack now and the Green Pact has a cooldown of 8 hours so that the feeding prompt doesn't appear on every corpse.
+* Feeding on corpses via the Ring of Namira and the Green Pact uses the same mechanism and rules. Notably, they properly stack now and the Green Pact has a cooldown of 8 hours so that the feeding prompt doesn't appear on every corpse.
 * The Green Pact lasts twice as long.
 * Vampire NPCs don't regenerate health in the sun.
-* Paralyis effects are consistently named "Paralyis".
+* Paralysis effects are consistently named "Paralysis".
 * Magnitude of Arcane Power is doubled.
 * Annihilation doesn't deal random damage.
 * Lockpicking messages that don't require a decision, such as a lock being too complex for your expertise, are shown as brief notifications instead of message boxes. You are only asked whether your follower should pick a lock if you can't pick it yourself or have no lockpicks.
@@ -47,13 +47,13 @@ Bug Fixes
 * Miraak's Fire Storm deals damage instantly instead of continuously over 26 seconds (not including 4 seconds of tapering). This significantly reduces the damage dealt by Miraak.
 * Miraak's fire wyrm lasts for 60 seconds instead of 10.
 * Miraak's weapons during the fight have the same enchantments as the ones rewarded to the player.
-* The wounded dragon is always a common dragon with reduced health instead of having varying strength and one of the highest health pools of any dragon. In return, Irileth no longer deals artifically increased damage against the dragon.
+* The wounded dragon is always a common dragon with reduced health instead of having varying strength and one of the highest health pools of any dragon. In return, Irileth no longer deals artificially increased damage against the dragon.
 * Archers don't recoil when their arrow is blocked by a shield.
 * Vampires can travel via carriage or ferry during the day without dying upon arrival.
 * Netch float above the water.
 * Annihilation isn't resisted by magic resistance.
-* Single-handed power attacks while wielding two weapons use the normal sneak attack damage mutiplier.
-* Attacking and blocking doesn't continue draining stamina when Papyrus script lag becomes abnormally high. 
+* Single-handed power attacks while wielding two weapons use the normal sneak attack damage multiplier.
+* Attacking and blocking don't continue draining stamina when Papyrus script lag becomes abnormally high. 
 * Readying a bow with the attack button doesn't cost stamina.
 * Stealing dreams with the Skull of Corruption doesn't aggro the target.
 * Glass Bow of the Stag Prince recognizes slaying Sinding.
@@ -61,13 +61,13 @@ Bug Fixes
 * Gaining Voice of the Sky while it is already active refreshes the duration instead of applying multiple instances.
 * Meridia's Malediction always ends when you no longer carry Meridia's Beacon, including after placing the beacon on Meridia's statue.
 * A number of scenarios in which effects dispel other effects are fixed. Most notably, fire spells no longer dispel passive buffs such as Healing Aura.
-* The scaling effects of the Gauldur Amulet, Ring of Namura, and Volendrung update immediately.
+* The scaling effects of the Gauldur Amulet, Ring of Namira, and Volendrung update immediately.
 * The scaling effects of Dawnbreaker, Ebony Mail, Glass Bow of the Stag Prince, Mace of Molag Bal, Mehrunes' Razor, and Savior's Hide update periodically in the background.
 * Fire Breath, Frost Breath, and Drain Vitality are affected by perks that increase shout strength.
 * Mistress of the Dark doesn't increase attack speed and damage of nearby summons.
 * Illusion spells don't grant XP when cast on dead NPCs.
 * Fog of Shadows isn't easier to resist when dual-cast.
-* Fog of Shadows periodically checks if the target can break free from the spell insteading rapidly repeating the check until it succeeds.
+* Fog of Shadows periodically checks if the target can break free from the spell instead of rapidly repeating the check until it succeeds.
 * Vampire's Seduction is irresistible.
 * Vampires can feed on all calmed targets regardless of which effect calmed them.
 * Duplicate claws in Fellglow Keep are replaced by the normal ingredient.
@@ -83,18 +83,19 @@ Bug Fixes
 * The Atronach Forge doesn't yield cursed daedric weapons.
 * Cursed dremora items have a less exorbitant price.
 * Draugr don't use steel shields.
-* Vilkas consistently wields a Skyforge Steel Greatsword throughout the Companion's introduction. Farkas wields a battleaxe instead.
+* Vilkas consistently wields a Skyforge Steel Greatsword throughout the Companions' introduction. Farkas wields a battleaxe instead.
 * Silver arrows correctly show on the character's back.
 * Arcane Power clarifies it deals magic damage rather than truly irresistible damage.
 * The Charmed Necklace states that it prevents you from stumbling while drunk.
 * The total lifetime bounty is correctly adjusted after escaping from Cidhna Mine if other mods change the bounty values.
 * The vampire blood harvesting script doesn't trigger a Papyrus event every time an item is added to the player's inventory.
-* Smelting dwarven armors and weapons requires the same amount of dwarven powder than it yields ingots.
+* Smelting dwarven armors and weapons requires the same amount of dwarven powder as it yields ingots.
 * The daedric weapons added by Requiem have Atronach Forge recipes.
 * Simulacrum Battleaxe is loud.
-* Poisonous dragon breath has 5 second cooldown like elemental dragon breath.
+* Poisonous dragon breath has a 5 second cooldown like elemental dragon breath.
 * Enchanted iron arrows aren't supersonic.
 * Necromancy doesn't increase the duration of spells that are supposed to be excluded from it.
+* Spell tomes have the same name as the spell they teach.
 * A number of typos in descriptions, names, and editor ids are fixed.
 * Followers refuse to pick locks in cells owned by an NPC if they are law-abiding, and picking such locks is considered a crime.
 
@@ -106,6 +107,7 @@ Internal Quality Improvements (only relevant for modders)
 * The damage of werewolves is defined in the race record.
 * Arrows and bolts have consistent impact force.
 * Bolts have no muzzle flash data.
+* Spell tomes no longer contain placeholder text.
 * The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
 * The xEdit scripts are updated to SSEEdit 4.1.5t. Due to changes in the record definitions, some scripts no longer work with older versions.
 
@@ -139,7 +141,7 @@ Bug Fixes
 * Venomous dragons are resistant to elemental damage.
 * Lurkers and Seekers are weak to daedric weapons.
 * Frozen chaurus are resistant to poison.
-* Whisp shades and wisps are immune to poison and frost.
+* Wisp shades and wisps are immune to poison and frost.
 * Creatures who fly or levitate are immune to fall damage.
 * Night eye lasts indefinitely.
 * Stability enchantment can only be applied to a cuirass, shield, boots, necklace, or ring.
@@ -223,7 +225,7 @@ Tweaks
     * The Strong Stomach trait, which allowed for eating raw meat without penalties, is removed. The food poisoning caused by raw meat is instead countered by disease resistance. The two races who are known for eating raw meat, Argonian and Bosmer, are already resistant to disease. To keep the spirit of the Strong Stomach trait alive, the four races that used to have this trait now each have a favorite meal that grants a small bonus.
     * Bosmer must consciously choose whether to follow or reject the Green Pact.
 * Artifacts are completely overhauled. A full list of changes is available [here](https://github.com/ProbablyManuel/requiem/blob/main/components/documentation/src/Artifacts.md).
-* Most food provides one or more long lasting effect that is determined by the nutrition of the food. Different effects stack with each other. The magnitude is the same for each effect so that there are no useless items. The duration depends on the meal type (e.g. a stew lasts longer than a single vegetable) and is generally more long-lasting than before. The nutrients and their effects are as follows:
+* Most food provides one or more long-lasting effects that are determined by the nutrition of the food. Different effects stack with each other. The magnitude is the same for each effect so that there are no useless items. The duration depends on the meal type (e.g. a stew lasts longer than a single vegetable) and is generally more long-lasting than before. The nutrients and their effects are as follows:
     * Vegan: +40% disease resistance
     * Meat: +15 carry weight
     * Flour: Recovers 1 stamina per second
@@ -246,7 +248,7 @@ Tweaks
     * Completing Dragonslayer increases health, magicka and stamina by 100.
 * Instead of instantly reducing the attributes of vampires by up to 400 during the day, the sun damages attributes by up to 12 per second. The condition is mitigated when the sun is low or covered by clouds. The health damage stops when health drops below 30 in accordance with the Sanguinare Vampiris lore, which has no record of direct deaths from sunlight.
 * Vampires are not penalized for entering Sovngarde or a Hall of the Dead.
-* Health, magicka, and stamina regenerate at the same rate in and out of combat. A MCM option is available that increases magicka and stamina out of combat by 100%.
+* Health, magicka, and stamina regenerate at the same rate in and out of combat. An MCM option is available that increases magicka and stamina regeneration out of combat by 100%.
 * Armor penetration of enchanted spheres, giant frostbite spiders, and great beasts is reduced to 50% (was 75%).
 * Spell cost reduction is capped at 80%.
 * Potions reduce spell cost by at most 25%.
@@ -264,9 +266,9 @@ Tweaks
     * Completely restores health.
 * Eating raw meat or mammoth cheese applies the disease Food Poisoning which drains magicka and stamina by 50.
 * The Sap Spigot yields multiple bottles of Sleeping Tree Sap and it can be used more often.
-* Shrines of Azura, Boethiah, and Mephala are available in the mainland.
+* Shrines of Azura, Boethiah, and Mephala are available on the mainland.
 * The Shrine of Nocturnal only applies cleansing. The Nightingale armor and weapons function as Nocturnal's blessing.
-* Dragon priest masks armor type can be changed on the workbench in Bromjunaar Sanctuary. Their armor rating and weight matches a dragonscale or dragonplate helmet respectively. Tempering requires Legendary Blacksmithing.
+* Dragon priest masks' armor type can be changed on the workbench in Bromjunaar Sanctuary. Their armor rating and weight match a dragonscale or dragonplate helmet respectively. Tempering requires Legendary Blacksmithing.
 * Kyne's Peace doesn't make animals friendly but only restores attributes. Magnitude is reduced to 30/60/120 (was 100/250/500) and increases by 10/20/50 for each of Kyne's blessings.
 * The fonts in Apocrypha increase magicka or stamina regeneration by 10%.
 * Agent of Mara increases the effectiveness of healing spells by 10%.
@@ -274,7 +276,7 @@ Tweaks
 * Blessing of the Blades (fka Dragonslayer's Blessing) increases physical damage dealt to dragons by 15%.
 * Neloth's Experimental Spell increases health by 50. After swimming or being in the rain it decreases health by 50 instead.
 * Prowler's Profit increases movement speed by 10%. The previous effect, more gems in loot, has been merged into the Treasure Hunter perk.
-* Sinderion's Serendipity increases the effectivess of potions and poisons by 50% if they contain nirnroot as an ingredient.
+* Sinderion's Serendipity increases the effectiveness of potions and poisons by 50% if they contain nirnroot as an ingredient.
 * The Gift of Gab is removed. Instead completing Tending the Flames unlocks Dibella's greater blessing.
 * Voice of the Sky reduces shout cooldown by 10% for 1 day.
 * The rewards for promotions in the Imperial Legion and Stormcloaks follow a logical progression.
@@ -285,8 +287,8 @@ Tweaks
 * Important Dawnguard members wear enchanted Dawnguard armor.
 * Harkon wears a Necklace of Nullification and a Ring of Peerless Destruction.
 * Ancano wears a Necklace of Warmth and a Ring of Peerless Alteration.
-* Galmar wears a Necklace of Magic Supression and a Ring of Eminent Sure Grip.
-* Legate Rikke wears a Ring of Necklace of Eminent Blocking and a Ring of Eminent Wielding.
+* Galmar wears a Necklace of Magic Suppression and a Ring of Eminent Sure Grip.
+* Legate Rikke wears a Necklace of Eminent Blocking and a Ring of Eminent Wielding.
 * Ulfric wears a Necklace of Grounding and a Ring of the Peerless Knight.
 * General Tullius wears a Necklace of Peerless Health and a Ring of Peerless Stamina.
 * Belethor carries a Ring of Major Health.
@@ -312,14 +314,14 @@ Tweaks
 * Healing poultices increase health regeneration by 100% (was 50%).
 * Healing poultices have four servings.
 * Eating meals with multiple servings (bread and cheese wheels/slices) adds the leftover portions.
-* Food recipes and price are rebalanced to be more consistent.
+* Food recipes and prices are rebalanced to be more consistent.
 * Dremora Lord wields a greatsword.
 * The second rank of Battle Axe Focus and War Axe Focus increases damage by 20% (was 15%).
 * Imperial crossbow deals 15% more damage to better match its role as an Imperial weapon.
 * Elder Scrolls have distinct names.
 * Ice Wraith Bane is replaced by common healing potions.
 * Armor set bonus for Nightingale and shrouded armor is removed.
-* Wisp mothers are immune to poison and frost.
+* Wispmothers are immune to poison and frost.
 * Corrupted shades are immune to poison and strongly resistant to frost.
 * Death hounds are immune to poison and resistant to frost.
 * All divine amulets cost 200 gold.
@@ -328,7 +330,7 @@ Tweaks
 * Predator's Might is reverted to its original name Animal Allegiance to match the words of power.
 * Death hounds deal 10 frost damage to enemies within melee range.
 * White frostbite spiders and ice wolves don't deal more damage than their counterparts.
-* Whispmothers don't regenerate health.
+* Wispmothers don't regenerate health.
 * Kru'ul, Gigantic Mudcrab, Giant Slaughterfish, and Ulik don't have poison resistance.
 * The hostages in the Abandoned Shack don't have poison resistance.
 * Katria doesn't have a weakness to fire.
@@ -366,7 +368,7 @@ Bug Fixes
 * All bandits in Robber's Gorge become aggressive if the player initiates combat.
 * Elven Dai-Katana has the correct block bash impact data.
 * Steel Katana, Steel Wakizashi, Silver Katana, and Silver Wakizashi have the correct alternate block material.
-* Silver weapons have silver ingots as primary component to match all other weapon materials and avoid strange situations like that smelting down a silver greatsword yields more silver than is required to craft it.
+* Silver weapons have silver ingots as primary component to match all other weapon materials and avoid strange situations like smelting down a silver greatsword yielding more silver than is required to craft it.
 * A rarely used leveled list containing enchanted maces includes elven maces.
 * The additional damage from turn undead enchantments works.
 * Unarmed attacks apply impact effects to the player.
@@ -387,7 +389,7 @@ Bug Fixes
 * The lock level of Heartwood Mill is reverted to avoid a conflict with Skyrim Landscape and Water Fixes.
 * A number of typos in descriptions and editor ids are fixed.
 * Death hound companions have the same stats and abilities as hostile death hounds.
-* Armored and rigid skeleton have the same resistances as standard skeletons.
+* Armored and rigid skeletons have the same resistances as standard skeletons.
 * Coffins added by Dawnguard and Hearthfire provide the same magic resistance bonus to vampires.
 * Jyrik Gauldurson's elemental cloaks have a normal range.
 * Loyal and strange dogs have the same racial traits.
@@ -434,7 +436,7 @@ Internal Quality Improvements (only relevant for modders)
 * All perk abilities and racial traits use the common AbShow/AbHide effects.
 * Racial traits should be split into separate spells for FX, natural healing, armor, magical resistances, and other abilities.
 * Magic effects of abilities are sorted by actor values.
-* Bounties rewards are paid out directly instead of being nested inside a leveled list. As a result, Requiem no longer edits the BQScript script.
+* Bounty rewards are paid out directly instead of being nested inside a leveled list. As a result, Requiem no longer edits the BQScript script.
 * Spells that model natural armor are directly assigned to the race in the plugin instead of being distributed by the Reqtificator.
 
 
@@ -445,8 +447,8 @@ Tweaks
 ------
 
 * Excessively high lock levels on chests are reduced to account for the increased skill requirements of lockpicking perks. Generally, the following rules apply:
-    * Bandits chests are capped at Novice.
-    * Bandits boss chests are capped at Apprentice.
+    * Bandit chests are capped at Novice.
+    * Bandit boss chests are capped at Apprentice.
     * Draugr chests are capped at Adept.
     * Draugr boss chests are capped at Expert.
     * Dwarven chests are capped at Adept.
@@ -473,7 +475,7 @@ Bug Fixes
 * Arrows damage stamina and magicka on hit.
 * Wards block stamina damage on hit and reduce the probability of being staggered.
 * Rune traps are resisted by elemental resistance.
-* Extra shock damage to construct is resisted shock resistance.
+* Extra shock damage to constructs is resisted by shock resistance.
 * The hood of randomly spawned skeleton mages does not stretch upon death.
 * The Challenger is a mage.
 * Aicantar has heavy armor casting perks.
@@ -481,14 +483,14 @@ Bug Fixes
 * Lock bashing only works with melee weapon attacks.
 * Perfected Art has no effect when the player rather than the target is wearing heavy armor.
 * Polymorph does not affect dead targets.
-* Polymorph affects unique or essentials actors.
+* Polymorph affects unique or essential actors.
 * Weapons enchanted with Turn Undead have the same naming convention as other enchanted items.
 * Imperial Dagger, Mace, and Shortsword can be tempered.
 * Stamina Damage enchantment is not considered a Destruction effect.
 * Stalhrim Light Gauntlets do not receive extra unarmed damage from Combat Training.
 * Tantos have the correct equip sound.
 * Elven Greatsword has the correct Block Bash Impact Data Set.
-* Bonemold, Chitin, and Stalhrim shield have the correct Bash Impact Data Set.
+* Bonemold, Chitin, and Stalhrim shields have the correct Bash Impact Data Set.
 * A leveled list containing hunter loot is deleveled.
 * Description of Scroll of Soul Gem Evocation ends with a period.
 
@@ -496,7 +498,7 @@ Reqtificator
 ------------
 
 * Load order for GOG is automatically located. If both the Steam and GOG release are installed, GOG is preferred by default. This behavior can be overridden by the command line argument `--game=SkyrimSE` or `--game=SkyrimSEGog` respectively.
-* Critical damage is set to the weapon's final base damage to work around rounding errors. This computation cannot be opted out. From now on, it is the responsibility of each perk that uses **Calculate My Critical Hit Chance** to additionally set the desired critical damage through **Calculate My Critical Hit Damage**.
+* Critical damage is set to the weapon's final base damage to work around rounding errors. This computation cannot be opted out of. From now on, it is the responsibility of each perk that uses **Calculate My Critical Hit Chance** to additionally set the desired critical damage through **Calculate My Critical Hit Damage**.
 
 Internal Quality Improvements (only relevant for modders)
 ---------------------------------------------------------
@@ -517,7 +519,7 @@ Requiem 5.4.4 - "Towers and Shadows" Bugfix Pack #4
 Reqtificator
 ------------
 
-* A ignorable warning is displayed if the settings file from Scrambled Bugs could not be verified.
+* An ignorable warning is displayed if the settings file from Scrambled Bugs could not be verified.
 * No warning is displayed if the "Soul Gems: Black" patch from Scrambled Bugs is disabled because it is not a significant patch.
 * Load order and SKSE plugins are verified independently.
 * The displayed link to Dual Casting Fix is correct.
@@ -555,7 +557,7 @@ Bug Fixes
 * Spells can paralyze again.
 * Calm has non-zero magnitude.
 * Fire breath is always resisted by fire resistance.
-* Arcane Experimentation and Artificer's Insight requires at least three soul gems in your inventory.
+* Arcane Experimentation and Artificer's Insight require at least three soul gems in your inventory.
 * Creating enchantments through Arcane Experimentation and Artificer's Insight grants XP.
 * Exploding stalhrim arrows can be crafted.
 * Generic arrow leveled lists consistently have a 30% chance to spawn enchanted arrows.
@@ -628,7 +630,7 @@ Bug Fixes
 * Cold effects modify lockpick durability instead of lockpicking expertise. This fix is not retroactive unless you disable Survival Mode _before_ updating.
 * Treasure Hunter does not require Sophisticated Lockpicking.
 * Khajiit caravans, Enthir and Mallus still sell their normal wares after they become fences.
-* Dispel Soul Gems works are advertised.
+* Dispel Soul Gems works as advertised.
 * Mage Armor on Self (Rank V) increases armor rating by the intended amount.
 * Spectral Arrow is irresistible.
 * Dispel on Target does not dispel active magic effects from the caster.
@@ -648,7 +650,7 @@ Bug Fixes
 * Agent of Dibella only affects people.
 * Elemental silver arrows use the correct model.
 * Various typos in magic effect descriptions are fixed.
-* Elsi the Spiker has Quarterstaff Focus instead Warhammer Focus.
+* Elsi the Spiker has Quarterstaff Focus instead of Warhammer Focus.
 * Stalhrim bow and arrow have proper stats.
 * Quicksilver quarterstaff and shortsword are sold by blacksmiths.
 * Forsworn and hagravens have a chance to drop black soul gems regardless of the player's level.
@@ -688,7 +690,7 @@ Bug Fixes
 * Firiniel's End has proper stats.
 * A leveled list related to bandits does not unexpectedly spawn Nordic arrows.
 * Destruction Mastery perks only affect Destruction spells.
-* Dremora Warlocks do not known Summon Dremora Archer because they cannot cast the spell.
+* Dremora Warlocks do not know Summon Dremora Archer because they cannot cast the spell.
 * Summon Skeletal Hero can be selected when taking Apprentice Conjuration.
 * Summon Spectral Warrior can be selected when taking Adept Conjuration.
 * Leftover faction edit from Minor Arcana to Valdr is removed.
@@ -710,7 +712,7 @@ Bug Fixes
 * Frost breath used by high-level dragons slows the player by the intended amount.
 * Telekinetic Execution cannot kill ghosts and the skeletal dragon.
 * Telekinetic Execution, Teleport Vitals, Phantasmal Killer, and feeding as a vampire cannot kill essential actors if the MCM option to make Essential Actors invincible is enabled.
-* Transmute Corpus can kill unique or essentials actors.
+* Transmute Corpus can kill unique or essential actors.
 * Transmute Corpus does not damage immune targets.
 * Summons are immune to Transmute Corpus.
 * Ghosts are immune to Teleport Vitals.
@@ -757,7 +759,7 @@ Bug Fixes
 * The Longhammer cannot be enchanted.
 * Auriel's Bow and Shield are not considered Daedric artifacts.
 * Auriel's Bow and Shield can be sold to merchants who deal in weapons and armors.
-* Giant Clubs are marked as warhammer instead of swords.
+* Giant Clubs are marked as warhammers instead of swords.
 * Nahkriin's Staff has a unique name.
 * Blade of Markarth is renamed to Blade of the Reach.
 * Notched Pickaxe is not a war axe.
@@ -810,7 +812,7 @@ Internal Quality Improvements (only relevant for modders)
 * Spells have improved EditorIDs.
 * Notes have improved EditorIDs.
 * Ammo projectiles have improved EditorIDs.
-* Potions and poison do not have a redundant 0 in their EditorID.
+* Potions and poisons do not have a redundant 0 in their EditorID.
 * Several hidden ITMs are cleaned.
 
 
@@ -860,7 +862,7 @@ Tweaks
 * Lockpicking expertise is explained in the help menu.
 * All edits to horse NPCs including the armors are removed, leaving this area of the game to other mods. Movement speed changes are reimplemented as movement types.
 * Most text improvements from [Requiem - Alternative Descriptions](https://www.nexusmods.com/skyrimspecialedition/mods/33663) are forwarded (but not the consolidated descriptions).
-* Descriptions of food, potions, enchantments, and abilities are reworded to full sentences that provide a bit more variance and flavor then "Increases A by X".
+* Descriptions of food, potions, enchantments, and abilities are reworded to full sentences that provide a bit more variance and flavor than "Increases A by X".
 * Wooden Crossbow is renamed to Imperial Crossbow.
 
 Bug Fixes
@@ -889,7 +891,7 @@ Bugfixes
 --------
 
 * Ulfric's armor has its enchantments back.
-* The abilities distributed by the Reqtificator to all NPCs are not dispeled on death. Among other things, this fixes reanimated NPCs sometimes having very low attack speed.
+* The abilities distributed by the Reqtificator to all NPCs are not dispelled on death. Among other things, this fixes reanimated NPCs sometimes having very low attack speed.
 * War Axe Focus 1 and Battleaxe Focus 1 increase damage by 10% (was 5%) to match the next two ranks.
 * Greatsword Focus increases attack speed by 8% per rank (was 10%) to match its one-handed counterpart.
 * Devastating Strike increases power attack damage by 20% (was 25%) to match its one-handed counterpart.
@@ -901,7 +903,7 @@ Bugfixes
 * Telekinetic Nova always knocks down vulnerable targets.
 * Strong boxes respawn when the cell resets.
 * Halvar's Boots have the correct model.
-* Skaal armor is considered warm by Surival Mode.
+* Skaal armor is considered warm by Survival Mode.
 * Ancient Nord Armor of the Tongue cannot be disenchanted.
 * Material bonus of chainmail armor is correctly named "Slash Protection".
 * Enchanted Imperial armors have proper names.
@@ -1077,7 +1079,7 @@ Tweaks
     * No items require firewood.
 * Tempering components changes:
     * Ancient Nord armor requires steel instead of iron.
-    * Blade of Woe require ebony instead of steel.
+    * Blade of Woe requires ebony instead of steel.
     * Dawnguard crossbow requires silver instead of steel.
     * Dragon Priest Dagger requires iron instead of Dwarven metal.
     * Dragonbane requires steel instead of quicksilver.
@@ -1085,11 +1087,11 @@ Tweaks
     * General Tullius' armor requires leather instead of steel.
     * Guard armor requires leather instead of iron.
     * Harkon's sword requires ebony instead of steel.
-    * Iron armor with pauldrons requires iron instead of corrundum.
-    * Ironhand Gauntlets requires steel instead of iron.
+    * Iron armor with pauldrons requires iron instead of corundum.
+    * Ironhand Gauntlets require steel instead of iron.
     * Kahvozein's Fang requires dragon bone instead of dwarven metal.
     * Nightingale armor requires leather instead of void salts.
-    * Poacher's Axe requires requires iron instead of steel.
+    * Poacher's Axe requires iron instead of steel.
     * Rueful Axe requires silver instead of ebony.
     * Savior's Hide requires steel instead of leather.
     * Scale armor requires steel instead of corundum.
@@ -1145,7 +1147,7 @@ Internal Quality Improvements (only relevant for modders)
 * REQ_ArmorUnion_Chitin is deprecated. Morag Tong armor shares its armor set keyword with chitin light armor.
 * Enchanted Dawnguard crossbows do not use the improved crossbow as base weapon. (The enchanted improved crossbows are currently unused.)
 * Thalmor archers inherit their inventory from the template.
-* Redundant edits to Skyhaven Temple are removed.
+* Redundant edits to Sky Haven Temple are removed.
 * LootDwarvenWeapon15 does not contain enchanted weapons.
 * LItemDawnguardWarAxe is reverted to its vanilla functionality.
 * csDraugrMissile is removed from the plugin because it's effectively an ITM.
@@ -1189,7 +1191,7 @@ Internal Quality Improvements (only relevant for modders)
 
 * `REQ_SunDamage` is assigned to all sun magic effects.
 * `REQ_NoLifeDrainAllowed` is only assigned to magic effects.
-* All deprecated record have the prefix DEPRECATED instead of LEGACY in their EditorID.
+* All deprecated records have the prefix DEPRECATED instead of LEGACY in their EditorID.
 * Several unused absorb effects are nullified.
 * Unused entries are removed from `Reqtificator.conf`.
 
@@ -1363,7 +1365,7 @@ New Features
     * Stalhrim Heavy: +6% frost resistance.
     * Stalhrim Light: +4% frost resistance.
     * Steel Plate: 8% less damage from slashing weapons.
-    * Stormcloak Officer: Nearby Stormcloak soldiers deal+4% damage.
+    * Stormcloak Officer: Nearby Stormcloak soldiers deal +4% damage.
 * Each rank of ranged protection provided by armors grants 50 armor rating (was 60). The ranks are no longer listed in the active magic effects screen. To this end, the ranks are reassigned as follows to provide a more intuitive progression:
     * Rank 1 are low-level light armors: Alik'r, Blackguard, Forsworn, Fur, Guard, Hide, Imperial light, Leather, Linwe's, Shrouded, Skaal, Stormcloak, Thieves Guild, and Vampire armor.
     * Rank 2 are mid-level light armors: Chitin, Dawnguard Light, Elven, Falmer, Morag Tong, Reinforced Chitin, Penitus Oculatus, and Scaled armor.
@@ -1450,7 +1452,7 @@ Internal Quality Improvements (only relevant for modders)
 
 * `000AD241 <ArmorImperialHeavyOutfitOfficer>` is exclusively used by Legate Rikke because during A Jagged Crown she is scripted to change into this outfit.
 * General Tullius' Armor and Vampire Royal Armor have resistance keywords assigned in the plugin.
-* Ancient Falmer armor is refered to as such in `ArmorKeywordAssignments_Requiem.esp.conf`.
+* Ancient Falmer armor is referred to as such in `ArmorKeywordAssignments_Requiem.esp.conf`.
 
 
 Requiem 5.0.3 - "From the Ashes" Bugfix Pack #3
@@ -1511,14 +1513,14 @@ Installation
 ------------
 
 * The "cannot locate game folder" issue is resolved.
-* The Reqtificator's error reporting while patching records has been improved. Error reports will now include the record that was patched when the failure occured and the last mod changing the record. 
+* The Reqtificator's error reporting while patching records has been improved. Error reports will now include the record that was patched when the failure occurred and the last mod changing the record. 
 * The Reqtificator provides more accurate information when finding an invalid reference inside a formlist.
 
 
 Requiem 5.0.0 - "From the Ashes"
 ================================
 
-The main feature of this version is official support for the Skyrim Special Edition. Other changes have been limited to the extend necessary for the port. The Skyrim Legendary Edition is no longer supported.
+The main feature of this version is official support for the Skyrim Special Edition. Other changes have been limited to the extent necessary for the port. The Skyrim Legendary Edition is no longer supported.
 
 Tweaks
 ------
@@ -1537,7 +1539,7 @@ Bugfixes
 Installation
 ------------
 
-* The option to enable access to the Dragoborn DLC is removed because it's no longer necessary.
+* The option to enable access to the Dragonborn DLC is removed because it's no longer necessary.
 * SSE Engine Fixes is a recommended dependency as it fixes an important bug in the game's engine for Requiem.
 * Consistency files for the Reqtificator are stored in `Documents\My Games\Skyrim Special Edition\Requiem`.
 
@@ -1619,12 +1621,12 @@ Tweaks
     * Armor penetration from the blessing of Auriel is increased.
     * Amulet and blessing of Talos increase one-handed and two-handed armor penetration. They don't reduce shout cooldown.
     * Potions and ingredients increase damage instead of armor penetration. Magnitude of potions is halved. Only the potions found in Thieves Guild caches increase armor penetration.
-    * (Ancient) Shrouded Gloves and Linwe's Gauntlets increases armor penetration with all weapons.
+    * (Ancient) Shrouded Gloves and Linwe's Gauntlets increase armor penetration with all weapons.
     * Ironhand Gauntlets and Irileth's Ebony Gauntlets increase damage instead of armor penetration.
     * The Slighted don't have additional marksman armor penetration.
 * Amulet and blessing of Akatosh reduce shout cooldown. They don't increase magicka regeneration.
 * Thalmor Embassy and the Thalmor Headquarters in Solitude have a shrine of Auriel.
-* Bag of holdings increase carry weight by 60 points.
+* Bags of holding increase carry weight by 60 points.
 * Daedric melee weapons and ammo deal 50% more damage to Dremora and atronachs. This doesn't extend to Daedric artifacts.
 * ActorVariations are based on appropriate vanilla actors instead of player presets and provide more variety for the dominant races.
 * The distorted vision caused by alcohol is less severe. The Charmed Necklace gives clear sight regardless of the level of inebriation.
@@ -1636,7 +1638,7 @@ Tweaks
 * Frightening Sphere reduces armor rating by 150.
 * Blunt damage resistance of draugr and dragon priests is reduced.
 * Slashing damage resistance of Dwarven centurions and enchanted spheres is reduced.
-* Misdirection allows to pickpocket equipped jewelry.
+* Misdirection allows pickpocketing equipped jewelry.
 * Lockpicking XP is reduced by 20%.
 * Merchant respawn time is reduced to 5 days.
 * Bandits can have potions of restore stamina.
@@ -1677,12 +1679,12 @@ Bugfixes
 
 * Armors added by the Dawnguard and Dragonborn DLC don't receive an armor rating boost from wearing a matching set.
 * Falmer are reverted to their normal size so that they don't get stuck in their huts.
-* Blacksmiths sell the indended amount of basic crafting materials.
+* Blacksmiths sell the intended amount of basic crafting materials.
 * ActorVariations don't spawn gender and race variants that have no bandit dialogue.
 * Blessing of Auriel lasts 24 hours.
 * Orcish bolts increase armor penetration by the correct amount.
 * Vexing Flanker doesn't affect ranged damage.
-* Mystic Disruption doesn't mention irresistable damage because the perk has no such effect.
+* Mystic Disruption doesn't mention irresistible damage because the perk has no such effect.
 * Misdirection works on weapons that cannot be sold.
 * Damage from knockdown attacks uses the correct armor rating formula.
 * General Tullius and Kematu wear their necklace and ring.
@@ -1722,7 +1724,7 @@ Installation
 Compatibility and Modding Support
 ---------------------------------
 
-* External configuration for the Reqtificator allows to disable the warnings the Reqtificator shows during installations like too many mods or missing SKSE plugins.
+* External configuration for the Reqtificator allows disabling the warnings the Reqtificator shows during installations like too many mods or missing SKSE plugins.
 * The Reqtificator supports final armor ratings in plugins. Any armor that has an armor rating exceeding the type-specific threshold value will not have its armor rating rescaled. All armors in `Requiem.esp` have their final armor ratings assigned. The threshold values can be adjusted via external configuration.
 * `REQ_AlreadyReqtified` is replaced by new keywords that provide the same features, but with more fine-grained control and clearly communicated effects.
 * Player-exclusive perks are distributed via Reqtificator rules instead of a script in the core of Requiem. This allows mod authors to easily extend Requiem's mechanism to distribute player-specific perks and spells without having to create custom quests or use conflict-prone edits on the player record.
@@ -1746,7 +1748,7 @@ Internal Quality Improvements (only relevant for modders)
 * Unused lesser leveled versions of Nightingale Armor, Shield of Solitude and Amulet of Articulation are properly nullified.
 * The non-playable version of the Worn Shrouded Armor is non-playable again. The armor is not worn by any NPC in Requiem.
 * Targe of the Blooded perk has different priorities to prevent the CK from shuffling the perk entries.
-* Various improvement to the bandit template system.
+* Various improvements to the bandit template system.
     * Look templates inherit proper gameplay data in case they are still used somewhere.
     * Gameplay templates don't have fancy names like "Bandit - Axe & Shield - Level 24" so that their names can be propagated through the chain of inheritance.
     * Template flags are added whenever possible.
@@ -1758,11 +1760,11 @@ Internal Quality Improvements (only relevant for modders)
     * Vanilla missile bandits always spawn as marksman or crossbowman.
     * Voice spawns contain the same races as in the base game.
     * Some edits to Hajvarr Iron-Hand are reverted because the (hidden) quest already takes care of his name and respawning.
-* EditorID of all bandits are renamed to clarify their usages.
-* EditorID of all armors are renamed to clarify their usages.
-* EditorID of version stamp global variables are renamed to clarify their usages.
+* EditorIDs of all bandits are renamed to clarify their usages.
+* EditorIDs of all armors are renamed to clarify their usages.
+* EditorIDs of version stamp global variables are renamed to clarify their usages.
 * KW prefix is removed from all keywords.
-* EditorID of all records that are used or distributed by the Reqtificator start with "RFTI_".
+* EditorIDs of all records that are used or distributed by the Reqtificator start with "RFTI_".
 * Variable names in `ActorAssignmentRules_Requiem.esp.conf` are renamed to match the EditorID of the corresponding perk or spell.
 * Various now unused assets are removed from the distribution:
     * Hedge Knight
@@ -1787,7 +1789,7 @@ New Features
 * Invisible Entities have been reworked completely and are now known as "The Slighted". Slighted are Dremora that suffer from a rather special condition. They will now become partially visible after attacking or getting hit. The various encounters are linked via a common background story explained in several letters. One additional encounter with the Slighted has been added to the world and the existing encounters have been reworked. The Slighted will spawn even if the Invisible Entities in that location have been killed already.
 * Healing while sleeping has been reverted to its old behavior. You will fully recover your health when you have an active healing effect while going to sleep. You'll also heal naturally if your health is above 90% when sleeping.
 * Requiem no longer blocks the legendary skills feature. It is still not supported by Requiem in any way and you'll be warned that this might break some Requiem perks if you try to use it anyway. (We removed the SKSE plugin which blocked this feature to reduce our maintenance overhead.)
-* Scrolls of Detect Daedra can be found for sale and as random loot. These work like Detect Life scrolls, but they'll reveal deadric beings instead. (Daedra are not revealed by normal detect life effects.)
+* Scrolls of Detect Daedra can be found for sale and as random loot. These work like Detect Life scrolls, but they'll reveal daedric beings instead. (Daedra are not revealed by normal detect life effects.)
 
 Tweaks
 ------
@@ -1795,9 +1797,9 @@ Tweaks
 * Magic resistance no longer protects against deep freeze paralysis effects, frost resistance works as before. Stamina Rank II enchantments protect against the deep freeze paralysis effects as well.
 * Stamina Rank II enchantments negate the paralysis effect from Stunning Precision.
 * Pickpocket potions and enchantments are changed to multiplicative modifiers.
-* Spell Tome: Summon Invisible Stalker is removed. Mages who already know the spell can still use it. (The spell will be removed competely in 4.0.0)
+* Spell Tome: Summon Invisible Stalker is removed. Mages who already know the spell can still use it. (The spell will be removed completely in 4.0.0)
 * Summoning a mystic bound bow grants mystic bound arrows, which have much higher armor penetration power than ordinary bound arrows. (same strength as ebony arrows)
-* Unarmed combat only receives the flat damage bonus from the derived attributes system. Stamina and health now contribute equally to it and the magnitude of the bonus has been increased to compensate the removal of the percentual damage bonus.
+* Unarmed combat only receives the flat damage bonus from the derived attributes system. Stamina and health now contribute equally to it and the magnitude of the bonus has been increased to compensate for the removal of the percentage damage bonus.
 * Damage of iron arrows and bolts is increased.
 * Bandits without the Ranger perk don't use light weapons.
 * Bandits don't use dwarven and orcish crossbows.
@@ -1819,7 +1821,7 @@ Tweaks
 Bugfixes
 --------
 
-* Daggers receive the same damage bonus from the derived attributes system as other one-handed weapons. The derived atrributes system no longer modifies your overall damage multiplier.
+* Daggers receive the same damage bonus from the derived attributes system as other one-handed weapons. The derived attributes system no longer modifies your overall damage multiplier.
 * All experience modifiers are disabled in training mode. Skills will correctly advance during training.
 * Various incorrect attack settings of Dremora are fixed. In particular they no longer use ineffective sprinting attacks that are not supposed to be used by NPCs.
 * Priority of Pickpocket perks is adjusted so that Pickpocket potions and enchantments never reduce the effective success chance.
@@ -1873,7 +1875,7 @@ Tweaks
 Bugfixes
 --------
 
-* Poisons from Chaurus, Frostbite Spider and Spriggan are affected by Cure Posion.
+* Poisons from Chaurus, Frostbite Spider and Spriggan are affected by Cure Poison.
 * Summons no longer flee from dragons.
 * Kvenel the Tongue no longer drops an overpowered version of Ancient Nord Armor.
 
@@ -1913,7 +1915,7 @@ Tweaks
 * Giant bounties pay out 1000 gold.
 * A note is posted on the entrance door of the Abandoned House to warn about the dangers ahead.
 * Galmar Stone-Fist wears an enchanted Nordic Armor.
-* Vigiliant Tyranus wears an ordinary Vigilant Plate Armor.
+* Vigilant Tyranus wears an ordinary Vigilant Plate Armor.
 * Legendary steel armor can no longer be crafted and the related "WarChief" assets have been removed from the distribution. (Previously acquired legendary steel armors have the stats and look of the Nordic Armor.)
 * Legendary steel plate armor can no longer be crafted and the related "SPOA Silver Knight" assets have been removed from the distribution. (Previously acquired legendary steel armors have the stats and look of the Vigilant Plate Armor.)
 * Windrunner no longer increases stamina regeneration. Instead it increases movement speed by 15%.
@@ -1924,7 +1926,7 @@ Tweaks
 * Dwarven armor has increased armor rating and weight.
 * Dwarven armor is resistant to blunt attacks in accordance with the lore, but it no longer has special resistance to ranged and pierce attacks.
 * Steel plate armor is more resistant to ranged attacks, but weaker to slash attacks.
-* Orcish armor is more resistant to slash attacks, but it longer has resistance to blunt attacks.
+* Orcish armor is more resistant to slash attacks, but it no longer has resistance to blunt attacks.
 * Nordic armor is resistant to blunt attacks, but weaker to slash attacks than other heavy armors.
 
 Bugfixes
@@ -1932,13 +1934,13 @@ Bugfixes
 
 * The ranged damage resistance of ghosts and spirits can be bypassed by silver and daedric ammunition.
 * Alcohol consumption sound attenuates with distance.
-* Dagger Focus states in its description that the sneak attack damage bonus is irresistable and affects creatures that are usually immune to sneak attacks.
+* Dagger Focus states in its description that the sneak attack damage bonus is irresistible and affects creatures that are usually immune to sneak attacks.
 
 Compatibility and Modding Support
 ---------------------------------
 
-* The Reqtificator has a new config file which allow mod authors to customize the attribute offsets and removed starting spells for the player record.
-* Severel assets unrelated to Requiem's core business have been removed: burned book retexture, lockpick mesh, lockpick menu retexture and dual wield sprint animation.
+* The Reqtificator has a new config file which allows mod authors to customize the attribute offsets and removed starting spells for the player record.
+* Several assets unrelated to Requiem's core business have been removed: burned book retexture, lockpick mesh, lockpick menu retexture and dual wield sprint animation.
 * Script initialization is delayed by 5 seconds to reduce the chance of other mods interfering.
 
 Internal Quality Improvements (only relevant for modders)
@@ -1972,7 +1974,7 @@ Compatibility and Modding Support
 
 * A warning will be written to the Reqtificator log files if an actor has inheritance flags set but no template defined.
 * Failures to find the record for a given FormId result in human-readable error messages. (This happens e.g. if an actor inherits from a record that has been deleted.)
-* Edits to the script of the quest "A lovely Letter" reverted to improve compatibility with e.g. The Choice Is Yours.
+* Edits to the script of the quest "A Lovely Letter" reverted to improve compatibility with e.g. The Choice Is Yours.
 * Reward edits for "Before the Storm" moved to the leveled lists and all edits to the quest itself are removed.
 
 
@@ -1994,7 +1996,7 @@ New Features
         * Ebony and ancient falmer armors have considerably increased base armor rating.
         * Guard armor protection has been improved considerably (chainmail below the padding), but so has its weight compared to other light armors.
         * Hammerfell armor is a stronger version of the guard chainmail armors (more weight and damage protection).
-        * Stormcloak armor is a light armor with same stats as guard armor.
+        * Stormcloak armor is a light armor with the same stats as guard armor.
         * Stormcloak officer armor is a heavy armor on par with steel armor.
         * Wolf armor is a light-weight variant of steelplate armor.
         * Blades, Dawnguard and Imperial heavy armors are on par with steel armor.
@@ -2009,7 +2011,7 @@ Tweaks
 ------
 
 * Equipped gear can be changed freely in combat.
-* Enemies following you through load orders into new cells during combat can be disabled in the Reqtificator options.
+* Enemies following you through load doors into new cells during combat can be disabled in the Reqtificator options.
 * Chitin armor from the Dragonborn DLC can be bought from Brand-Shei and Revyn Sadri. It can be tempered with the Craftsmanship perk.
 * Bandit boss marksmen no longer use ammunition above steel/silver quality.
 * Skill points have been redistributed for bandit boss marksmen, removing their access to top-tier marksman perks.
@@ -2018,9 +2020,9 @@ Tweaks
     * All unused assets from Immersive Armors
     * Vagabond Armor from Immersive Armors - Alain Dufont wears an enchanted scaled armor instead of a unique Vagabond armor.
     * Stormlord Armor - Ulfric got back his original, unique gear from the base game as heavy armor set and some additional heavy armor perks.
-    * Ebony Plate armor with hold insigina emblazoned tunic - Irileth wears an enchanted set of ebony armor instead of an ebony plate armor.
-    * Orichalcum Plate armor with hold insigina emblazoned tunic - Commander Caius wears a standard Whiterun guard plate armor instead of an Orichalcum plate armor.
-    * Golden Elven Armor and Weapons - Elenwen has been reverted to hear Vanilla gear, a Thalmor robe and an elven dagger.
+    * Ebony Plate armor with hold insignia emblazoned tunic - Irileth wears an enchanted set of ebony armor instead of an ebony plate armor.
+    * Orichalcum Plate armor with hold insignia emblazoned tunic - Commander Caius wears a standard Whiterun guard plate armor instead of an Orichalcum plate armor.
+    * Golden Elven Armor and Weapons - Elenwen has been reverted to her Vanilla gear, a Thalmor robe and an elven dagger.
     
 Bugfixes
 --------
@@ -2039,7 +2041,7 @@ Modding Support
 Installation and Compatibility
 ------------------------------
 
-* REQ-Tag prefixes have been removed. You no longer need to specify a prefix in your REQ-Tags in the plugin description, only the features you want to use. The required EditorID pattern themselves remain unchanged. This change allows you to easily create merged plugins from Requiem-dependent plugins that use REQ-Tags with different prefixes.
+* REQ-Tag prefixes have been removed. You no longer need to specify a prefix in your REQ-Tags in the plugin description, only the features you want to use. The required EditorID patterns themselves remain unchanged. This change allows you to easily create merged plugins from Requiem-dependent plugins that use REQ-Tags with different prefixes.
 * Uploaded a smash setting (used by Mator Smash) specifically for Requiem to the compatibility advice.
 
 Internal Quality Improvements (only relevant for modders)
@@ -2065,7 +2067,7 @@ Tweaks
 * The Atronach stone does not block the damage and block bonuses from the Green Pact racial ability when Bosmer eat Strange Meat.
 * Dawnguard and Dwemer Crossbows have damage values of heavy crossbows, but are classified as light crossbows and thus benefit from faster reload speed and can be used with the Ranger perk.
 * Hide Armor has increased armor rating.
-* 36 Lessons of Vivec Sermon 27, The Origin of the Mages Guild and The Cantatas Of Vivec have unique book covers.
+* 36 Lessons of Vivec Sermon 27, The Origin of the Mages Guild and The Cantatas of Vivec have unique book covers.
 * Frost always flees combat.
 * Combat Reflexes has its duration extended considerably to be more useful.
 * Potency of self-crafted spell cost reduction is reduced by 33%.
@@ -2074,23 +2076,23 @@ Bugfixes
 --------
 
 * damage bonuses from the derived attributes system for One-handed and Two-handed weapons are displayed correctly in the Skills MCM.
-* Dragon priests have natural armor an penetration resistances.
+* Dragon priests have natural armor and penetration resistances.
 * The Only Cure cannot be started before level 20.
 * Edits that are already present in the master files are removed.
 * Redguard Hood cannot be worn with a circlet.
 * Fur Armor cannot be sold to hunters.
-* Activating a business ledger outside of The Number Jobs displays a more accurate notification.
+* Activating a business ledger outside of The Numbers Job displays a more accurate notification.
 * The "Steal" label of the items in The Sweep Job and The Burglary Job appears red like other criminal actions.
 * The "Forge Numbers" label of a business ledger appears red like other criminal actions.
 * The boss at Traitor's Post inherits from a proper Requiem template.
-* Bandit no longer use the Improved Dawnguard Crossbow.
+* Bandits no longer use the Improved Dawnguard Crossbow.
 * A rarely used bandit template always has a crossbow.
 * Bandits wear both versions of the steel armor.
 * Delevel enchanted imperial swords.
 * Duplicate poison resistance is removed from Chaurus.
 * Combat Reflexes will not drain any stamina if you don't have the required amount of stamina to activate the power.
 * Ghosts and undead characters will not drop any blood for vampire characters when they are from a race that normally does so.
-* Shadow Stride has sound and a visual effects.
+* Shadow Stride has sound and visual effects.
 * Veil of Silence has a visual effect.
 * Shadow Sanctuary has sound.
 * Attempting to cast and then canceling Shadow Simulacrum doesn't leave a lingering visual effect.
@@ -2160,7 +2162,7 @@ Tweaks
 
 * All hidden armor rating is removed; instead cuirasses get +55 armor rating and all other armor items get +15 armor rating. Note to mod authors: Armors with the `REQ_KW_AlreadyReqtified` keyword need to be manually updated to this change.
 * Daedric weapons no longer have any hidden armor penetration bonuses.
-* Draconic Blacksmithing requires either Ebony or Glass Smithing as a prerequisite. Ebony Smithing is required to crafting Dragonplate armor, Glass Smithing is a prerequisite for Dragonscale armor. Dragonbone Weapons can be crafted with either prerequisite perk. Daedric smithing is now an optional perk which can be taken after Ebony Smithing.
+* Draconic Blacksmithing requires either Ebony or Glass Smithing as a prerequisite. Ebony Smithing is required to craft Dragonplate armor, Glass Smithing is a prerequisite for Dragonscale armor. Dragonbone Weapons can be crafted with either prerequisite perk. Daedric smithing is now an optional perk which can be taken after Ebony Smithing.
 * Requiem's plugin description now contains the Smash.ForceAll tag to work better with Mator Smash.
 * The skills MCM contains a new page displaying your expertise values.
 * Several followers have one or more lockpicking perks and can now help you out with locks you encounter on your travels.
@@ -2168,19 +2170,19 @@ Tweaks
 * (Re)Added the "WISpellColorful" keyword to the CandleLight spell, which makes NPCs comment about your magic.
 * Various ebony items can be found on the Katariah.
 * Dragons in the Forgotten Vale are always the strongest type.
-* Guard start commenting 'So you can cast a few spells. Am I supposed to be impressed?' after you have learned five spells.
-* Dawnguard and Vigilants of Stendarrs (including Vigilant Tyranus) are only hostile on sight to starving vampires. You can now visit Fort Dawnguard as a non-starving vampire to start the Dawnguard questline normally.
+* Guards start commenting 'So you can cast a few spells. Am I supposed to be impressed?' after you have learned five spells.
+* Dawnguard and Vigilants of Stendarr (including Vigilant Tyranus) are only hostile on sight to starving vampires. You can now visit Fort Dawnguard as a non-starving vampire to start the Dawnguard questline normally.
 * Salma in Ironbind Barrow has appropriate training for the gear she's using.
 * Renamed alchemy, food and enchantment effects to be more useful and consistent.
 * The skeletons in the Hall of the Dead of Whiterun will no longer pursue you outside the catacombs.
-* All Dragonpriest masks are now classified as clothing and have a weight of 2 units.
+* All dragon priest masks are now classified as clothing and have a weight of 2 units.
 * A hint to use silver against undead is provided.
 * Expertise bonuses from lockpicking perks are not shown in the active magic effects menu.
 * Re-adds racial ability to horses.
 * Horses have medium impact set.
 * Load screens now include Requiem books and long screens are shorter.
 * Drunks like free Cinnabar Beer.
-* NPCs with with high level Marksmanship, One-Handed and Two-Handed perks also have the previous perks.
+* NPCs with high level Marksmanship, One-Handed and Two-Handed perks also have the previous perks.
 
 Bugfixes
 --------
@@ -2315,9 +2317,9 @@ Other Tweaks
 * Alduin has no magic resistance and no more fire dragon traits, but 33% resistance against all elements
 * Alduin no longer has a special health regeneration in Sovngarde while not under the effect of Dragonrend
 * Centurions and Alduin have the intended armor rating of 1200 points
-* Daedra hearts have their effect strenghts reduced to 10% of the old values and the duration increased fourfold
+* Daedra hearts have their effect strengths reduced to 10% of the old values and the duration increased fourfold
 * Several additional merchants are willing to trade gems (Urag, Babette, Elrindir, Fihada, Taarie/Endarie) and jewellery (Urag, Elrindir, Fihada)
-* Glass longswords and scimitars weights reduced
+* Glass longsword and scimitar weights reduced
 * Vegetable soup is as powerful as cabbage potato soup
 * Meridia's malediction now causes 20 damage per second
 * updated to USLEEP 3.0.12
@@ -2361,7 +2363,7 @@ Our favourite overhaul has been overhauled! With USKP ousted we're now only usab
 Highlights
 ----------
 
-**Awesome Archery:** The Marksman perk tree has been rearranged and archery bugs have been fixed. The Ranger perk (previously Fast Movement) only works with light bows and crossbows... but it only takes a little skill to acquire, and sneaking no longer breaks it. Heavy bow and crossbow users will find their weapons less draining. Even novices can send arrows winging their way over a distance, unless you're trying to be sneaky. Different parts of armor provide different arrow protection, with a simple keyword-based approach that modders can easily follow. Boots and gauntlets will no longer protect your innards! Perks can help you to overcome such arrow protection and skilled marksman might even find some weakspots in the armor plating of automatons. And silver arrows, advanced bolts and explosive bolts have all been given a make-over and are now distinct and beautiful.
+**Awesome Archery:** The Marksman perk tree has been rearranged and archery bugs have been fixed. The Ranger perk (previously Fast Movement) only works with light bows and crossbows... but it only takes a little skill to acquire, and sneaking no longer breaks it. Heavy bow and crossbow users will find their weapons less draining. Even novices can send arrows winging their way over a distance, unless you're trying to be sneaky. Different parts of armor provide different arrow protection, with a simple keyword-based approach that modders can easily follow. Boots and gauntlets will no longer protect your innards! Perks can help you to overcome such arrow protection and skilled marksmen might even find some weak spots in the armor plating of automatons. And silver arrows, advanced bolts and explosive bolts have all been given a make-over and are now distinct and beautiful.
 
 **Ferocious Fighting:** Evasion perks grant a reduction to physical damage and an increase in evasion xp gain... but only if you wear no heavy armor. Bashing perks work with both shields and weapon bashes. Fortify armor still further with enchantments. But it's not all in your favour: effects which were formerly the exclusive privilege of players are now distributed to NPCs, who can use daedric weapons, warhammers and maces to pierce armor just as you do, and some bosses are even more dangerous... even when newly risen from their sarcophagi.
 
@@ -2377,7 +2379,7 @@ Highlights
 
 **Gripping Games:** The language and wording of Requiem-specific messages and descriptions has been reworked for easier, more immersive reading, from the Reqtificator to initialization, to picking your character and playing the game. Mage difficulty tags are reverted to vanilla for consistency, summon spell names have also been made consistent and more immersive, and vampires will no longer drop dead immediately just for touching shiny things. With a meaner, leaner MCM, updated descriptions that you can actually read, and several other requested changes included, Requiem games will be smoother and more believable than ever before.
 
-**A Curious Quest:** While adventuring you find a strange piece of paper. It looks like a fragment of something eerily familiar, but where are the other pieces? Help the Bard's College reassemble the lost work... and find out what really happened on Hogithum.
+**A Curious Quest:** While adventuring you find a strange piece of paper. It looks like a fragment of something eerily familiar, but where are the other pieces? Help the Bards College reassemble the lost work... and find out what really happened on Hogithum.
 
 **Legendarily Lazy:** We no longer support USKP, and as such require all DLCs. Note that Dragonborn is disabled; the quest will not run and no radiant quests will send you to Solstheim without a suitable patch.
 
@@ -2386,7 +2388,7 @@ Other Tweaks
 
 * Various Easter Eggs
 * Dwarven automatons have huge armor rating instead of flat damage reduction
-* A book that explains the Standing Stone
+* A book that explains the Standing Stones
 * Recharging enchanted items requires the first rank of the basic enchanting perks and recharge scrolls are considerably cheaper
 * Enchanting-affine races can recharge items without perks but need the first perk to enchant new items
 * dual-wield sneak attacks are allowed, but they only deal half the sneak bonus damage per blow
@@ -2411,16 +2413,16 @@ Other Tweaks
 * Daedric bows and crossbows no longer have innate armor piercing
 * Missing Daedric items have been hidden across Tamriel
 * Lockpicks are crafted at the forge and not at the smelter. The recipe creates 10 lockpicks instead of 3
-* Dispel, Healing Aura, Necromantic Empowerment, Mage Armor, Mage Shield, Protection from Poison, Transcendance and Transmute Muscles are renamed to "on Target" or "on Self" instead of "Rank (x)"
+* Dispel, Healing Aura, Necromantic Empowerment, Mage Armor, Mage Shield, Protection from Poison, Transcendence and Transmute Muscles are renamed to "on Target" or "on Self" instead of "Rank (x)"
 * Broken (cross)bows no longer magically turn into ingots and firewood
 * All absorb spells will require a momentary focus on the target before they start to apply
 * Alchemical Intellect is boosted
 * Added Shalidor's Mirror spell as reward for a certain quest
-* Pickaxe and Woodcutter's Axe are no longer considered war axe but still benefit from generic one-handed perks
+* Pickaxe and Woodcutter's Axe are no longer considered war axes but still benefit from generic one-handed perks
 * "House of Horrors" starts at level 20
 * Some valuable loot in Nightcaller Temple has been relocated
 * The fire/frost ball shout from dragons deals 120 damage per second for 5 seconds instead of 600 instant damage
-* The Way of the Voice perks no longer require meditating on word of power but become available as you progress the main quest
+* The Way of the Voice perks no longer require meditating on words of power but become available as you progress the main quest
 * Phantasmal killer is revised to properly apply the suicide animation, and the empowered version will work against most living beings. A scary audio effect (the Phantasmal Killer!) will play on the target upon successful cast
 * Sunfire Cloak deals 40 damage per second instead of 15
 * Added a lore book about vampires (original text contributed by Isphus)
@@ -2439,14 +2441,14 @@ Other Tweaks
 * Daedric melee weapons penetrate armor by 30% instead of 50%
 * A more reasonable amount of dwarven scrap can be found in chests
 * More appropriate reward for completing "Missing in Action"
-* Falmers rarely carry gold anymore
+* Falmer rarely carry gold anymore
 * Most miscellaneous items have a weight and value
-* Khajiits no longer have a penalty to spell cost
+* Khajiit no longer have a penalty to spell cost
 * Powder of the Void is Powder of Storms
-* Powders' have lower crafting requirements
+* Powders have lower crafting requirements
 * Slow Time has tripled recovery time
 * Bound arrows are treated like silver arrows and have limited armor piercing power
-* You will be pointed towards the local inkeeper instead of the Thieves Guild during "A Cornered Rat" to prevent characters from being forced into the Thieves Guild
+* You will be pointed towards the local innkeeper instead of the Thieves Guild during "A Cornered Rat" to prevent characters from being forced into the Thieves Guild
 * Ice Nova is renamed Snow Spume
 * lower skill rate MCM option can now be changed in 5% steps
 
@@ -2459,7 +2461,7 @@ Bugfixes
 * Melee attacks in human form no longer increase Werewolf experience
 * Requiem no longer kills players on initialization
 * Dragons will eat NPCs as intended in cutscenes (already part of the 1.9.4.1 hotfix)
-* Absorb spells no longer bypass ward
+* Absorb spells no longer bypass wards
 * Absorb spells no longer absorb attributes once your victims have no more left
 * Required ingredients for alchemy perks are consumed
 * Mark and Recall introduced in place of Teleport I to help avoid game-breaking situations
@@ -2479,17 +2481,17 @@ Bugfixes
 * Hammerfell Coif, Hammerfell Chainmail and Alain's armor can be sold to vendors
 * The Axe of Eastmarch has enchantment charges
 * Dawnbreaker and Ebony Blade no longer display enchantment charges because they have infinite charges
-* Vale Sabrecats have proper loot
+* Vale sabre cats have proper loot
 * fixed typos in various loading screens
 * Wooden chests in giant camps can be bashed
-* Several perks from Smithing, Alchemy and Speech that require items are no longer appear greyed out after the player has taken them
+* Several perks from Smithing, Alchemy and Speech that require items no longer appear greyed out after the player has taken them
 * Added tempering recipes for all unique weapons added by Requiem
 * Description of explosive ammunition is now correct
 * Chief Yamarz has heavy armor perks
 * The Way of the Voice perks actually work
 * The White Phial has the same value when empty and filled
 * All magic effects have the appropriate magic skill assigned and are correctly boosted by other effects
-* Recharging weapons with scrolls no longers levels enchanting
+* Recharging weapons with scrolls no longer levels enchanting
 * The daedric weapons looted from the Dremora at Mehrunes Dagon's Shrine have the Curse of Agony
 * Reverted model of Rueful Axe and the Axe of Whiterun due to the lore
 * During "First Lessons" the player receives Arcane Ward (Rank I) instead of Arcane Ward (Rank II)
@@ -2498,7 +2500,7 @@ Bugfixes
 * Elemental Fury enchantments created by the player scale correctly
 * Removed various inefficient conditions
 * The Greybeard's Robes can no longer be disenchanted
-* The Ring of Erudite and Ring of The Beast work according to their descriptions
+* The Ring of the Erudite and Ring of the Beast work according to their descriptions
 * Vampiric Talons is no longer active before taking the perk
 * All dragon priests correctly inherit their perks from the template
 * "Weapon XYZ Specializations" perks are renamed to "Weapon XYZ Focus" to fit within the vanilla UI
@@ -2517,11 +2519,11 @@ Bugfixes
 * The Curse of Agony can no longer be cheated by equipping several cursed items and then unequipping only one
 * Ebony and Glass staffs can be crafted after taking the respective perk
 * Spells that are added by items when equipped no longer cause animation issues if the item is unequipped when the spell is still equipped
-* Mara's no longer blesses you if you killed her priest during a related quest
+* Mara no longer blesses you if you killed her priest during a related quest
 * It's no longer possible to equip a circlet under the Hedge Knight Helmet
 * The Altmer racial ability no longer boosts standing stones, vampire abilities and other effects it's not supposed to increase
 * Vampires no longer have significantly lower unarmed damage than their mortal counterpart
-* High Elf vampires have the same unarmed reach than all other races
+* High Elf vampires have the same unarmed reach as all other races
 * The poison spit attack of Frozen Chaurus is stronger
 * Tongue's Trance always reduces shout cooldown to zero
 * Targeted healing spells check if the caster has the Respite perk not the player
@@ -2537,7 +2539,7 @@ Bugfixes
 * Vampiric Drain no longer incorrectly states that it absorbs magicka and stamina. It does absorb magicka and stamina but only if you have the Blood of the Ancients ability and the ability already mentions how the effect works
 * Spell tome leveled lists no longer contain duplicate or misplaced spell tomes and missing spell tomes were added
 * The enchantments of Wuuthrad, Targe of the Blooded, Mace of Molag Bal, Valdr's Dagger, Windshear and Kyne's Token now work on NPCs
-* The Attack Speeed Dummy option in the MCM now works
+* The Attack Speed Dummy option in the MCM now works
 * All NPC-exclusive spells have a half-cost perk assigned which means they can benefit from the main magic perks
 * Empowering Blur, Shadow Shield and Veil of Silence no longer increases magnitude and upkeep cost to insane values
 * The casting animation of Mistress of the Dark ends even when the Master Illusion perk is not taken
@@ -2547,10 +2549,10 @@ Bugfixes
 * Respite affects Healing Aura
 * Unused vanilla spell tomes no longer appear for sale after completing the Illusion ritual quest
 * Removed sneak attack extra damage from spells because the feature was incomplete and bugged
-* Become Etheral, Clear Skies, Dragonrend, Predator's Might and Slow Time are affected by shout perks
+* Become Ethereal, Clear Skies, Dragonrend, Predator's Might and Slow Time are affected by shout perks
 * Guard armor is now named after the hold
 * The spell tome for Necromantic Empowerment has a conjuration cover
-* Drain Vitality no longer incorrectly states that it "takes away the very lifeforce of your enemies **and gives it to you**.". Drain Vitality simply damages attributes but doesn't absorb them
+* Drain Vitality no longer incorrectly states that it "takes away the very lifeforce of your enemies **and gives it to you**." Drain Vitality simply damages attributes but doesn't absorb them
 * It's no longer possible to lure the invisible entity from the Pelagius Wing into the Blue Palace
 * It's no longer possible to reanimate invisible entities
 * Movement speed modifications take effect immediately
@@ -2585,7 +2587,7 @@ Reqtificator and Installation changes
 * Smarter detection of Requiem folder
 * Semantic versioning prevents save-game updates that won't work
 * LOOT master list updated to work better with Requiem
-* Correctly detects load orders wth more plugins than Skyrim can handle
+* Correctly detects load orders with more plugins than Skyrim can handle
 * The Bethesda logo is no longer skipped
 
 Compatibility Changes

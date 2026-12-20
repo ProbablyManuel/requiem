@@ -15,7 +15,7 @@ Event OnPlayerLoadGame()
     RegisterForModEvent("Requiem_ScriptInit", "OnScriptInit")
 EndEvent
 
-; overwrite this function with the code the script need to perform on start up
+; overwrite this function with the code the script needs to perform on start up
 Function initScript(Int currentVersion, Int newVersion)
     Debug.Messagebox("abstract function initScript not overwritten in Requiem core script!")
 EndFunction

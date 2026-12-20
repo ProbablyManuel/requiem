@@ -86,7 +86,7 @@ REQ_ExportArtifactDescriptions.pas
 
 Export enchantment descriptions of the selected armors and weapons to a csv file.
 
-The comma-separated values are EditorId,slot,name,description. The description field is a semicolon-separated list of all enchantment effects, including equip abilities and spells applied by scripts. If the enchantment contains the visible effects, the description on the item is used instead. "\<mag\>" and "\<dur\>" are substituted by the actual numbers while retaining the tag (e.g. "\<12\>").
+The comma-separated values are EditorId,slot,name,description. The description field is a semicolon-separated list of all enchantment effects, including equip abilities and spells applied by scripts. If the enchantment contains no visible effects, the description on the item is used instead. "\<mag\>" and "\<dur\>" are substituted by the actual numbers while retaining the tag (e.g. "\<12\>").
 
 
 REQ_ExportForms.pas
@@ -101,14 +101,14 @@ REQ_ExportIngredients.pas
 
 Export the effects of the selected ingredient to a csv file.
 
-The comma-separated values are race,health,magicka,stamina,carry_weight,unarmed_damage,magicka_rate,stamina_rate,blood,physique,heritage,power,unperked,skill and the lines are lexicographically sorted.
+The comma-separated values are effect,magnitude,duration,ingredient and the lines are lexicographically sorted.
 
 REQ_ExportRaceDescriptions.pas
 -----------------------
 
 Export the stats and abilities of the selected race to a csv file.
 
-The comma-separated values are effect,magnitude,duration,ingredient and the lines are lexicographically sorted.
+The comma-separated values are race,health,magicka,stamina,carry_weight,unarmed_damage,magicka_rate,stamina_rate,blood,physique,heritage,cuisine,unperked,skill and the lines are lexicographically sorted.
 
 REQ_ExportSpellScaling.pas
 -------------------------
@@ -120,7 +120,7 @@ The first line is a header with the column names and the remaining comma-separat
 REQ_FilterActorValue.pas
 ------------------------
 
-Apply a filter to show all records referencing a given actor value. This covers hardcoded references such perk entry functions or condition parameters.
+Apply a filter to show all records referencing a given actor value. This covers hardcoded references such as perk entry functions or condition parameters.
 
 The script prompts the user to enter an actor value.
 
@@ -146,7 +146,7 @@ Set content of the selected leveled items based on `REQ_LeveledItemPatcher.txt`.
 REQ_ListArmorVariants.pas
 -------------------------
 
-List all armor variants among the select armors.
+List all armor variants among the selected armors.
 
 Armors are identified by EditorID and must adhere to the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention#armor-clothing-and-jewelry-armo-records). An armor variant is defined as an armor whose EditorID is specialized with a suffix, e.g. `Light_Imperial_Body_Studded`.
 
@@ -162,7 +162,7 @@ REQ_NameAfterFullName.pas
 
 Set the EditorID of the selected records based on their full names.
 
-The script prompts the user to enter a prefix that will be prepended to all EditorIDs. Then, the name (subrecord 'FULL - Names') is processed by concatenating all words in upper camel case and removing apostrophes and hyphens. For example, choosing the prefix "REQ\_Artifact\_" for "Gadnor's Staff of Charming" results in the EditorID `REQ_Artifact_GadnorsStaffOfCharming`.
+The script prompts the user to enter a prefix that will be prepended to all EditorIDs. Then, the name (subrecord 'FULL - Name') is processed by concatenating all words in upper camel case and removing apostrophes and hyphens. For example, choosing the prefix "REQ\_Artifact\_" for "Gadnor's Staff of Charming" results in the EditorID `REQ_Artifact_GadnorsStaffOfCharming`.
 
 REQ_NameArmor.pas
 -----------------
@@ -178,7 +178,7 @@ Set the EditorID of the selected enchanted weapons based on the weapon and encha
 
 The EditorID of the template weapon and enchantment must adhere to the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention). The template weapon and enchantment may have an arbitrary mod prefix (not just "REQ"), but the mod prefix of the enchanted weapon cannot be chosen and is defined by the template weapon.
 
-At the end, the user is given the option to save all generated EditorIDs in a file, which can be used to provide an overview over all enchanted variants.
+At the end, the user is given the option to save all generated EditorIDs in a file, which can be used to provide an overview of all enchanted variants.
 
 REQ_NameMagicEffect.pas
 -----------------------
@@ -199,7 +199,7 @@ REQ_NameRecipe.pas
 
 Set the EditorID of the selected constructible objects based on the workbench and item.
 
-The script prompts the user to enter a prefix that will be prepended to all EditorIDs. Then, the EditorID is constructed as required by the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention#constructible-objects-cobj-records). The EditorID of the item is taken ad verbatim and therefore it is a soft requirement that all items already have a proper EditorID.
+The script prompts the user to enter a prefix that will be prepended to all EditorIDs. Then, the EditorID is constructed as required by the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention#constructible-objects-cobj-records). The EditorID of the item is taken verbatim and therefore it is a soft requirement that all items already have a proper EditorID.
 
 REQ_RecipePatcher.pas
 ---------------------
@@ -220,7 +220,7 @@ The plugin needs to be saved in the Creation Kit afterwards to update the locati
 REQ_SpellScalingPatcher.pas
 ---------------------------
 
-Set magnitude/duration scaling of the selected spells and spell effects based on `REQ_SpellScaling.txt.txt`
+Set magnitude/duration scaling of the selected spells and spell effects based on `REQ_SpellScaling.txt`.
 
 `REQ_SpellScaling.txt` maps spell identifiers of the form `<skill><tier>_<name>` to septuples of Power Affects Magnitude, Power Affects Duration, No Magnitude, No Duration, No Magnitude Scaling, No Duration Scaling, and No Dual Cast Modification. Spells and magic effects are identified by EditorID and must adhere to the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention#magic-effect-mgef-records). The identifier is automatically extracted from a spell's or magic effect's full EditorID which may include any mod prefix (not just "REQ").
 
@@ -229,14 +229,14 @@ Set magnitude/duration scaling of the selected spells and spell effects based on
 REQ_UssepDiff.pas
 -----------------
 
-Apply a filter to provide a nice view over the relevant records from the old and new USSEP.
+Apply a filter to provide a nice view of the relevant records from the old and new USSEP.
 
 REQ_WeaponPatcher.pas
 ---------------------
 
 Set damage, weight, price, speed, reach, and stagger of the selected melee weapon based on `REQ_WeaponPatcher.txt`.
 
-`REQ_WeaponPatcher.txt` maps weapon identifiers of the form `Weapon_<set>_<type>` or `Artifact_<name>` to a sextuplet of damage, weight, price, speed, reach, and stagger. Weapons are identified by EditorID and must adhere to the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention#weapon-weap-records). The identifier is automatically extracted from an weapon's full EditorID which may include any mod prefix (not just "REQ"), the "Ench", "Var", or "NP" modifier, and any suffix. Values in the sextuplet should be exactly as displayed in xEdit's GUI.
+`REQ_WeaponPatcher.txt` maps weapon identifiers of the form `Weapon_<set>_<type>` or `Artifact_<name>` to a sextuplet of damage, weight, price, speed, reach, and stagger. Weapons are identified by EditorID and must adhere to the [EditorID Convention](https://github.com/ProbablyManuel/requiem/wiki/EditorID-Convention#weapon-weap-records). The identifier is automatically extracted from a weapon's full EditorID which may include any mod prefix (not just "REQ"), the "Ench", "Var", or "NP" modifier, and any suffix. Values in the sextuplet should be exactly as displayed in xEdit's GUI.
 
 `REQ_WeaponPatcher.txt` is generated by [weapon_patcher.py](#weapon_patcherpy) and should not be edited by hand.
 
@@ -255,12 +255,12 @@ Generates `REQ_ArmorPatcher.txt` based on the data in [Armor.xlsx](patcher_data#
 artifacts_description.py
 ------------------------
 
-Generates `Artifacts.md` based on the data in [ArtifactDescriptions.txt](export/ArtifactDescriptions.txt).
+Generates `Artifacts.md` based on the data in [ArtifactDescriptions.csv](export/ArtifactDescriptions.csv).
 
 document_races.py
 ------------------------
 
-Generates `Races.md` based on the data in [ArtifactDescriptions.txt](export/ArtifactDescriptions.txt).
+Generates `Races.md` based on the data in [RaceDescriptions.csv](export/RaceDescriptions.csv).
 
 leveled_item_patcher.py
 -----------------------
@@ -277,7 +277,7 @@ If xEdit is installed in a location other than `C:\Skyrim Tools\SSEEdit`, the sc
 recipe_patcher.py
 -----------------
 
-Generates `REQ_ArmorPatcher.txt` based on the data in [Armor.xlsx](patcher_data#armor) and [Weapon.xlsx](patcher_data#weapon).
+Generates `REQ_RecipePatcherIngredients.txt` and `REQ_RecipePatcherConditions.txt` based on the data in [Armor.xlsx](patcher_data#armor) and [Weapon.xlsx](patcher_data#weapon).
 
 The script can be invoked by dragging two custom text files onto it to provide easy integration of third-party armors and weapons. The files should be equal to the ones used to extend the armor and weapon patcher.
 

@@ -23,7 +23,7 @@ This mod is published on NexusMods:
 ## Setup
 
 1. Clone this repository into a new directory inside the `mods` folder of your Mod Organizer installation.
-2. Create a new file `userSetup.gradle` the repository's root directory.
+2. Create a new file `userSetup.gradle` in the repository's root directory.
 3. Copy the following content into the new file and adjust the parameters to your personal setup.
 
         ext {
@@ -46,7 +46,7 @@ This mod is published on NexusMods:
         * You can find this file in the `Scripts.zip` archive that is part of the Creation Kit installation.
     * `papyrusIncludeFolders` - list of folders with Papyrus sources to include in the compilation process
         * The scripts from the include folders will not be compiled themselves, but used by the compiler to verify that the function calls and other external references in the scripts to be compiled are valid.
-        * The scripts are taken from the first folder that contains the given file. The order is therefore important to select updated versions the unofficial patch over the vanilla scripts.
+        * The scripts are taken from the first folder that contains the given file. The order is therefore important to select updated versions from the unofficial patch over the vanilla scripts.
         * Script folders should point to the .psc script source files. They are:
             1. USSEP scripts, from the `Scripts\Source` directory inside `Unofficial Skyrim Special Edition Patch.bsa`
             2. SkyUI SDK scripts, from the `Scripts\Source` directory in the download on [GitHub](https://github.com/schlangster/skyui/wiki)
@@ -65,7 +65,7 @@ This mod is published on NexusMods:
 5. Enable this repository as a mod in Mod Organizer and disable any other Requiem version you may have installed.
 6. Follow the regular [installation instructions](../../wiki/Installing-Requiem-with-Mod-Organizer-2) to set
 up the Reqtificator in Mod Organizer.
-6. Open a (power)shell, go to the repository's directory and execute `pre-commit install`.
+7. Open a (power)shell, go to the repository's directory and execute `pre-commit install`.
 
 ## Important Gradle tasks
 

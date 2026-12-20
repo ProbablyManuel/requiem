@@ -16,7 +16,7 @@ namespace Reqtificator.Events
         public event EventHandler<ReqtificatorState> StateChanged = delegate { };
         public event EventHandler<UserSettings> PatchRequested = delegate { };
 
-        public event EventHandler<IDeprecationWarning> DeprecationWarningOccured = delegate { };
+        public event EventHandler<IDeprecationWarning> DeprecationWarningOccurred = delegate { };
 
         public void PublishState(ReqtificatorState state)
         {
@@ -30,7 +30,7 @@ namespace Reqtificator.Events
 
         public void ReportDeprecationWarning(IDeprecationWarning warning)
         {
-            DeprecationWarningOccured.Invoke(this, warning);
+            DeprecationWarningOccurred.Invoke(this, warning);
         }
     }
 }

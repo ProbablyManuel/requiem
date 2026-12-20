@@ -19,7 +19,7 @@ Armors
 
 How the armor rating, weight, and price of a full set are distributed across the armor parts is defined in [armor_patcher.py](../armor_patcher.py).
 
-The coloring of some fields is a just visual cue to group armors with identical stats.
+The coloring of some fields is just a visual cue to group armors with identical stats.
 
 Extras
 ------
@@ -58,7 +58,7 @@ Patches
 * _Base_ denotes the template (`<type>_<set>`) of the third-party armor.
 * _Armor Rating_ denotes the armor rating offset to the template.
 * _Weight_ denotes the weight offset to the template.
-* _Gold_ denotes the price offset to the artifact.
+* _Gold_ denotes the price offset to the template.
 
 Weapon
 ======
@@ -95,7 +95,7 @@ CraftingQuantities
 * The first column denotes the weapon type.
 * _Primary_ denotes the number of primary ingredients in a crafting recipe of this weapon type.
 * _Secondary_ denotes the number of secondary ingredients in a crafting recipe of this weapon type.
-* _Leather_ denotes the number of leather stripes in a crafting recipe of this weapon type.
+* _Leather_ denotes the number of leather strips in a crafting recipe of this weapon type.
 
 The tempering recipe always uses one ingredient.
 
@@ -127,7 +127,7 @@ Patches
 Leveled Lists
 =============
 
-Each object designates a leveled list pattern. The name denotes the EditorId of the leveled list where `{item_slot}` is a placeholder for the armor part or weapon type. The value is another object that maps an armor/weapon set to its number of entries in the leveled list.
+Each object designates a leveled list pattern. The name denotes the EditorID of the leveled list where `{item_slot}` is a placeholder for the armor part or weapon type. The value is another object that maps an armor/weapon set to its number of entries in the leveled list.
 
 Spell Scaling
 =============

@@ -1,6 +1,6 @@
 Scriptname REQ_LockpickControl Extends ObjectReference
 {attached to all doors and containers by the Reqtificator, prevents followers
-from opening locks via command mode and allows to unlock objects by magic}
+from opening locks via command mode and allows unlocking objects by magic}
 
 REQ_LockedObjectsControl Property dataStorage Auto
 

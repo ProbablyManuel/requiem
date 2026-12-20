@@ -1,5 +1,5 @@
 ScriptName REQ_NPCpower_DragonpriestAwake Extends ActiveMagicEffect
-{Casts the armor spells on dragonpriests as soon as they awake from their coffins}
+{Casts the armor spells on dragon priests as soon as they awake from their coffins}
 
 Spell Property ArmorSpell Auto
 

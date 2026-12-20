@@ -34,7 +34,7 @@ GlobalVariable Property REQ_Atmosphere_FasterOutOfCombatRegen Auto
 
 Bool Property initdone = False Auto
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     String[] pages = new String[4]
     pages[0] = "$REQ_cat_0"
     pages[1] = "$REQ_cat_1"
@@ -53,7 +53,7 @@ Function initScript(Int currentVersion, Int nevVersion)
     initdone = true
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     UpdateValues()
 EndFunction
 

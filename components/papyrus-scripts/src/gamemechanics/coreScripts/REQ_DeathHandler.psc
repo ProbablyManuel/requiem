@@ -23,11 +23,11 @@ Event OnDeath(Actor akKiller)
 	EndIf
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	If (!Disabled.GetValueInt() as Bool)
 		Game.SetGameSettingfloat("fPlayerDeathReloadTime", 3600)
 	EndIf
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
