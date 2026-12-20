@@ -7,7 +7,7 @@ Function Fragment_2(Actor akActor)
 ;BEGIN CODE
     ObjectReference target = unlockingTarget.GetReference()
     If (akActor.GetDistance(target) <= 150)
-        ; we are now close to the obejct to be unlocked, allow second package
+        ; we are now close to the object to be unlocked, allow second package
         followerControl.lockpickInAnimPhase = True
     Else
         ; package ended but we're still away from the target, abort everything

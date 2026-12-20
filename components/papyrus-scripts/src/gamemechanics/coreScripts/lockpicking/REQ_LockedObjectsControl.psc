@@ -1,10 +1,10 @@
 Scriptname REQ_LockedObjectsControl extends REQ_CoreScript
 {provide centralized data and the lockpicking logic for interactions with locked doors and containers}
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     UnregisterForAllMenus()  ; Remove in Requiem 7.0.0
 EndFunction
 

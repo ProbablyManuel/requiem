@@ -22,11 +22,11 @@ Function ReapplySpells()
     EndWhile
 EndFunction
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	ReapplySpells()
 	RegisterForMenu("StatsMenu")
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     UnregisterForAllMenus()
 EndFunction

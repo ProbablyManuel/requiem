@@ -1,5 +1,5 @@
 ScriptName REQ_Illusion_Nightmare extends ActiveMagicEffect
-{kills the target instantly if the spell was empowered and casted on a sleeping target}
+{kills the target instantly if the spell was empowered and cast on a sleeping target}
 
 MagicEffect Property Empowered Auto
 {the effect indicating empowered casting}

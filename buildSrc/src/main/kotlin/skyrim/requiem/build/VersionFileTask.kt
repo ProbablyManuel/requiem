@@ -21,7 +21,7 @@ open class VersionFileTask: DefaultTask() {
     fun writeVersionInfo(): Unit {
         versionFile.writeText(
             """{
-                |  "versionNumber": ${version.toIntegerRepresenation()},
+                |  "versionNumber": ${version.toIntegerRepresentation()},
                 |  "versionName": "${version.name}",
                 |  "gitRevision": "$revision",
                 |  "gitBranch": "$branch"

@@ -224,7 +224,7 @@ Event OnOptionSelect(Int Option)
 		ToggleSpeech = !ToggleSpeech
 		SetToggleOptionValue(OIDSpeech, ToggleSpeech)
 		AddPerks(REQ_List_Speech)
-		PlayerREF.SetActorValue("Speechchraft", 100)
+		PlayerREF.SetActorValue("Speechcraft", 100)
 	ElseIf (Option == OIDTwoHanded)
 		ToggleTwoHanded = !ToggleTwoHanded
 		SetToggleOptionValue(OIDTwoHanded, ToggleTwoHanded)

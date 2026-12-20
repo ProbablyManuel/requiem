@@ -1,7 +1,7 @@
 ﻿<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
 	<moduleName>Requiem</moduleName>
 	<installSteps order="Explicit">
-		<!--Core files, in the this is just the welcome message-->
+		<!--Core files, this is just the welcome message-->
 		<installStep name="Core files">
 			<optionalFileGroups order="Explicit">
 				<group name="Core Files" type="SelectAny">
@@ -131,7 +131,7 @@
 							<description>
 								Install the Kingthings Petrock font, the traditional Requiem font.
 
-Does not support non-latin languages.
+Does not support non-Latin languages.
 							</description>
 							<image path="fomod\images\potato_kingthings.jpg"/>
 							<files>

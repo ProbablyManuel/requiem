@@ -24,10 +24,10 @@ ReferenceAlias[] Property Closest Auto
 
 Int disguise = -1
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Event OnObjectEquipped(Form akBaseObject, ObjectReference akReference)

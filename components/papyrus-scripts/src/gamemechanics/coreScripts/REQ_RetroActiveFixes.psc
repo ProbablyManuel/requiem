@@ -26,21 +26,21 @@ ReferenceAlias Property LockpickTarget Auto
 ReferenceAlias Property LockpickWorker Auto
 ReferenceAlias Property CrimeTrigger Auto
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	If currentVersion > 0
-		If currentVersion <= 60000 && nevVersion >= 60001
+		If currentVersion <= 60000 && newVersion >= 60001
 			Apply_6_0_0_to_6_0_1_fixes()
 		EndIf
-		If currentVersion <= 60001 && nevVersion >= 60002
+		If currentVersion <= 60001 && newVersion >= 60002
 			Apply_6_0_1_to_6_0_2_fixes()
 		EndIf
-		If currentVersion <= 60002 && nevVersion >= 60003
+		If currentVersion <= 60002 && newVersion >= 60003
 			Apply_6_0_2_to_6_0_3_fixes()
 		EndIf
 	EndIf
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Function Apply_6_0_0_to_6_0_1_fixes()

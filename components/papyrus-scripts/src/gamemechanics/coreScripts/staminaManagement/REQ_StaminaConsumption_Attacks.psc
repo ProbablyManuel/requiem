@@ -13,10 +13,10 @@ Event OnPlayerLoadGame()
 	RegisterForActorAction(0)
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	RegisterForActorAction(5)
 	RegisterForActorAction(0)
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction

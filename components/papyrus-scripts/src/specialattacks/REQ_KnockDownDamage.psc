@@ -1,12 +1,12 @@
 Scriptname REQ_KnockdownDamage extends ActiveMagicEffect
-{scale the knockdown damage with the enemies armor rating...}
+{scale the knockdown damage with the enemy's armor rating...}
 
 Int Property baseDamage Auto
 {base damage of the attack, is scaled by a power of the attacker's mass}
 Int Property massPower Auto
-{the power attacker's the mass should be scaled with}
+{the power the attacker's mass should be scaled with}
 Float Property massOffset = 0.0 Auto
-{offset for the attackers mass, e.g. while riding a horse}
+{offset for the attacker's mass, e.g. while riding a horse}
 
 Event OnEffectStart(actor Target, actor Caster)
 	Float mass = Caster.GetAV("mass") + massOffset

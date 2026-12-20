@@ -2,9 +2,9 @@ ScriptName REQ_Illusion_MindMaelstrom extends ActiveMagicEffect
 {Makes the target suffer a random effect}
 
 Spell[] Property NormalSpells Auto
-{spells to apply when the spell is casted normal}
+{spells to apply when the spell is cast normally}
 Spell[] Property DualSpells Auto
-{spells for dualcasted version}
+{spells for dualcast version}
 MagicEffect Property DualCast Auto
 {Magic Effect indicating Dualcast}
 

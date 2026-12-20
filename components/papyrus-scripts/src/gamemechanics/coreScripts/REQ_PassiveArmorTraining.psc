@@ -21,14 +21,14 @@ Formlist Property worn Auto
 Bool working = False
 Bool updating = True
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	slots = new Armor[32]
 	Adjust_Values()
 	RegisterForSingleUpdate(UpdateInterval)
 	updating = False
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 	updating = True
 	While working
 		Utility.Wait(0.5)

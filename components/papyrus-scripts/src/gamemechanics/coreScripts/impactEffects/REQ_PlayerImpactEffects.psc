@@ -18,9 +18,9 @@ Keyword Property Concentration Auto
 Keyword Property MagicWard Auto
 {keyword for ward spells}
 Keyword Property IgnoredAttack Auto
-{if the attacks "source" (weapon, spell etc) has this keyword, it will not trigger any impact effects}
-Float[] Property ArmorTresholds Auto
-{thresholds for stagger change, scales with Threshold^2/AC^2}
+{if the attack's "source" (weapon, spell etc) has this keyword, it will not trigger any impact effects}
+Float[] Property ArmorThresholds Auto
+{thresholds for stagger chance, scales with Threshold^2/AC^2}
 Message[] Property DestroyedMessage Auto
 {0 will be displayed for broken bows, 1 for crossbows}
 
@@ -37,10 +37,10 @@ Weapon Property Unarmed Auto
 
 Spell absorbed
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Event OnWardHit(ObjectReference akCaster, Spell akSpell, Int aiStatus)
@@ -145,7 +145,7 @@ Float Function StaggerChance(int spelltype, bool power, bool bash, bool block)
 	EndIf
 	Float Chance = 0
 	Float armorrating = Player.GetAV("DamageResist")+100
-	Float threshold = ArmorTresholds[spelltype] * ( 1.0 + 0.5* bash as Float)
+	Float threshold = ArmorThresholds[spelltype] * ( 1.0 + 0.5* bash as Float)
 	Float skill = (Player.GetAV("Block")+50) * ( 1.0 + (Player.GetEquippedItemType(0) == 10) as Float)
 	Chance = (threshold*threshold)/(armorrating*armorrating)
 	If (block)

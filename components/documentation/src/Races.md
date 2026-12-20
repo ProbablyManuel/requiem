@@ -109,7 +109,7 @@ Breton
     * Magic deals 20% less damage to you.
 * **Breton Heritage**:
     * Spell cost penalty from worn armor is 35% lower.
-    * Weapon enchantments consume 20% less charges.
+    * Weapon enchantments consume 20% fewer charges.
 * **Unperked Skills**:
     * You can create potions and poisons without perks.
     * You can recharge enchantments without perks.
@@ -162,7 +162,7 @@ Imperial
     * 0.805 Stamina Rate
 * **Imperial Heritage**:
     * You restore 1 magicka and stamina each second.
-    * You haggle 15% better prices.
+    * You haggle for 15% better prices.
 * **Skill Boosts**:
     * +10 Restoration
     * +10 Speech
@@ -187,7 +187,7 @@ Khajiit
     * Khajiit legs reduce falling damage by 65%.
     * Khajiit paws reduce movement noise by 50% while not wearing boots.
 * **Khajiit Heritage**:
-    * Attacking, blocking, running, and jumping consumes 20% less stamina.
+    * Attacking, blocking, running, and jumping consume 20% less stamina.
     * Attacks deal up to 20% more damage when your freedom of movement is unrestricted (0.5% per point of worn armor weight below 40).
     * Detrimental effects of skooma are greatly reduced.
 * **Khajiit Cuisine**: Elsweyr Fondue is twice as nourishing.

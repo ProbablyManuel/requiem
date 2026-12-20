@@ -45,7 +45,7 @@ for (let rec of selected) {
 	else if (suffix === '') {
 		logMessage(`${xelib.LongName(rec)} has no suffix`);
 	}
-	// The editorID of an enchament is the editorID of its effect and the suffix
+	// The editorID of an enchantment is the editorID of its effect and the suffix
 	let newEditorID = effectEditorID + suffix;
 	// The name of an enchantment is identical to the name of its effect
 	let newName = xelib.FullName(effect);

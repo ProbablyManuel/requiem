@@ -1,6 +1,6 @@
 Scriptname REQ_OneBookOnly extends ObjectReference  
 ; this script makes sure that the player gets only a single Guide to trainers (Sealed Journal)
-; if book and the faded note are taken from a container, a global variable will be set to 100
+; if the book and the faded note are taken from a container, a global variable will be set to 100
 ; thereby disabling its appearance on any other containers that can be found. However, since
 ; unopened containers may still hold copies, we should only be distributing the book/faded note list
 ; to temporary containers only, such as the Imperial Battlemage at Helgen or Imperial Couriers.

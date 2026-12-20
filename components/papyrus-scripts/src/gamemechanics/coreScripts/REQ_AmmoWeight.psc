@@ -36,7 +36,7 @@ Event OnPlayerLoadGame()
     updateAmmoWeightDisplay()
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     Int i = 0
     While (i < ammoWeightDummies.length)
         player.removeItem(ammoWeightDummies[i], Player.GetItemCount(ammoWeightDummies[i]), true)
@@ -63,7 +63,7 @@ Function initScript(Int currentVersion, Int nevVersion)
     updateAmmoWeightDisplay()
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     ; a new one will be spawned by restarting the parent quest
     player.removeItem(displayQuiver, player.getItemCount(displayQuiver), true)
     hideQuiverPlace.removeItem(displayQuiver, hideQuiverPlace.getItemCount(displayQuiver), true)

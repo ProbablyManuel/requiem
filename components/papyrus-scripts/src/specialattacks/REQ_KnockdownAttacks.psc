@@ -1,7 +1,7 @@
 Scriptname REQ_KnockdownAttacks extends ActiveMagicEffect
 {Trigger script for all kinds of knockdowns, both infantry and cavalry. Normal knockdowns cannot
 trip the attacker when failed, but charging knockdowns on the other hand have the higher success 
-change. Horse trample attacks always count as charging knockdowns.}
+chance. Horse trample attacks always count as charging knockdowns.}
 
 Keyword Property HeavyArmor Auto
 {the keyword that disables the Acrobatics perk due to wearing heavy armor for the defender}

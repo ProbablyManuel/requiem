@@ -28,10 +28,10 @@ Individual Contributions
 * [IamPrettyUgly](https://www.nexusmods.com/users/191297574) - Initial draft of the continuous sun damage for vampires during the day
 * [Harby94](https://www.nexusmods.com/profile/Harby94) - Food tweaks
 
-We want to use this chance to thank all those who helped (and still help) us creating this mod:
+We want to use this chance to thank all those who helped (and still help) us create this mod:
 ===============================================================================================
 
-* All those who participated in testing and improving this mod: You guys don’t know how much your suggestions and testing helps us improving this mod! Without you, this would not be possible!
+* All those who participated in testing and improving this mod: You guys don’t know how much your suggestions and testing help us improve this mod! Without you, this would not be possible!
 * Bethesda for making such a moddable game
 * [Azirok](https://www.nexusmods.com/users/4464223) and those who took over after his departure for supplying our community with unofficial patches for other popular mods
 * [Meh321](https://www.nexusmods.com/users/2964753) for saving us all from the rise of the Chaos Wizards with his [Bug Fixes](https://www.nexusmods.com/skyrim/mods/76747) mod!
@@ -45,7 +45,7 @@ We want to use this chance to thank all those who helped (and still help) us cre
 Assets made for Requiem
 =======================
 
-* Covers for Requiem added books by [DanielCoffey](https://www.nexusmods.com/users/3204267)
+* Covers for Requiem-added books by [DanielCoffey](https://www.nexusmods.com/users/3204267)
 * Crossbow Bolts, Silver Arrows and Soul Tomatoes by MaGlas
 * Requiem Artwork by [Vallen128](https://www.nexusmods.com/users/6468378), [Lazuri](https://www.nexusmods.com/users/506791) and [Metaseverity](https://www.nexusmods.com/users/2174092)
 * Removal of the button icon next to interaction tooltips like "talk to" by [VinnytheShiv](https://www.nexusmods.com/users/4717760)
@@ -69,7 +69,7 @@ Mods included in Requiem
 * [Ranged Block Recoil Fix](https://www.nexusmods.com/skyrimspecialedition/mods/141037) by [AugustGuy](https://www.nexusmods.com/users/169661178).
 * [Shields Block Poisons](https://www.nexusmods.com/skyrim/mods/79280) by [Paulicus](https://www.nexusmods.com/users/23313089)
 * [Smaller Ice Spike and Ice Spear](https://www.nexusmods.com/skyrim/mods/31899) by [odin_ml](https://www.nexusmods.com/users/50001)
-* [Smaller Kingthings Petrock fonts](https://www.nexusmods.com/skyrim/mods/20773) by[Eckhart](https://www.nexusmods.com/users/2412528) with font improvements (umlauts, parantheses and accents) by myzticrice
+* [Smaller Kingthings Petrock fonts](https://www.nexusmods.com/skyrim/mods/20773) by [Eckhart](https://www.nexusmods.com/users/2412528) with font improvements (umlauts, parentheses and accents) by myzticrice
 * [Sun Rune](https://www.nexusmods.com/skyrim/mods/67891) by [Elianora](https://next.nexusmods.com/profile/Elianora), this mod uses assets from [Arcane Runes II](https://www.obsidiandawn.com/arcane-runes-ii-photoshop-gimp-brushes)
 * [True Yield](https://www.nexusmods.com/skyrim/mods/7252) by [sushisquid](https://www.nexusmods.com/users/851501)
 * [Varied Guard Armor](https://www.nexusmods.com/skyrim/mods/96744) by [QwibQwibMods](https://www.nexusmods.com/users/57153782)

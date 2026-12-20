@@ -17,17 +17,17 @@ Keyword Property MindFogEffect Auto
 
 ;Spell-specific settings
 Perk[] Property Skill_ScalingPerks Auto
-{each perk in this list will increase the scaling multiplicator by 1}
+{each perk in this list will increase the scaling multiplier by 1}
 Float Property XPRate Auto
 {the amount of illusion XP the caster gains each time the target fails to break the spell}
 Float Property Skill_Offset Auto
-{added to the casters illusion skill to determine effective skill}
+{added to the caster's illusion skill to determine effective skill}
 Spell Property BaseSpell Auto
 {the unique spell which owns this effect, is required to break free from all effects simultaneously}
 String Property CasterSkill = "Illusion" Auto
 {determines the skill to be used by the caster for the resistance check, default = Illusion}
 Spell Property MindEffect Auto
-{the actual mind effect, seperated to avoid possible exploits}
+{the actual mind effect, separated to avoid possible exploits}
 Bool Property InverseFunction = False Auto
 {invert the script function, the spell is dispelled once it was NOT resisted}
 Bool Property SingleResist = False Auto

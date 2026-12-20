@@ -43,10 +43,10 @@ Event OnMenuOpen(String MenuName)
 	maxstamina = valueinfo.GetMaximumValue(Player)
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	RegisterForMenu("StatsMenu")
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 	UnregisterForAllMenus()
 EndFunction

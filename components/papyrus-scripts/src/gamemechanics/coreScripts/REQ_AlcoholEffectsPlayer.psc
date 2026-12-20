@@ -7,11 +7,11 @@ ImageSpaceModifier Property DrunkISM Auto
 
 Keyword Property ResistAlcoholBlur Auto
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     UpdatePlayerAlcoholPenalties()
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     DrunkISM.Remove()
     UnregisterForUpdate()
 EndFunction

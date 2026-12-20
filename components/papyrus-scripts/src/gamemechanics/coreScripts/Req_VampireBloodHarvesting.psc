@@ -6,11 +6,11 @@ SPELL Property DroppedBloodSpell  Auto
 MiscObject Property BloodConserver  Auto  
 Potion Property bloodPotion  Auto  
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
 	AddInventoryEventFilter(DroppedBlood)
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Event OnItemAdded(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer)

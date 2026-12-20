@@ -13,7 +13,7 @@ EndEvent
 
 Event OnHit(ObjectReference akAggressor, Form akSource, Projectile akProjectile, bool abPowerAttack, bool abSneakAttack, \
   bool abBashAttack, bool abHitBlocked)
-    String notification = "I was hit!\nagressor:" + akAggressor + "\nsource: " \
+    String notification = "I was hit!\naggressor:" + akAggressor + "\nsource: " \
             + akSource + "\nprojectile: " + akProjectile + "\nPower Attack: " \
             + abPowerAttack + "\nSneak Attack: " + abSneakAttack \
             + "\nBash Attack: " + abBashAttack + "\nBlocked: " + abHitBlocked

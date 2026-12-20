@@ -18,5 +18,5 @@ data class RequiemVersion(
 
     fun toPrettyString(): String = """Requiem $majorRelease.$minorRelease.$bugfixRelease - "$name""""
 
-    fun toIntegerRepresenation(): Int = majorRelease * 10000 + minorRelease * 100 + bugfixRelease
+    fun toIntegerRepresentation(): Int = majorRelease * 10000 + minorRelease * 100 + bugfixRelease
 }

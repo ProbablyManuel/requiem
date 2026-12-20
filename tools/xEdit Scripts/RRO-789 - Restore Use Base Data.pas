@@ -12,7 +12,7 @@ function Initialize: Integer;
 var
   pluginName: String;
 begin
-  InputQuery('Enter', 'Plugin Name (without extenion)', pluginName);
+  InputQuery('Enter', 'Plugin Name (without extension)', pluginName);
   newPlugin := AddNewFileName(pluginName + '.esp');
   // Screw this atrocious API, let's just add the masters manually.
   AddMasterIfMissing(newPlugin, 'Skyrim.esm');

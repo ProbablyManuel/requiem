@@ -1,5 +1,5 @@
 Scriptname REQ_OutfitUpdater_MQ101 extends Actor
-{this script is used to update Ralofs and Hadvar's equipment once the stormcloak soldier in
+{this script is used to update Ralof's and Hadvar's equipment once the Stormcloak soldier in
 the tower is killed by Alduin.}
 
 Actor Property Hadvar Auto

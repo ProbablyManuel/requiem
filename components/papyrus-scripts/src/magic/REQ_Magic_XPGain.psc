@@ -1,8 +1,8 @@
 ScriptName REQ_Magic_XPGain extends ActiveMagicEffect
-{grant continously XP for actively maintained effects}
+{continuously grant XP for actively maintained effects}
 
 Float Property XPGain = 0.5 Auto
-{XPs earned per Interval} 
+{XP earned per interval} 
 Float Property Interval = 1.0 Auto
 {update interval in seconds}
 String Property Skill Auto

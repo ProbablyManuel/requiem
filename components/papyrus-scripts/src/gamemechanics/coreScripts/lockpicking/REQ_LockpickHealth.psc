@@ -14,10 +14,10 @@ Function ResetLockpickingHealth()
     Game.SetGameSettingFloat("fLockpickBreakSkillBase", 1.0)
 EndFunction
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     UpdateLockpickingHealth()
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     ResetLockpickingHealth()
 EndFunction

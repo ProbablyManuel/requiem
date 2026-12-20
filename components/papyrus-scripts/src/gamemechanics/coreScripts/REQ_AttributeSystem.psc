@@ -31,7 +31,7 @@ Float[] Property mods_Shout Auto
 
 Bool doagain = False
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
 	While (GetState() != "")
 		Utility.Wait(0.5)
 	EndWhile
@@ -49,7 +49,7 @@ Function shutdownScript(Int currentVersion, Int nevVersion)
 	Reset_Buffs()
 EndFunction
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     modifiers = Utility.CreateFloatArray(derived.length, 0.0)
     mods_Shout = Utility.CreateFloatArray(shout_derived.length, 0.0)
 	Player.ModAV("ShoutRecoveryMult", 0.5)

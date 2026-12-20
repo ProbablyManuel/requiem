@@ -11,10 +11,10 @@ Event OnMenuClose(String menuName)
     REQ_Player_Is_Training.SetValueInt(0)
 EndEvent
 
-Function initScript(Int currentVersion, Int nevVersion)
+Function initScript(Int currentVersion, Int newVersion)
     RegisterForMenu("Training Menu")
 EndFunction
 
-Function shutdownScript(Int currentVersion, Int nevVersion)
+Function shutdownScript(Int currentVersion, Int newVersion)
     UnregisterForAllMenus()
 EndFunction
