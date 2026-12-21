@@ -13,15 +13,15 @@ namespace Reqtificator.Transformers.Races
 
         private readonly Race.TranslationMask _comparisonMask = new(defaultOn: false)
         {
-            //comparison for gendered items doesn't work, need to do a workaround
             Skin = true,
-            // SkeletalModel = new GenderedItem<SimpleModel.TranslationMask>(true, true),
-            // DefaultHairColors = new GenderedItem<bool>(true, true),
-            // BodyData = new GenderedItem<BodyData.TranslationMask>(true, true),
+            DefaultHairColors = new GenderedItem<bool>(true, true),
             BodyPartData = true,
+            ArmorRace = true
+            // gendered items whose comparison needs a submask (Mutagen ignores submasks of gendered items)
+            // SkeletalModel = new GenderedItem<SimpleModel.TranslationMask>(true, true),
+            // BodyData = new GenderedItem<BodyData.TranslationMask>(true, true),
             // BehaviorGraph = new GenderedItem<Model.TranslationMask>(true, true),
             // HeadData = new GenderedItem<HeadData.TranslationMask>(true, true),
-            ArmorRace = true
             // numeric values (or contains them) that need to be compared separately
             // Height = new GenderedItem<bool>(true, true),
             // Weight = new GenderedItem<bool>(true, true),
@@ -101,7 +101,6 @@ namespace Reqtificator.Transformers.Races
                    Math.Abs(reference.FacegenFaceClamp - other.FacegenFaceClamp) <= Tolerance &&
                    Math.Abs(reference.FacegenMainClamp - other.FacegenMainClamp) <= Tolerance &&
                    CheckGenderedField(r => r.SkeletalModel, CompareSimpleModel) &&
-                   CheckGenderedField(r => r.DefaultHairColors, (x, y) => x.Equals(y)) &&
                    CheckGenderedField(r => r.BodyData, CompareBodyData) &&
                    CheckGenderedField(r => r.BehaviorGraph, CompareBehaviorModel) &&
                    CheckGenderedField(r => r.HeadData, CompareHeadparts) &&
