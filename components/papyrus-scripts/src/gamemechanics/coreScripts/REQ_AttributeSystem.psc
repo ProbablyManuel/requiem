@@ -1,5 +1,5 @@
 Scriptname REQ_AttributeSystem extends REQ_CoreScript
-{This script controls the derived attributes, they are updated each time the skills menu is closed.
+{This script controls the derived attributes, they are updated each time the skills menu or the race menu is closed.
 The contributions are computed as prefactor * sqrt( weighted base attribute sum - threshold). Negative 
 arguments to the square root have no contribution.}
 
@@ -58,6 +58,7 @@ Function initScript(Int currentVersion, Int newVersion)
 	UpdateShoutBonuses()
 	RegisterForMenu("StatsMenu")
 	RegisterForMenu("MagicMenu")
+	RegisterForMenu("RaceSex Menu")
 EndFunction
 
 Event OnMenuClose(String Menu)

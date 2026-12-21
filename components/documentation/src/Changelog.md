@@ -14,6 +14,7 @@ Reqtificator
 Tweaks
 ------
 
+* Requiem installs automatically after starting a new game. You no longer need to open the inventory or magic menu, and the installation shows no messages, journal entry, or fade-out. Updates also run silently and don't prevent saving or waiting. You can verify the installation in Requiem's MCM, which shows a notice instead of its settings until the installation has finished.
 * Tempered items no longer use custom labels and are now simply marked as "Tempered". This change reflects Requiem's tempering formula, which made the previous labels unclear and often confusing.
 * Potatoes, yams, and food cooked with them count as carbs instead of vegetables and restore stamina instead of increasing disease resistance.
 * Food cooked with butter counts as dairy nutrition and restores magicka. Cabbage Potato Soup and Potato Soup use a second potato instead of butter so that all soups provide only two effects.
@@ -98,6 +99,7 @@ Bug Fixes
 * Spell tomes have the same name as the spell they teach.
 * A number of typos in descriptions, names, and editor ids are fixed.
 * Followers refuse to pick locks in cells owned by an NPC if they are law-abiding, and picking such locks is considered a crime.
+* Attribute bonuses update after leaving the race menu instead of only after the next level-up.
 
 
 Internal Quality Improvements (only relevant for modders)
@@ -110,6 +112,8 @@ Internal Quality Improvements (only relevant for modders)
 * Spell tomes no longer contain placeholder text.
 * The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
 * The xEdit scripts are updated to SSEEdit 4.1.5t. Due to changes in the record definitions, some scripts no longer work with older versions.
+* `MQ101QuestScript` no longer grants racial spells, instead of Requiem removing them later during its installation.
+* The initial perk points are defined by the global variable `REQ_GV_InitialPerkPoints`.
 
 
 Requiem 6.0.2 - "Unbroken Road"  Bugfix Pack #2
