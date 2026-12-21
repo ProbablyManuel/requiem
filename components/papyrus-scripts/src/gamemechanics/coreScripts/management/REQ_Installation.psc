@@ -1,5 +1,5 @@
 Scriptname REQ_Installation extends Quest
-{helper script which makes the necessary preparations for installing Requiem upon game start}
+{helper script which installs Requiem upon game start}
 
 REQ_SetupValidation Property validator Auto
 
@@ -7,7 +7,8 @@ GlobalVariable Property VersionSavegame Auto
 
 REQ_VersionController Property coreScripts Auto
 
-Spell[] Property startingSpells Auto
+GlobalVariable Property PerkPoints Auto
+{perk points the player receives when Requiem is installed}
 
 DLC1_QF_Patch1_6_UpdateQuest_0100097F Property NewGameCheck Auto
 {Requiem modifies this script to set a new property IsNewGame to True. Since the script only runs when starting a new game, the absence of this variable implies Requiem was installed on an existing savegame.}
@@ -24,30 +25,19 @@ Event OnInit()
         Else
             VersionSavegame.SetValue(-2)
         EndIf
-        RegisterforMenu("InventoryMenu")
-        RegisterforMenu("MagicMenu")
+        ; install outside of OnInit, so the quest finishes initializing without waiting for the installation
+        RegisterForSingleUpdate(1.0)
     EndIf
-EndEvent
-
-Event OnMenuClose(String Menu)
-    unregisterForUpdate()
-    unregisterForAllMenus()
-
-    ; one time changes before installation
-    Game.AddPerkPoints(3)
-    int count = 0
-    While (count < startingSpells.length)
-        Game.GetPlayer().removeSpell(startingSpells[count])
-        count += 1
-    EndWhile
-
-    coreScripts.upgradeVersion()
-    setStage(10)
 EndEvent
 
 Event OnUpdate()
-    ; don't spam the player while he cannot access menus in the Vanilla Helgen start
-    If (Game.IsMenuControlsEnabled())
-        setObjectiveDisplayed(0, true, true)
-    EndIf
+    UnregisterForUpdate()  ; Remove in Requiem 7.0.0
+    Install()
 EndEvent
+
+Function Install()
+    Game.AddPerkPoints(PerkPoints.GetValueInt())
+
+    coreScripts.upgradeVersion()
+    setStage(10)
+EndFunction
