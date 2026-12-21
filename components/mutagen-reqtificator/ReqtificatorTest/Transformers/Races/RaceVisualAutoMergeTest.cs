@@ -143,6 +143,14 @@ namespace ReqtificatorTest.Transformers.Races
         }
 
         [Fact]
+        public void Should_consider_two_races_different_if_their_default_hair_colors_are_different()
+        {
+            var f = new Fixture();
+            f.Race2.DefaultHairColors = new GenderedItem<IFormLinkGetter<IColorRecordGetter>>(Color1, Color1);
+            f.Logic.CheckRecordEquality(f.Race1, f.Race2).Should().BeFalse();
+        }
+
+        [Fact]
         public void Should_consider_two_races_different_if_their_weight_and_height_are_numerically_different()
         {
             var f = new Fixture();
