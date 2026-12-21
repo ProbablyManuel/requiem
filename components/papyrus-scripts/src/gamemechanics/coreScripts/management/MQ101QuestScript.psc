@@ -271,8 +271,6 @@ endFunction
 
 
 ; add racial spells to player
-; Requiem: the player gets no racial spells. The vanilla start, Alternate Perspective and Live Another Life all call this
-; function after the race menu, so this override covers them without further patches.
 function AddRaceSpells()
 endFunction
 
