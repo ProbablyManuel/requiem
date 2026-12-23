@@ -65,7 +65,6 @@ Mods included in Requiem
 * [Insanitys Red Eagles Bane](https://www.nexusmods.com/skyrim/mods/32930) by [InsanitySorrow](https://www.nexusmods.com/users/258945)
 * [Katana Crafting](https://www.nexusmods.com/skyrimspecialedition/mods/5306) by [lautasantenni](https://www.nexusmods.com/users/983976)
 * [Low-Tier Wooden Crossbow](https://www.nexusmods.com/skyrim/mods/54134) by [Jokerine](https://www.nexusmods.com/users/2543917)
-* [Modern Brawl Bug Fix](https://www.nexusmods.com/skyrim/mods/77465) by [EnaiSiaion](https://www.nexusmods.com/users/3959191)
 * [Ranged Block Recoil Fix](https://www.nexusmods.com/skyrimspecialedition/mods/141037) by [AugustGuy](https://www.nexusmods.com/users/169661178).
 * [Shields Block Poisons](https://www.nexusmods.com/skyrim/mods/79280) by [Paulicus](https://www.nexusmods.com/users/23313089)
 * [Smaller Ice Spike and Ice Spear](https://www.nexusmods.com/skyrim/mods/31899) by [odin_ml](https://www.nexusmods.com/users/50001)
@@ -104,6 +103,7 @@ Assets used in former versions of Requiem
 * [Lockpicking interface retex](https://www.nexusmods.com/skyrim/mods/2845) by [quazaque](https://www.nexusmods.com/users/2401225)
 * [Lockpick Inventory Remodel](https://www.nexusmods.com/skyrim/mods/13901) by [born2bkilled](https://www.nexusmods.com/users/255383)
 * [Mage's Plate Armor](https://www.nexusmods.com/skyrim/mods/92916) by [QwibQwibMods](https://www.nexusmods.com/users/57153782)
+* [Modern Brawl Bug Fix](https://www.nexusmods.com/skyrim/mods/77465) by [EnaiSiaion](https://www.nexusmods.com/users/3959191)
 * [No bethesda Intro](https://www.nexusmods.com/skyrim/mods/20020) by [agonbar](https://www.nexusmods.com/users/1898333)
 * [Redguard Knight Armor](https://www.nexusmods.com/skyrim/mods/13500) by [hothtrooper44](https://www.nexusmods.com/users/3656551)
 * RequiemPlugin.dll by [Meh321](https://www.nexusmods.com/users/2964753) (SKSE plugin made specifically for Requiem)

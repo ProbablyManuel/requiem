@@ -4,12 +4,12 @@ Requiem 6.1.0 - "Far Horizons"
 Reqtificator
 ------------
 
-* If the generated patch exceeds the masterlist size limit, it is split into multiple plugins.
-* Visual automerging doesn't forward death items from the visual template.
-* The Reqtificator can run without its window via `Reqtificator.exe --headless`. Run `Reqtificator.exe --help` for the options.
-* The keywords ArmorHeavy and ArmorLight are only added to shields. This prevents the armor type keywords from being added to hidden creature items such as draugr beards.
-* All dependencies of the Reqtificator are updated to the latest version.
+* If the generated patch exceeds the masterlist size limit, it is split into multiple plugins (`Requiem for the Indifferent.esp`, `Requiem for the Indifferent_2.esp`, etc.). Make sure to enable all of them in your mod manager.
 * The "Open encounter zones" setting is correctly saved between consecutive runs.
+* Visual automerging doesn't forward death items from the visual template.
+* The keywords ArmorHeavy and ArmorLight are only added to shields. This prevents the armor type keywords from being added to hidden creature items such as draugr beards.
+* The Reqtificator can run without its window via `Reqtificator.exe --headless`. Run `Reqtificator.exe --help` for the options.
+* All dependencies of the Reqtificator are updated to the latest version.
 
 Tweaks
 ------
@@ -19,31 +19,33 @@ Tweaks
 * Potatoes, yams, and food cooked with them count as carbs instead of vegetables and restore stamina instead of increasing disease resistance.
 * Food cooked with butter counts as dairy nutrition and restores magicka. Cabbage Potato Soup and Potato Soup use a second potato instead of butter so that all soups provide only two effects.
 * Storm of Steel is renamed to Duelist and increases power attack damage if both hands are equipped with a one-handed weapon or fist.
-* Staff of Miraak deals 30 irresistible damage and 300 poison damage per second (was 300 irresistible damage). The tentacles on the ground reduce poison resistance by 100%.
-* Werebears deal less extreme damage.
-* Dual wield power attacks cannot be executed when sneaking. This replaces a previous feature that allowed such sneak attacks but artificially nerfed their damage to match a single-handed sneak attack.
-* Alcohol ceases to apply beneficial effects when your alcohol level exceeds your base health.
-* Herebane's sword and shield are moved from the Soul Cairn to a more accessible location.
-* Each word of Dragon Aspect increases armor rating by 250.
-* Spriggans and trolls leave each other be.
-* Ulfric's armor has the vanilla appearance if not using the Creation Club patch.
-* The Notched Pickaxe is restored to improve interactions with other mods such as Legacy of the Dragonborn. It is wielded by a unique miner.
-* Sun damage to vampire NPCs stops earlier than for the player because unlike the player they cannot appropriately react to the sun.
-* Feeding on corpses via the Ring of Namira and the Green Pact uses the same mechanism and rules. Notably, they properly stack now and the Green Pact has a cooldown of 8 hours so that the feeding prompt doesn't appear on every corpse.
-* The Green Pact lasts twice as long.
-* Vampire NPCs don't regenerate health in the sun.
-* Paralysis effects are consistently named "Paralysis".
-* Magnitude of Arcane Power is doubled.
-* Annihilation doesn't deal random damage.
 * Lockpicking messages that don't require a decision, such as a lock being too complex for your expertise, are shown as brief notifications instead of message boxes. You are only asked whether your follower should pick a lock if you can't pick it yourself or have no lockpicks.
 * Lockpicking messages appear faster after activating a lock.
 * The lockpicking expertise of your current followers is shown in the MCM skills menu.
 * The lockpicking menu stays open if a lock is too complex for your expertise. It is only closed if you let your follower pick the lock. You still can't pick such locks because their sweet spot is too small.
+* Staff of Miraak deals 30 irresistible damage and 300 poison damage per second (was 300 irresistible damage). The tentacles on the ground reduce poison resistance by 100%.
+* Werebears no longer deal absurdly high damage. Their damage is halved to bring it to a reasonable level.
+* Dual wield power attacks cannot be executed when sneaking. This replaces a previous feature that allowed such sneak attacks but artificially nerfed their damage to match a single-handed sneak attack.
+* Alcohol ceases to apply beneficial effects when your alcohol level exceeds your base health.
+* Feeding on corpses via the Ring of Namira and the Green Pact uses the same mechanism and rules. Notably, they properly stack now and the Green Pact has a cooldown of 8 hours so that the feeding prompt doesn't appear on every corpse.
+* The Green Pact lasts twice as long.
+* Dragon Aspect increases armor rating by 250 per word (was 750 regardless of the number of words).
+* Magnitude of Arcane Power is doubled.
+* Annihilation doesn't deal random damage.
+* Spriggans and trolls leave each other be.
+* Ulfric's armor has the vanilla appearance if not using the Creation Club patch.
+* Herebane's sword and shield are moved from the Soul Cairn to a more accessible location.
+* The Notched Pickaxe is restored to improve interactions with other mods such as Legacy of the Dragonborn. It is wielded by a unique miner.
+* Sun damage to vampire NPCs stops earlier than for the player because unlike the player they cannot appropriately react to the sun.
+* Vampire NPCs don't regenerate health in the sun.
+* Paralysis effects are consistently named "Paralysis".
 
 Bug Fixes
 ---------
 
-* Synchronize with Unofficial Skyrim Special Edition Patch v4.4.0.
+* Synchronize with Unofficial Skyrim Special Edition Patch v4.4.0. Modern Brawl Bug Fix is no longer included in Requiem because the Unofficial Patch now contains it.
+* Attacking and blocking don't continue draining stamina when Papyrus script lag becomes abnormally high.
+* A number of scenarios in which effects dispel other effects are fixed. Most notably, fire spells no longer dispel passive buffs such as Healing Aura.
 * Miraak always drops his mask upon death.
 * Miraak's Fire Storm deals damage instantly instead of continuously over 26 seconds (not including 4 seconds of tapering). This significantly reduces the damage dealt by Miraak.
 * Miraak's fire wyrm lasts for 60 seconds instead of 10.
@@ -54,16 +56,16 @@ Bug Fixes
 * Netch float above the water.
 * Annihilation isn't resisted by magic resistance.
 * Single-handed power attacks while wielding two weapons use the normal sneak attack damage multiplier.
-* Attacking and blocking don't continue draining stamina when Papyrus script lag becomes abnormally high. 
 * Readying a bow with the attack button doesn't cost stamina.
+* Followers refuse to pick locks in cells owned by an NPC if they are law-abiding, and picking such locks is considered a crime.
 * Stealing dreams with the Skull of Corruption doesn't aggro the target.
 * Glass Bow of the Stag Prince recognizes slaying Sinding.
 * Ring of Namira's invisibility cannot be absorbed.
 * Gaining Voice of the Sky while it is already active refreshes the duration instead of applying multiple instances.
 * Meridia's Malediction always ends when you no longer carry Meridia's Beacon, including after placing the beacon on Meridia's statue.
-* A number of scenarios in which effects dispel other effects are fixed. Most notably, fire spells no longer dispel passive buffs such as Healing Aura.
 * The scaling effects of the Gauldur Amulet, Ring of Namira, and Volendrung update immediately.
 * The scaling effects of Dawnbreaker, Ebony Mail, Glass Bow of the Stag Prince, Mace of Molag Bal, Mehrunes' Razor, and Savior's Hide update periodically in the background.
+* Attribute bonuses update after leaving the race menu instead of only after the next level-up.
 * Fire Breath, Frost Breath, and Drain Vitality are affected by perks that increase shout strength.
 * Mistress of the Dark doesn't increase attack speed and damage of nearby summons.
 * Illusion spells don't grant XP when cast on dead NPCs.
@@ -71,14 +73,15 @@ Bug Fixes
 * Fog of Shadows periodically checks if the target can break free from the spell instead of rapidly repeating the check until it succeeds.
 * Vampire's Seduction is irresistible.
 * Vampires can feed on all calmed targets regardless of which effect calmed them.
-* Duplicate claws in Fellglow Keep are replaced by the normal ingredient.
 * Soul Tear is affected by shout perks instead of conjuration perks.
 * Soul Tear doesn't damage or soul trap enemies who cannot be reanimated such as dwarven automatons.
 * Soul Tear doesn't reanimate devoured corpses.
 * Soul Tear can soul trap essential actors.
 * Elemental Fury and Frostburst slow targets.
 * Elemental Fury and Shockburst deal triple damage to constructs.
+* Necromancy doesn't increase the duration of spells that are supposed to be excluded from it.
 * Improper skill assignments are removed from many magic effects.
+* Spell tomes have the same name as the spell they teach.
 * Soulreaping weapons cannot be disenchanted.
 * The curse from dremora items cannot be bypassed.
 * The Atronach Forge doesn't yield cursed daedric weapons.
@@ -95,25 +98,22 @@ Bug Fixes
 * Simulacrum Battleaxe is loud.
 * Poisonous dragon breath has a 5 second cooldown like elemental dragon breath.
 * Enchanted iron arrows aren't supersonic.
-* Necromancy doesn't increase the duration of spells that are supposed to be excluded from it.
-* Spell tomes have the same name as the spell they teach.
+* Duplicate claws in Fellglow Keep are replaced by the normal ingredient.
 * A number of typos in descriptions, names, and editor ids are fixed.
-* Followers refuse to pick locks in cells owned by an NPC if they are law-abiding, and picking such locks is considered a crime.
-* Attribute bonuses update after leaving the race menu instead of only after the next level-up.
 
 
 Internal Quality Improvements (only relevant for modders)
 ---------------------------------------------------------
 
-* All staves use the vanilla paralysis enchantment.
+* Requiem no longer removes the starting racial spells during its installation. Instead, `MQ101QuestScript` is modified to not grant them in the first place.
+* The initial perk points are defined by the global variable `REQ_GV_InitialPerkPoints`.
 * The damage of werewolves is defined in the race record.
+* The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
+* All staves use the vanilla paralysis enchantment.
 * Arrows and bolts have consistent impact force.
 * Bolts have no muzzle flash data.
 * Spell tomes no longer contain placeholder text.
-* The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
 * The xEdit scripts are updated to SSEEdit 4.1.5t. Due to changes in the record definitions, some scripts no longer work with older versions.
-* `MQ101QuestScript` no longer grants racial spells, instead of Requiem removing them later during its installation.
-* The initial perk points are defined by the global variable `REQ_GV_InitialPerkPoints`.
 
 
 Requiem 6.0.2 - "Unbroken Road"  Bugfix Pack #2
