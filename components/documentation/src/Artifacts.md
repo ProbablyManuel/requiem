@@ -261,7 +261,7 @@ Sword
 * **Dawnbreaker**: Dawnbreaker deals 0 sun damage to undead (20 plus another 0.25 per undead killed) and turns undead up to level 0 (8 plus another 0.1 per undead killed). Killing an undead causes an explosion that turns nearby undead up to level 50 and deals 300 sun damage.
 * **Dragonbane**: The katana is enchanted to tear the dragons' flesh apart and deals 200 magic damage to them.
 * **Ebony Warrior's Sword**: Deals 75 fire damage. Undead up to level 100 flee for 5 seconds. Additionally, deals 100 magic damage to undead.
-* **Eduj**: Deals 30 frost damage and twice as much stamina damage. Okin and Eduj seem to swing of their own accord, striking 15% faster when wielded together.
+* **Eduj**: Deals 30 frost damage and twice as much stamina damage. When wielded together, Okin and Eduj seem to swing of their own accord, striking 15% faster.
 * **Gauldur Blackblade**: Absorbs 25 health, but doesn't affect constructs.
 * **General Tullius' Sword**: General Tullius must have spent a fortune on this piece - it's perfectly balanced and emanates an overwhelming elemental power. This sword combines fire, frost, and shock into an elemental strike that deals 90 total damage.
 * **Ghostblade**: The blade consists of raw magic and ignores mundane armor completely.
@@ -289,7 +289,7 @@ War Axe
 * **Briarheart Geis**: 25% chance to paralyze Nords for 3 seconds.
 * **Lunar Iron War Axe**: Absorbs 20 health while the moons are out, but doesn't affect constructs.
 * **Lunar Steel War Axe**: Absorbs 20 health while the moons are out, but doesn't affect constructs.
-* **Okin**: Okin and Eduj seem to swing of their own accord, striking 15% faster when wielded together.
+* **Okin**: Deals 30 frost damage and twice as much stamina damage. When wielded together, Okin and Eduj seem to swing of their own accord, striking 15% faster.
 * **Stormbringer**: Stormbringer deals 10 shock damage for each of Kyne's blessings.
 
 Mace
