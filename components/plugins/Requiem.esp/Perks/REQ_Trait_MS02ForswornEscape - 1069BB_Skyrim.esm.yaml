@@ -11,24 +11,6 @@ Hidden: True
 Effects:
 - MutagenObjectType: PerkEntryPointModifyValue
   Conditions:
-  - RunOnTabIndex: 2
-    Conditions:
-    - MutagenObjectType: ConditionFloat
-      Data:
-        MutagenObjectType: GetStageDoneConditionData
-        Quest: 040A5E:Skyrim.esm
-        Stage: 70
-      ComparisonValue: 1
-    - MutagenObjectType: ConditionFloat
-      Data:
-        MutagenObjectType: GetInCurrentLocConditionData
-        Location: 01916F:Skyrim.esm
-  EntryPoint: ModAttackDamage
-  PerkConditionTabCount: 3
-  Modification: Multiply
-  Value: 10
-- MutagenObjectType: PerkEntryPointModifyValue
-  Conditions:
   - RunOnTabIndex: 1
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -45,3 +27,21 @@ Effects:
   PerkConditionTabCount: 3
   Modification: Multiply
   Value: 0.1
+- MutagenObjectType: PerkEntryPointModifyValue
+  Conditions:
+  - RunOnTabIndex: 2
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 040A5E:Skyrim.esm
+        Stage: 70
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetInCurrentLocConditionData
+        Location: 01916F:Skyrim.esm
+  EntryPoint: ModAttackDamage
+  PerkConditionTabCount: 3
+  Modification: Multiply
+  Value: 10

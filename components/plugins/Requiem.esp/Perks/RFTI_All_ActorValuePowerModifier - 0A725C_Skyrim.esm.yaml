@@ -7,15 +7,15 @@ NumRanks: 1
 Playable: True
 Effects:
 - MutagenObjectType: PerkEntryPointModifyActorValue
-  EntryPoint: ModTemperingHealth
-  PerkConditionTabCount: 2
-  ActorValue: SmithingPowerModifier
-  Value: 0.01
-  Modification: MultiplyOnePlusAVMult
-- MutagenObjectType: PerkEntryPointModifyActorValue
   EntryPoint: ModEnchantmentPower
   PerkConditionTabCount: 3
   ActorValue: EnchantingPowerModifier
+  Value: 0.01
+  Modification: MultiplyOnePlusAVMult
+- MutagenObjectType: PerkEntryPointModifyActorValue
+  EntryPoint: ModTemperingHealth
+  PerkConditionTabCount: 2
+  ActorValue: SmithingPowerModifier
   Value: 0.01
   Modification: MultiplyOnePlusAVMult
 - MutagenObjectType: PerkEntryPointModifyActorValue

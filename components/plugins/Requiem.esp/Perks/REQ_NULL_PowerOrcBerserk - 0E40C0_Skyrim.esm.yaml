@@ -10,12 +10,12 @@ NumRanks: 1
 Playable: True
 Effects:
 - MutagenObjectType: PerkEntryPointModifyValue
-  EntryPoint: ModAttackDamage
-  PerkConditionTabCount: 3
-  Modification: Multiply
-  Value: 2
-- MutagenObjectType: PerkEntryPointModifyValue
   EntryPoint: ModIncomingDamage
   PerkConditionTabCount: 3
   Modification: Multiply
   Value: 0.5
+- MutagenObjectType: PerkEntryPointModifyValue
+  EntryPoint: ModAttackDamage
+  PerkConditionTabCount: 3
+  Modification: Multiply
+  Value: 2

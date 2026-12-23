@@ -16,10 +16,10 @@ Effects:
         MutagenObjectType: GetInFactionConditionData
         Faction: 01F259:Skyrim.esm
       ComparisonValue: 1
-  EntryPoint: ModBuyPrices
+  EntryPoint: ModSellPrices
   PerkConditionTabCount: 2
   Modification: Multiply
-  Value: 0.9
+  Value: 1.1
 - MutagenObjectType: PerkEntryPointModifyValue
   Conditions:
   - RunOnTabIndex: 1
@@ -29,7 +29,7 @@ Effects:
         MutagenObjectType: GetInFactionConditionData
         Faction: 01F259:Skyrim.esm
       ComparisonValue: 1
-  EntryPoint: ModSellPrices
+  EntryPoint: ModBuyPrices
   PerkConditionTabCount: 2
   Modification: Multiply
-  Value: 1.1
+  Value: 0.9
