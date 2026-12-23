@@ -14,12 +14,12 @@ Reqtificator
 Tweaks
 ------
 
-* Requiem installs automatically after starting a new game. You no longer need to open the inventory or magic menu, and the installation shows no messages, journal entry, or fade-out. Updates also run silently and don't prevent saving or waiting. You can verify the installation in Requiem's MCM, which shows a notice instead of its settings until the installation has finished.
-* Tempered items no longer use custom labels and are now simply marked as "Tempered". This change reflects Requiem's tempering formula, which made the previous labels unclear and often confusing.
+* Requiem installs automatically and silently after starting a new game or updating to a new version. You can verify the installation in Requiem's MCM, which shows a notice instead of its settings until the installation has finished.
+* Tempered items no longer use tiered labels (e.g. Well-Made) and are now simply marked as "Tempered". Requiem's tempering formula doesn't have tiers like vanilla, which made the labels unclear and often misleading.
 * Potatoes, yams, and food cooked with them count as carbs instead of vegetables and restore stamina instead of increasing disease resistance.
 * Food cooked with butter counts as dairy nutrition and restores magicka. Cabbage Potato Soup and Potato Soup use a second potato instead of butter so that all soups provide only two effects.
 * Storm of Steel is renamed to Duelist and increases power attack damage if both hands are equipped with a one-handed weapon or fist.
-* Lockpicking messages that don't require a decision, such as a lock being too complex for your expertise, are shown as brief notifications instead of message boxes. You are only asked whether your follower should pick a lock if you can't pick it yourself or have no lockpicks.
+* Lockpicking messages that don't require a decision are shown as notifications (text in the top left corner) instead of message boxes (prompts in the center of the screen). You are only asked whether your follower should pick a lock if you can't pick it yourself or have no lockpicks.
 * Lockpicking messages appear faster after activating a lock.
 * The lockpicking expertise of your current followers is shown in the MCM skills menu.
 * The lockpicking menu stays open if a lock is too complex for your expertise. It is only closed if you let your follower pick the lock. You still can't pick such locks because their sweet spot is too small.
@@ -27,7 +27,7 @@ Tweaks
 * Werebears no longer deal absurdly high damage. Their damage is halved to bring it to a reasonable level.
 * Dual wield power attacks cannot be executed when sneaking. This replaces a previous feature that allowed such sneak attacks but artificially nerfed their damage to match a single-handed sneak attack.
 * Alcohol ceases to apply beneficial effects when your alcohol level exceeds your base health.
-* Feeding on corpses via the Ring of Namira and the Green Pact uses the same mechanism and rules. Notably, they properly stack now and the Green Pact has a cooldown of 8 hours so that the feeding prompt doesn't appear on every corpse.
+* Feeding on corpses via the Ring of Namira and the Green Pact uses the same rules, and the two stack. The Green Pact has a cooldown of 8 hours so that the feeding prompt doesn't appear on every corpse.
 * The Green Pact lasts twice as long.
 * Dragon Aspect increases armor rating by 250 per word (was 750 regardless of the number of words).
 * Magnitude of Arcane Power is doubled.
@@ -45,7 +45,7 @@ Bug Fixes
 
 * Synchronize with Unofficial Skyrim Special Edition Patch v4.4.0. Modern Brawl Bug Fix is no longer included in Requiem because the Unofficial Patch now contains it.
 * Attacking and blocking don't continue draining stamina when Papyrus script lag becomes abnormally high.
-* A number of scenarios in which effects dispel other effects are fixed. Most notably, fire spells no longer dispel passive buffs such as Healing Aura.
+* A number of scenarios in which effects dispel other effects are fixed. Notably, fire spells no longer dispel passive buffs such as Healing Aura.
 * Miraak always drops his mask upon death.
 * Miraak's Fire Storm deals damage instantly instead of continuously over 26 seconds (not including 4 seconds of tapering). This significantly reduces the damage dealt by Miraak.
 * Miraak's fire wyrm lasts for 60 seconds instead of 10.
@@ -89,7 +89,7 @@ Bug Fixes
 * Draugr don't use steel shields.
 * Vilkas consistently wields a Skyforge Steel Greatsword throughout the Companions' introduction. Farkas wields a battleaxe instead.
 * Silver arrows correctly show on the character's back.
-* Arcane Power clarifies it deals magic damage rather than truly irresistible damage.
+* The description of Arcane Power states that it deals magic damage instead of irresistible damage.
 * The Charmed Necklace states that it prevents you from stumbling while drunk.
 * The total lifetime bounty is correctly adjusted after escaping from Cidhna Mine if other mods change the bounty values.
 * The vampire blood harvesting script doesn't trigger a Papyrus event every time an item is added to the player's inventory.
