@@ -34,8 +34,8 @@ Function initScript(Int currentVersion, Int newVersion)
 		If currentVersion <= 60001 && newVersion >= 60002
 			Apply_6_0_1_to_6_0_2_fixes()
 		EndIf
-		If currentVersion <= 60002 && newVersion >= 60003
-			Apply_6_0_2_to_6_0_3_fixes()
+		If currentVersion <= 60002 && newVersion >= 60100
+			Apply_6_0_2_to_6_1_0_fixes()
 		EndIf
 	EndIf
 EndFunction
@@ -71,7 +71,7 @@ Function Apply_6_0_1_to_6_0_2_fixes()
 	Player.RemoveFromFaction(KynesPeaceFaction)
 EndFunction
 
-Function Apply_6_0_2_to_6_0_3_fixes()
+Function Apply_6_0_2_to_6_1_0_fixes()
 	Follower1.Clear()
 	Follower2.Clear()
 	Follower3.Clear()
