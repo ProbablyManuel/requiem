@@ -58,6 +58,9 @@ namespace Reqtificator.StaticReferences
 
         public static readonly IFormLinkGetter<IGlobalGetter> VersionStampPatch =
             new FormLink<IGlobalGetter>(FormKey.Factory("973D69:Requiem.esp"));
+
+        public static readonly IFormLinkGetter<IGlobalGetter> PatchPluginCount =
+            new FormLink<IGlobalGetter>(FormKey.Factory("AE3B8D:Requiem.esp"));
     }
 
     internal static class FormLists

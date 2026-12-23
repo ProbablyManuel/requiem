@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Resources;
@@ -6,12 +7,14 @@ using System.Runtime.CompilerServices;
 using Hocon;
 using Mutagen.Bethesda;
 using Mutagen.Bethesda.Plugins;
+using Mutagen.Bethesda.Plugins.Analysis.DI;
 using Mutagen.Bethesda.Plugins.Order;
 using Mutagen.Bethesda.Skyrim;
 using Noggog;
 using Reqtificator.Configuration;
 using Reqtificator.Events;
 using Reqtificator.Events.Outcomes;
+using Reqtificator.StaticReferences;
 using Reqtificator.Utils;
 using Serilog;
 using Serilog.Events;
@@ -113,9 +116,9 @@ namespace Reqtificator
                 Log.Information("done patching, now exporting to disk");
 
                 _events.PublishState(ReqtificatorState.Patching(90, "Saving Patch"));
-                WritePatchToDisk(generatedPatch, _context.DataFolder, loadOrder);
+                var exportedPlugins = WritePatchToDisk(generatedPatch, _context.DataFolder, loadOrder);
                 Log.Information("done exporting");
-                _events.PublishState(ReqtificatorState.Stopped(ReqtificatorOutcome.Success));
+                _events.PublishState(ReqtificatorState.Stopped(ReqtificatorOutcome.Success(exportedPlugins)));
             }
             catch (Exception ex)
             {
@@ -169,7 +172,30 @@ namespace Reqtificator
             }
         }
 
-        public static void WritePatchToDisk(SkyrimMod generatedPatch, string outputDirectory, ILoadOrder<IModListing<ISkyrimModGetter>> loadOrder)
+        /// <summary>
+        /// Writes the patch and returns the file names of all plugins it consists of. The number of plugins is stored in
+        /// the patch, so that Requiem can verify in game that none of them is missing.
+        /// </summary>
+        public static IReadOnlyList<string> WritePatchToDisk(SkyrimMod generatedPatch, string outputDirectory, ILoadOrder<IModListing<ISkyrimModGetter>> loadOrder)
+        {
+            // the same split is done by Mutagen during the export, but it doesn't expose the number of plugins
+            var splitPatch = new MultiModFileSplitter().Split<ISkyrimMod, ISkyrimModGetter>(generatedPatch, 254);
+            int expectedCount = Math.Max(1, splitPatch.Count);
+            if (generatedPatch.Globals.TryGetValue(GlobalVariables.PatchPluginCount.FormKey, out var pluginCount))
+            {
+                pluginCount.RawFloat = expectedCount;
+            }
+
+            var plugins = WriteWithAutoSplit(generatedPatch, outputDirectory, loadOrder);
+            if (plugins.Count != expectedCount)
+            {
+                throw new InvalidOperationException($"expected {expectedCount} plugins after exporting the patch, but got {plugins.Count}");
+            }
+            Log.Information($"exported plugins: {string.Join(", ", plugins)}");
+            return plugins;
+        }
+
+        private static List<string> WriteWithAutoSplit(SkyrimMod generatedPatch, string outputDirectory, ILoadOrder<IModListing<ISkyrimModGetter>> loadOrder)
         {
             //TODO: remove when https://github.com/Mutagen-Modding/Mutagen/issues/706 is fixed
             StaleSplitFileCleanup.DeleteSplitFiles(generatedPatch.ModKey, outputDirectory);
@@ -179,6 +205,20 @@ namespace Reqtificator
                 .WithLoadOrder(loadOrder)
                 .WithAutoSplit()
                 .Write();
+
+            var plugins = new List<string> { generatedPatch.ModKey.FileName };
+            string nextPlugin = SplitFileName(generatedPatch.ModKey, 2);
+            while (File.Exists(Path.Combine(outputDirectory, nextPlugin)))
+            {
+                plugins.Add(nextPlugin);
+                nextPlugin = SplitFileName(generatedPatch.ModKey, plugins.Count + 1);
+            }
+            return plugins;
+        }
+
+        private static string SplitFileName(ModKey modKey, int index)
+        {
+            return new ModKey($"{modKey.Name}_{index}", modKey.Type).FileName;
         }
     }
 }

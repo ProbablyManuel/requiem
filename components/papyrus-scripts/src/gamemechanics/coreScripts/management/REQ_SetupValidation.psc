@@ -17,8 +17,13 @@ Message Property SkyProcMissing Auto
 {message if Requiem for the Indifferent is missing and the data is therefore garbage}
 Message Property SkyProcOutdated Auto
 {message if Requiem for the Indifferent is based on an older Requiem version than installed}
+Message Property PatchIncomplete Auto
+{message if Requiem for the Indifferent is split into multiple plugins and at least one of them is missing}
 Message Property BashedPatchFailed Auto
 {message if (most likely) a bashed patch is used to merge leveled lists}
+
+GlobalVariable Property PatchPluginCount Auto
+{number of plugins Requiem for the Indifferent consists of, set by the Reqtificator; 0 if the plugin with this value is missing}
 
 LeveledItem Property BashedPatch_TestList Auto
 {if a bashed patch is used to merge leveled lists, this list will have non-zero entries}
@@ -60,16 +65,33 @@ Bool Function validateSetup(Int versionPlugin, Int versionSkyProcPatch)
 		SKSE_broken.Show(version_skse as Float, version_script as Float)
 	ElseIf Game.GetModByName("Requiem for the Indifferent.esp") == 255
 		SkyProcMissing.Show()
-	ElseIf versionPlugin != versionSkyProcPatch
+	ElseIf versionSkyProcPatch != 0 && versionPlugin != versionSkyProcPatch
 		SkyProcOutdated.Show(subVersionsPlugin[0], subVersionsPlugin[1], \
                 subVersionsPlugin[2], subVersionsSkyProc[0], subVersionsSkyProc[1], \
                 subVersionsSkyProc[2])
+	ElseIf !isPatchComplete()
+		PatchIncomplete.Show()
 	ElseIf BashedPatch_TestList.GetNumForms() > 0
 		BashedPatchFailed.Show()
     Else
         return true
 	EndIf
 	return false
+EndFunction
+
+Bool Function isPatchComplete()
+	Int count = PatchPluginCount.GetValueInt()
+	If count < 1
+		return false
+	EndIf
+	Int index = 2
+	While index <= count
+		If Game.GetModByName("Requiem for the Indifferent_" + index + ".esp") == 255
+			return false
+		EndIf
+		index += 1
+	EndWhile
+	return true
 EndFunction
 
 Int[] Function getSubversions(Int version)

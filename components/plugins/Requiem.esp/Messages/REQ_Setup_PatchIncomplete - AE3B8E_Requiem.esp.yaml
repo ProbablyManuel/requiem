@@ -1,0 +1,16 @@
+FormKey: AE3B8E:Requiem.esp
+EditorID: REQ_Setup_PatchIncomplete
+Description:
+  TargetLanguage: English
+  Value: >-
+    The "Requiem for the Indifferent" patch is split into multiple plugins, but at least one of them is not enabled in your load order. The Reqtificator splits the patch if it exceeds the masterlist size limit, and Requiem needs all of its parts.
+
+
+    Since your current game would become unplayable, we will send you back to the main menu. Please exit Skyrim and enable "Requiem for the Indifferent.esp", "Requiem for the Indifferent_2.esp", and so on in your mod manager. If they are all enabled, run the Reqtificator again.
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Requiem for the Indifferent is incomplete
