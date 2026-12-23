@@ -1,4 +1,6 @@
-﻿using Reqtificator.Utils;
+﻿using System.Collections.Generic;
+using System.Linq;
+using Reqtificator.Utils;
 
 namespace Reqtificator.Events.Outcomes
 {
@@ -33,7 +35,28 @@ namespace Reqtificator.Events.Outcomes
             public override string Message { get; }
         }
 
-        internal static readonly ReqtificatorOutcome Success = new ReqtificatorOutcomeBase(
+        internal static ReqtificatorOutcome Success(IReadOnlyList<string> plugins)
+        {
+            return plugins.Count > 1 ? SplitPatchSuccess(plugins) : SinglePatchSuccess;
+        }
+
+        private static ReqtificatorOutcomeBase SplitPatchSuccess(IReadOnlyList<string> plugins)
+        {
+            return new ReqtificatorOutcomeBase(PatchStatus.SUCCESS, "Patch Success!", @"
+            Your patch has been created successfully. It exceeds the masterlist size limit and has been
+            split into multiple plugins. **You must enable all of them in your mod manager:**
+            {0}
+
+            This patch depends heavily on the content of your load order. Please rebuild the patch when you:
+            * install a new mod
+            * remove a mod
+            * update a mod to a newer version
+            * change the order of mods
+            
+            Enjoy your Requiem!", string.Join(System.Environment.NewLine, plugins.Select(p => $"* {p}")));
+        }
+
+        private static readonly ReqtificatorOutcomeBase SinglePatchSuccess = new(
             PatchStatus.SUCCESS, "Patch Success!", @"
             Your **Requiem for the Indifferent.esp** has been created successfully.
             This patch depends heavily on the content of your load order. Please rebuild the patch when you:

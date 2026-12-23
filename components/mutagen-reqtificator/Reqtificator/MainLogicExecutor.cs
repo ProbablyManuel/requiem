@@ -161,6 +161,12 @@ namespace Reqtificator
                 record.RawFloat = version.AsNumeric();
             }
 
+            if (cache.TryResolve<IGlobalGetter>(GlobalVariables.PatchPluginCount.FormKey, out var pluginCount))
+            {
+                // the actual number is set during the export
+                _ = patch.Globals.GetOrAddAsOverride(pluginCount);
+            }
+
             var requiemHelp = cache.Resolve<IFormListGetter>(FormLists.HelpMenuRequiem.FormKey);
             var helpMenuPc = cache.Resolve<IFormListGetter>(FormLists.HelpMenuPc.FormKey);
             var helpMenuXbox = cache.Resolve<IFormListGetter>(FormLists.HelpMenuXbox.FormKey);
