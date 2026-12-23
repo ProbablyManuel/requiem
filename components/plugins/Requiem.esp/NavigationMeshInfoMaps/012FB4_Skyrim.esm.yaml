@@ -1,6 +1,65 @@
 FormKey: 012FB4:Skyrim.esm
 NavMeshVersion: 12
 MapInfos:
+- NavigationMesh: 0A3F44:Skyrim.esm
+  Unknown: 64
+  Point: -87820.7, 9849.496, -3442.701
+  PreferredMergesFlag: 1037732190
+  MergedTo:
+  - 104734:Skyrim.esm
+  PreferredMerges:
+  - 0E8230:Skyrim.esm
+  - 0F11AB:Skyrim.esm
+  - 104736:Skyrim.esm
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: 2, -22
+- NavigationMesh: 105E9A:Skyrim.esm
+  Unknown: 64
+  Point: -71841.15, 100649.5, -10293.547
+  PreferredMergesFlag: 1035081283
+  MergedTo:
+  - 0C397C:Skyrim.esm
+  - 10848F:Skyrim.esm
+  - 0DEEF2:Skyrim.esm
+  PreferredMerges:
+  - 0F0963:Skyrim.esm
+  - 0DEEF1:Skyrim.esm
+  - 0B097B:Skyrim.esm
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: 24, -18
+- NavigationMesh: 1994D2:Requiem.esp
+  Point: 2076.454, 2074.4658, 166.1656
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 196C7A:Requiem.esp
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoCellParent
+    ParentCell: 196C79:Requiem.esp
+- NavigationMesh: 1030CB:Skyrim.esm
+  Unknown: 64
+  Point: -161513.11, 5981.7256, -4981.56
+  PreferredMergesFlag: 1025392031
+  MergedTo:
+  - 0F58C3:Skyrim.esm
+  - 1064EF:Skyrim.esm
+  - 0F58C2:Skyrim.esm
+  - 1064E9:Skyrim.esm
+  - 096F91:Skyrim.esm
+  PreferredMerges:
+  - 108C0F:Skyrim.esm
+  - 1064FC:Skyrim.esm
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: 1, -40
 - NavigationMesh: 079BBF:Skyrim.esm
   Unknown: 64
   Point: 22345.42, -14143.866, -4488.874
@@ -19,53 +78,23 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: -4, 5
-- NavigationMesh: 098776:Skyrim.esm
+- NavigationMesh: 103120:Skyrim.esm
   Unknown: 64
-  Point: 17747.904, -75712.086, 7842.238
-  PreferredMergesFlag: 1043434595
+  Point: 173984.75, -88130.71, 10525.382
+  PreferredMergesFlag: 1031317818
   MergedTo:
-  - 0EC74A:Skyrim.esm
+  - 106976:Skyrim.esm
+  - 106985:Skyrim.esm
+  - 106E9D:Skyrim.esm
   PreferredMerges:
-  - 04657A:Skyrim.esm
-  - 0EC73F:Skyrim.esm
-  - 0EC742:Skyrim.esm
+  - 104FC5:Skyrim.esm
+  - 0E0BCB:Skyrim.esm
+  - 0E0BF5:Skyrim.esm
   Unknown2: -1511415748
   Parent:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: -19, 4
-- NavigationMesh: 0A3F44:Skyrim.esm
-  Unknown: 64
-  Point: -87820.7, 9849.496, -3442.701
-  PreferredMergesFlag: 1037732190
-  MergedTo:
-  - 104734:Skyrim.esm
-  PreferredMerges:
-  - 0E8230:Skyrim.esm
-  - 0F11AB:Skyrim.esm
-  - 104736:Skyrim.esm
-  Unknown2: -1511415748
-  Parent:
-    MutagenObjectType: NavigationMapInfoWorldParent
-    ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: 2, -22
-- NavigationMesh: 0B87DF:Skyrim.esm
-  Unknown: 64
-  Point: 137317.58, 22598.166, -12089.594
-  PreferredMergesFlag: 1035993088
-  MergedTo:
-  - 0FC129:Skyrim.esm
-  - 0B87E0:Skyrim.esm
-  - 0B87E5:Skyrim.esm
-  PreferredMerges:
-  - 0B87CA:Skyrim.esm
-  - 0B87DC:Skyrim.esm
-  - 0FC116:Skyrim.esm
-  Unknown2: -1511415748
-  Parent:
-    MutagenObjectType: NavigationMapInfoWorldParent
-    ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: 5, 33
+    ParentWorldspaceCoord: -22, 42
 - NavigationMesh: 0CAEC1:Skyrim.esm
   Point: 3487.9983, 2210.806, -34.8233
   LinkedDoors:
@@ -98,6 +127,40 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: 14, -9
+- NavigationMesh: 10377B:Skyrim.esm
+  Unknown: 64
+  Point: 26663.953, 100537.73, -13024.316
+  PreferredMergesFlag: 1036239812
+  MergedTo:
+  - 01689A:Skyrim.esm
+  - 103618:Skyrim.esm
+  PreferredMerges:
+  - 103613:Skyrim.esm
+  - 0ECBF3:Skyrim.esm
+  - 0168CE:Skyrim.esm
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 084B2D:Skyrim.esm
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: 24, 6
+- NavigationMesh: 098776:Skyrim.esm
+  Unknown: 64
+  Point: 17747.904, -75712.086, 7842.238
+  PreferredMergesFlag: 1043434595
+  MergedTo:
+  - 0EC74A:Skyrim.esm
+  PreferredMerges:
+  - 04657A:Skyrim.esm
+  - 0EC73F:Skyrim.esm
+  - 0EC742:Skyrim.esm
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -19, 4
 - NavigationMesh: 100F4B:Skyrim.esm
   Unknown: 64
   Point: 109263.77, 104283.68, -8915.636
@@ -122,86 +185,23 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: 25, 26
-- NavigationMesh: 1030CB:Skyrim.esm
+- NavigationMesh: 0B87DF:Skyrim.esm
   Unknown: 64
-  Point: -161513.11, 5981.7256, -4981.56
-  PreferredMergesFlag: 1025392031
+  Point: 137317.58, 22598.166, -12089.594
+  PreferredMergesFlag: 1035993088
   MergedTo:
-  - 0F58C3:Skyrim.esm
-  - 1064EF:Skyrim.esm
-  - 0F58C2:Skyrim.esm
-  - 1064E9:Skyrim.esm
-  - 096F91:Skyrim.esm
+  - 0FC129:Skyrim.esm
+  - 0B87E0:Skyrim.esm
+  - 0B87E5:Skyrim.esm
   PreferredMerges:
-  - 108C0F:Skyrim.esm
-  - 1064FC:Skyrim.esm
+  - 0B87CA:Skyrim.esm
+  - 0B87DC:Skyrim.esm
+  - 0FC116:Skyrim.esm
   Unknown2: -1511415748
   Parent:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: 1, -40
-- NavigationMesh: 103120:Skyrim.esm
-  Unknown: 64
-  Point: 173984.75, -88130.71, 10525.382
-  PreferredMergesFlag: 1031317818
-  MergedTo:
-  - 106976:Skyrim.esm
-  - 106985:Skyrim.esm
-  - 106E9D:Skyrim.esm
-  PreferredMerges:
-  - 104FC5:Skyrim.esm
-  - 0E0BCB:Skyrim.esm
-  - 0E0BF5:Skyrim.esm
-  Unknown2: -1511415748
-  Parent:
-    MutagenObjectType: NavigationMapInfoWorldParent
-    ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: -22, 42
-- NavigationMesh: 10377B:Skyrim.esm
-  Unknown: 64
-  Point: 26663.953, 100537.73, -13024.316
-  PreferredMergesFlag: 1036239812
-  MergedTo:
-  - 01689A:Skyrim.esm
-  - 103618:Skyrim.esm
-  PreferredMerges:
-  - 103613:Skyrim.esm
-  - 0ECBF3:Skyrim.esm
-  - 0168CE:Skyrim.esm
-  LinkedDoors:
-  - Unknown: -460622861
-    Door: 084B2D:Skyrim.esm
-  Unknown2: -1511415748
-  Parent:
-    MutagenObjectType: NavigationMapInfoWorldParent
-    ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: 24, 6
-- NavigationMesh: 105E9A:Skyrim.esm
-  Unknown: 64
-  Point: -71841.15, 100649.5, -10293.547
-  PreferredMergesFlag: 1035081283
-  MergedTo:
-  - 0C397C:Skyrim.esm
-  - 10848F:Skyrim.esm
-  - 0DEEF2:Skyrim.esm
-  PreferredMerges:
-  - 0F0963:Skyrim.esm
-  - 0DEEF1:Skyrim.esm
-  - 0B097B:Skyrim.esm
-  Unknown2: -1511415748
-  Parent:
-    MutagenObjectType: NavigationMapInfoWorldParent
-    ParentWorldspace: 00003C:Skyrim.esm
-    ParentWorldspaceCoord: 24, -18
-- NavigationMesh: 1994D2:Requiem.esp
-  Point: 2076.454, 2074.4658, 166.1656
-  LinkedDoors:
-  - Unknown: -460622861
-    Door: 196C7A:Requiem.esp
-  Unknown2: -1511415748
-  Parent:
-    MutagenObjectType: NavigationMapInfoCellParent
-    ParentCell: 196C79:Requiem.esp
+    ParentWorldspaceCoord: 5, 33
 PreferredPathing:
   NavmeshSets:
   - Navmeshes:
@@ -322,9 +322,7 @@ PreferredPathing:
     - 0FA2A3:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FC11F:Skyrim.esm
-    - 0FC116:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0B87DC:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0B87C7:Skyrim.esm
     - 0F07DF:Skyrim.esm
     - 0BBC1D:Skyrim.esm
@@ -939,9 +937,7 @@ PreferredPathing:
     - 0FA2A3:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FC11F:Skyrim.esm
-    - 0FC116:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0B87DC:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0B87C7:Skyrim.esm
     - 0F07DF:Skyrim.esm
     - 0BBC1D:Skyrim.esm
@@ -1422,11 +1418,11 @@ PreferredPathing:
     - 0AAB27:Skyrim.esm
     - 101E29:Skyrim.esm
     - 0AAB2A:Skyrim.esm
-    - 042F23:Skyrim.esm
-    - 0B87D9:Skyrim.esm
-    - 0B87DC:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0FC116:Skyrim.esm
+    - 0BBC0A:Skyrim.esm
+    - 0BBC1D:Skyrim.esm
+    - 0F07DF:Skyrim.esm
+    - 0B87C7:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0FC11F:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FA2A3:Skyrim.esm
@@ -1546,11 +1542,11 @@ PreferredPathing:
     - 0AAB27:Skyrim.esm
     - 101E29:Skyrim.esm
     - 0AAB2A:Skyrim.esm
-    - 042F23:Skyrim.esm
-    - 0B87D9:Skyrim.esm
-    - 0B87DC:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0FC116:Skyrim.esm
+    - 0BBC0A:Skyrim.esm
+    - 0BBC1D:Skyrim.esm
+    - 0F07DF:Skyrim.esm
+    - 0B87C7:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0FC11F:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FA2A3:Skyrim.esm
@@ -1640,11 +1636,11 @@ PreferredPathing:
     - 0AAB27:Skyrim.esm
     - 101E29:Skyrim.esm
     - 0AAB2A:Skyrim.esm
-    - 042F23:Skyrim.esm
-    - 0B87D9:Skyrim.esm
-    - 0B87DC:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0FC116:Skyrim.esm
+    - 0BBC0A:Skyrim.esm
+    - 0BBC1D:Skyrim.esm
+    - 0F07DF:Skyrim.esm
+    - 0B87C7:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0FC11F:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FA2A3:Skyrim.esm
@@ -1909,11 +1905,11 @@ PreferredPathing:
     - 0AAB27:Skyrim.esm
     - 101E29:Skyrim.esm
     - 0AAB2A:Skyrim.esm
-    - 042F23:Skyrim.esm
-    - 0B87D9:Skyrim.esm
-    - 0B87DC:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0FC116:Skyrim.esm
+    - 0BBC0A:Skyrim.esm
+    - 0BBC1D:Skyrim.esm
+    - 0F07DF:Skyrim.esm
+    - 0B87C7:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0FC11F:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FA2A3:Skyrim.esm
@@ -2354,9 +2350,7 @@ PreferredPathing:
     - 0FA2A3:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FC11F:Skyrim.esm
-    - 0FC116:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0B87DC:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0B87C7:Skyrim.esm
     - 0F07DF:Skyrim.esm
     - 0BBC1D:Skyrim.esm
@@ -3039,10 +3033,8 @@ PreferredPathing:
   - Navmeshes:
     - 0B87DF:Skyrim.esm
     - 0B87DC:Skyrim.esm
-    - 0B87C7:Skyrim.esm
-    - 0F07DF:Skyrim.esm
-    - 0BBC1D:Skyrim.esm
-    - 0BBC0A:Skyrim.esm
+    - 0B87D9:Skyrim.esm
+    - 042F23:Skyrim.esm
     - 0AAB2A:Skyrim.esm
     - 101E29:Skyrim.esm
     - 0AAB27:Skyrim.esm
@@ -4822,9 +4814,7 @@ PreferredPathing:
     - 0FA2A3:Skyrim.esm
     - 0B87D2:Skyrim.esm
     - 0FC11F:Skyrim.esm
-    - 0FC116:Skyrim.esm
-    - 0B87DF:Skyrim.esm
-    - 0B87DC:Skyrim.esm
+    - 0B87CA:Skyrim.esm
     - 0B87C7:Skyrim.esm
     - 0F07DF:Skyrim.esm
     - 0BBC1D:Skyrim.esm
@@ -6635,22 +6625,22 @@ PreferredPathing:
   - Navmeshes:
     - 0A3F44:Skyrim.esm
   NavmeshTree:
-  - NavMesh: 0B87DF:Skyrim.esm
-    NodeIndex: 4
-  - NavMesh: 105E9A:Skyrim.esm
-  - NavMesh: 103120:Skyrim.esm
-    NodeIndex: 2
   - NavMesh: 0E88CC:Skyrim.esm
     NodeIndex: 7
-  - NavMesh: 10377B:Skyrim.esm
-    NodeIndex: 1
-  - NavMesh: 100F4B:Skyrim.esm
-    NodeIndex: 3
+  - NavMesh: 079BBF:Skyrim.esm
+    NodeIndex: 6
   - NavMesh: 098776:Skyrim.esm
     NodeIndex: 5
+  - NavMesh: 100F4B:Skyrim.esm
+    NodeIndex: 3
+  - NavMesh: 103120:Skyrim.esm
+    NodeIndex: 2
+  - NavMesh: 105E9A:Skyrim.esm
+  - NavMesh: 10377B:Skyrim.esm
+    NodeIndex: 1
   - NavMesh: 0A3F44:Skyrim.esm
     NodeIndex: 9
   - NavMesh: 1030CB:Skyrim.esm
     NodeIndex: 8
-  - NavMesh: 079BBF:Skyrim.esm
-    NodeIndex: 6
+  - NavMesh: 0B87DF:Skyrim.esm
+    NodeIndex: 4

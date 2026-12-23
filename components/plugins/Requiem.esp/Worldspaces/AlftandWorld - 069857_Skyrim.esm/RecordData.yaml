@@ -41,7 +41,7 @@ TopCell:
   Flags:
   - HasWater
   Grid:
-    Flags: -279297536
+    Flags: 1211239424
   WaterHeight: 3.4028235E+38
   Persistent:
   - MutagenObjectType: PlacedObject
@@ -185,13 +185,13 @@ TopCell:
       Flags:
       - ParentActivateOnly
       Parents:
-      - Reference: 02EC86:Skyrim.esm
-      - Reference: 02EC87:Skyrim.esm
-      - Reference: 02EC88:Skyrim.esm
-      - Reference: 244251:Requiem.esp
-      - Reference: 244256:Requiem.esp
-      - Reference: 244259:Requiem.esp
       - Reference: 24425C:Requiem.esp
+      - Reference: 244259:Requiem.esp
+      - Reference: 244256:Requiem.esp
+      - Reference: 244251:Requiem.esp
+      - Reference: 02EC88:Skyrim.esm
+      - Reference: 02EC87:Skyrim.esm
+      - Reference: 02EC86:Skyrim.esm
     LocationReference: 018EE1:Skyrim.esm
     Placement:
       Position: 2746.0261, 3651.7554, 453.53027
@@ -199,5 +199,6 @@ TopCell:
   MajorFlags:
   - Persistent
   - 0x40000
+SubCellsUnknown: 1
 MajorFlags:
 - CanNotWait
