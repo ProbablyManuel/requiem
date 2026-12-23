@@ -19,7 +19,7 @@ try {
 }
 
 allprojects {
-    version = RequiemVersion(6, 0, 3, "Unbroken Road")
+    version = RequiemVersion(6, 1, 0, "Far Horizons")
 }
 
 fun runCommand(command: List<String>): String = try {

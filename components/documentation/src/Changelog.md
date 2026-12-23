@@ -1,5 +1,5 @@
-Requiem 6.0.3 - "Unbroken Road"  Bugfix Pack #3
-===============================================
+Requiem 6.1.0 - "Far Horizons"
+==============================
 
 Reqtificator
 ------------
