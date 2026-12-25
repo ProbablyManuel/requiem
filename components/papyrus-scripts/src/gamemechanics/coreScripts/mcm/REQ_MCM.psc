@@ -2,6 +2,10 @@ scriptname REQ_MCM extends SKI_ConfigBase
 
 REQ_MCM_DataStorage Property data Auto
 
+GlobalVariable Property VersionSavegame Auto
+{only matches VersionPlugin once the installation or update has finished}
+GlobalVariable Property VersionPlugin Auto
+
 State iHoursToRespawnCell
 
     Event OnSliderOpenST()
@@ -584,12 +588,10 @@ EndState
 
 Event OnPageReset(String page)
     UnloadCustomContent()
-    If page == ""
-        If pages.length > 0
-            LoadCustomContent("Requiem\\MCM_background.dds", 56, 23)
-        Else
-            LoadCustomContent("Requiem\\MCM_background_warning.dds", 56, 23)
-        Endif
+    If VersionSavegame.GetValue() != VersionPlugin.GetValue()
+        LoadCustomContent("Requiem\\MCM_background_warning.dds", 56, 23)
+    ElseIf page == ""
+        LoadCustomContent("Requiem\\MCM_background.dds", 56, 23)
     ElseIf page == "$REQ_cat_0"
         AddToggleOptionST("REQ_Combat_NoDeathHandling","$REQ_REQ_Combat_NoDeathHandling",data.REQ_Combat_NoDeathHandling.GetValueInt() as Bool)
         AddSliderOptionST("fDiffMultHPByPCL",  "$REQ_fDiffMultHPByPCL", Game.GetGameSettingfloat("fDiffMultHPByPCL") / 0.01, "$REQ_fDiffMultHPByPCL_slider")

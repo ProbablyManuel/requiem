@@ -4,6 +4,10 @@ REQ_AttributeSystem Property data Auto
 Actor Property Player Auto
 REQ_LockedObjectsControl Property lockedObjectsControl Auto
 
+GlobalVariable Property VersionSavegame Auto
+{only matches VersionPlugin once the installation or update has finished}
+GlobalVariable Property VersionPlugin Auto
+
 String Function format_float(Float value, int after_decimal)
 	String text = value as String
 	Int decimal = StringUtil.Find(text, ".")
@@ -25,12 +29,10 @@ Event OnPageReset(String page)
 	Float value
 	Int floored
 	UnloadCustomContent()
-    If page == ""
-        If pages.length > 0
-            LoadCustomContent("Requiem\\MCM_skills_background.dds", 56, 23)
-        Else
-            LoadCustomContent("Requiem\\MCM_background_warning.dds", 56, 23)
-        Endif
+    If VersionSavegame.GetValue() != VersionPlugin.GetValue()
+        LoadCustomContent("Requiem\\MCM_background_warning.dds", 56, 23)
+    ElseIf page == ""
+        LoadCustomContent("Requiem\\MCM_skills_background.dds", 56, 23)
 	ElseIf page == "$REQ_cat_skill0" 
 		;=======================================================================
 		;resistance etc overview
