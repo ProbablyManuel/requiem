@@ -11,19 +11,22 @@ Function initScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Function shutdownScript(Int currentVersion, Int newVersion)
+	RemoveInventoryEventFilter(DroppedBlood)
 EndFunction
 
 Event OnItemAdded(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer)
-	Int bottles = Player.GetItemCount(BloodConserver)
-	Player.RemoveItem(DroppedBlood, aiItemCount)
-	If ( bottles >= aiItemCount )
-		Player.RemoveItem(BloodConserver, aiItemCount)
-		Player.AddItem(BloodPotion, aiItemCount)
-	Else
-		If ( bottles > 0 )
-			Player.RemoveItem(BloodConserver, aiItemCount - bottles)
-			Player.AddItem(BloodPotion, aiItemCount - bottles)
+	If akBaseItem == DroppedBlood
+		Int bottles = Player.GetItemCount(BloodConserver)
+		Player.RemoveItem(DroppedBlood, aiItemCount)
+		If ( bottles >= aiItemCount )
+			Player.RemoveItem(BloodConserver, aiItemCount)
+			Player.AddItem(BloodPotion, aiItemCount)
+		Else
+			If ( bottles > 0 )
+				Player.RemoveItem(BloodConserver, aiItemCount - bottles)
+				Player.AddItem(BloodPotion, aiItemCount - bottles)
+			EndIf
+			DroppedBloodSpell.Cast(Player, Player)
 		EndIf
-		DroppedBloodSpell.Cast(Player, Player)
 	EndIf
 EndEvent
