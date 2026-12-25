@@ -15,7 +15,7 @@ Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Event OnItemAdded(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer)
-	If akBaseItem == DroppedBlood
+	If ( akBaseItem == DroppedBlood )
 		Int bottles = Player.GetItemCount(BloodConserver)
 		Player.RemoveItem(DroppedBlood, aiItemCount)
 		If ( bottles >= aiItemCount )
