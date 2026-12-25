@@ -9,7 +9,6 @@ Message Property DeathNote Auto
 {the message to display to the Player after he died}
 
 Event OnPlayerLoadGame()
-    parent.OnPlayerLoadGame()
 	If (!Disabled.GetValueInt() as Bool)
 		Game.SetGameSettingfloat("fPlayerDeathReloadTime", 3600)
 	EndIf

@@ -23,7 +23,6 @@ Event OnItemRemoved(Form akBaseItem, int aiItemCount, ObjectReference akItemRefe
 EndEvent
 
 Event OnPlayerLoadGame()
-    parent.OnPlayerLoadGame()
 	updateGoldWeightDisplay()
 EndEvent
 

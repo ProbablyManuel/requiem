@@ -1,100 +1,82 @@
 Scriptname REQ_AutoUpdater extends ReferenceAlias
 {auto-update routine for Requiem core scripts}
 
-Quest[] Property coreScripts Auto
-{a list of all quests hosting core scripts managed by this Update-Manager (one core script per quest)}
-
-Bool[] InitFinished
-Bool[] ShutdownFinished
-
-Event OnInit()
-    ShutdownFinished = Utility.createBoolArray(coreScripts.length, false)
-    InitFinished = Utility.createBoolArray(coreScripts.length, false)
-	RegisterForModEvent("Requiem_ScriptShutDownFinished", "OnScriptShutdownFinished")
-    RegisterForModEvent("Requiem_ScriptInitFinished", "OnScriptInitFinished")
-EndEvent
-
-Event OnScriptInitFinished(Form changedQuest)
-    Int index = CoreScripts.find(changedQuest as Quest)
-    If (index >= 0)
-        InitFinished[index] = true
-    EndIf
-EndEvent
-
-Event OnScriptShutdownFinished(Form changedQuest)
-    Int index = CoreScripts.find(changedQuest as Quest)
-    If (index >= 0)
-        ShutdownFinished[index] = true
-    EndIf
-EndEvent
+ReferenceAlias[] Property CoreScriptAliases Auto
+{a list of all aliases hosting core scripts managed by this Update-Manager (one core script per quest)}
 
 Bool Function initScripts(Int currentVersion, Int newVersion)
-    Int count = 0
-    While (count < coreScripts.Length)
-        coreScripts[count].start()
-        count += 1
+    If !validateCoreScripts()
+        return false
+    EndIf
+
+    Bool started = true
+    Int i = 0
+    While i < CoreScriptAliases.Length
+        If !CoreScriptAliases[i].GetOwningQuest().Start()
+            Debug.Trace("[REQ] ERROR: Quest of core script failed to start: " + CoreScriptAliases[i])
+            started = false
+        EndIf
+        i += 1
     EndWhile
-    Utility.Wait(1.0)
-    int handle = ModEvent.Create("Requiem_ScriptInit")
-    ModEvent.PushInt(handle, currentVersion)
-    ModEvent.PushInt(handle, newVersion)
-    ModEvent.Send(handle)
-    Int checkCounter = 0
-    While (checkCounter < 40)
-        If ( InitFinished.find(False) < 0 )
-    		return true
-    	Else
-    		Utility.Wait(1.0)
-    		checkCounter += 1
-    	EndIf
+    If !started
+        return false
+    EndIf
+
+    ; the quests are already reset at this point, and the calls wait until OnInit of the core script has finished
+    i = 0
+    While i < CoreScriptAliases.Length
+        Debug.Trace("[REQ] Initializing core script " + CoreScriptAliases[i])
+        (CoreScriptAliases[i] as REQ_CoreScript).initScript(currentVersion, newVersion)
+        i += 1
     EndWhile
-    LogFailingScripts("Init")
-    return false
+    Debug.Trace("[REQ] Initialized all core scripts")
+    return true
 EndFunction
 
 Bool Function shutdownScripts(Int currentVersion, Int newVersion)
-    Utility.Wait(1.0)
-    int handle = ModEvent.Create("Requiem_ScriptShutdown")
-    ModEvent.PushInt(handle, currentVersion)
-    ModEvent.PushInt(handle, newVersion)
-    ModEvent.Send(handle)
-    Int checkCounter = 0
-    While (checkCounter < 40)
-        If ( ShutdownFinished.find(False) < 0 )
-            Int count = 0
-            While (count < coreScripts.Length)
-                coreScripts[count].stop()
-                count += 1
-            EndWhile
-            return true
-        Else
-            Utility.Wait(1.0)
-            checkCounter += 1
-        EndIf
-    EndWhile
-    LogFailingScripts("Shutdown")
-    return false
-EndFunction
-
-Function LogFailingScripts(String operation)
-    Debug.Trace("[REQ] ERROR: Script " + operation + " Failed! Dumping Script States!")
-    Bool[] states
-    If (operation == "Init")
-        states = InitFinished
-    Else
-        states = ShutDownFinished
+    If !validateCoreScripts()
+        return false
     EndIf
 
-	int count = 0
-    While count < coreScripts.Length
-        Debug.Trace("[REQ] ERROR: Script " + coreScripts[count].getName() + " - ready: " + states[count])
-        count += 1
+    Int i = 0
+    While i < CoreScriptAliases.Length
+        ; core scripts added by the new version are not running yet
+        If CoreScriptAliases[i].GetOwningQuest().IsRunning()
+            Debug.Trace("[REQ] Shutting down core script " + CoreScriptAliases[i])
+            (CoreScriptAliases[i] as REQ_CoreScript).shutdownScript(currentVersion, newVersion)
+        EndIf
+        i += 1
     EndWhile
+
+    i = 0
+    While i < CoreScriptAliases.Length
+        CoreScriptAliases[i].GetOwningQuest().Stop()
+        i += 1
+    EndWhile
+    Debug.Trace("[REQ] Shut down all core scripts")
+    return true
+EndFunction
+
+; Calling a function on None only logs an error, so missing core scripts must be detected explicitly.
+Bool Function validateCoreScripts()
+    If CoreScriptAliases.Length == 0
+        Debug.Trace("[REQ] ERROR: The list of core scripts is empty!")
+        return false
+    EndIf
+
+    Bool valid = true
+    Int i = 0
+    While i < CoreScriptAliases.Length
+        If (CoreScriptAliases[i] as REQ_CoreScript) == None
+            Debug.Trace("[REQ] ERROR: Core script " + i + " is missing: " + CoreScriptAliases[i])
+            valid = false
+        EndIf
+        i += 1
+    EndWhile
+    return valid
 EndFunction
 
 Event OnPlayerLoadGame()
-    RegisterForModEvent("Requiem_ScriptShutDownFinished", "OnScriptShutdownFinished")
-    RegisterForModEvent("Requiem_ScriptInitFinished", "OnScriptInitFinished")
     (GetOwningQuest() as REQ_VersionController).checkSetup()
 	(GetOwningQuest() as REQ_VersionController).triggerUpdateIfNeeded()
 EndEvent

@@ -6,13 +6,6 @@ Actor Property Player Auto
 
 Event OnInit()
 	Player = Game.GetPlayer()
-	RegisterForModEvent("Requiem_ScriptShutDown", "OnScriptShutDown")
-    RegisterForModEvent("Requiem_ScriptInit", "OnScriptInit")
-EndEvent
-
-Event OnPlayerLoadGame()
-	RegisterForModEvent("Requiem_ScriptShutDown", "OnScriptShutDown")
-    RegisterForModEvent("Requiem_ScriptInit", "OnScriptInit")
 EndEvent
 
 ; overwrite this function with the code the script needs to perform on start up
@@ -24,17 +17,3 @@ EndFunction
 Function shutdownScript(Int currentVersion, Int newVersion)
     Debug.Messagebox("abstract function shutdownScript not overwritten in Requiem core script!")
 EndFunction
-
-Event OnScriptShutDown(Int currentVersion, Int newVersion)
-    shutdownScript(currentVersion, newVersion)
-    int handle = ModEvent.Create("Requiem_ScriptShutdownFinished")
-    ModEvent.PushForm(handle, self.getOwningQuest())
-    ModEvent.Send(handle)
-EndEvent
-
-Event OnScriptInit(Int currentVersion, Int newVersion)
-    initScript(currentVersion, newVersion)
-    int handle = ModEvent.Create("Requiem_ScriptInitFinished")
-    ModEvent.PushForm(handle, self.getOwningQuest())
-    ModEvent.Send(handle)
-EndEvent

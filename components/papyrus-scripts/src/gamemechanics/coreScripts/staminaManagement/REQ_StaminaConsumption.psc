@@ -78,7 +78,6 @@ Event OnMenuClose(String MenuName)
 EndEvent
 
 Event OnPlayerLoadGame()
-    parent.OnPlayerLoadGame()
 	RegisterKeys(True)
 EndEvent
 

@@ -58,7 +58,6 @@ Function shutdownScript(Int currentVersion, Int newVersion)
 EndFunction
 
 Event OnPlayerLoadGame()
-    parent.OnPlayerLoadGame()
     UpdateValues()
 EndEvent
 
