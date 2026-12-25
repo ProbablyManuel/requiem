@@ -107,6 +107,7 @@ Internal Quality Improvements (only relevant for modders)
 
 * Requiem no longer removes the starting racial spells during its installation. Instead, `MQ101QuestScript` is modified to not grant them in the first place.
 * The initial perk points are defined by the global variable `REQ_GV_InitialPerkPoints`.
+* `REQ_AutoUpdater` calls the core scripts directly instead of sending mod events.
 * The damage of werewolves is defined in the race record.
 * The global variables `REQ_GV_Lockpick_Expertise_Level*` are deprecated and no longer have any effect. The expertise thresholds are hardcoded in the perks and scripts.
 * All staves use the vanilla paralysis enchantment.

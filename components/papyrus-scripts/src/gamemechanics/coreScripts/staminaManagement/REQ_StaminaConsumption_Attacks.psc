@@ -8,7 +8,6 @@ Event OnActorAction(int actionType, Actor akActor, Form source, int slot)
 EndEvent
 
 Event OnPlayerLoadGame()
-    parent.OnPlayerLoadGame()
 	RegisterForActorAction(5)
 	RegisterForActorAction(0)
 EndEvent
